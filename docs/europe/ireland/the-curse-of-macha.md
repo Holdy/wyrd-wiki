@@ -18,3 +18,6 @@ None.
 
 #reference
 https://bardmythologies.com/the-curse-of-macha/
+
+#proposed-tags
+curse

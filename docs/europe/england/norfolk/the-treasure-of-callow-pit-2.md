@@ -20,3 +20,6 @@ None.
 
 #reference
 https://champing.co.uk/champing-stories-mysteries-and-legends/
+
+#proposed-tags
+folklore

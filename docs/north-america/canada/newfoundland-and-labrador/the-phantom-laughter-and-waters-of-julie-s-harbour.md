@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.newfoundlandlabrador.com/trip-ideas/travel-stories/the-haunting-of-julies-harbour
+
+#proposed-tags
+haunting

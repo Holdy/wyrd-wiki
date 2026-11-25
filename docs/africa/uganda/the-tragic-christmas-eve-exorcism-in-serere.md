@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.monitor.co.ug/uganda/news/national/pastor-dies-after-demon-possessed-worshipper-kicks-him-4869810
+
+#proposed-tags
+demon

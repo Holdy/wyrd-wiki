@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.unexplainedunsolved.com/hauntings/united-states/sleepy-hollow-road
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://blabbermouth.net/news/korpiklaani-ammanhauta-video-released
+
+#proposed-tags
+curse

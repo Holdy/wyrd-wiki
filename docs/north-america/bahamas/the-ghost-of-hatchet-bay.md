@@ -18,3 +18,6 @@ None.
 
 #reference
 https://tastywithkc.com/ghost-stories-from-the-bahamas/
+
+#proposed-tags
+haunting

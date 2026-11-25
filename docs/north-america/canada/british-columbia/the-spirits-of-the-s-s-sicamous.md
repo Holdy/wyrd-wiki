@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.castanet.net/news/Penticton/125767/Ghost-stories
+
+#proposed-tags
+haunting

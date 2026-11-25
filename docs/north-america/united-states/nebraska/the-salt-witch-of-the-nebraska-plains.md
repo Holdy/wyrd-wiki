@@ -18,3 +18,6 @@ Charles M. Skinner, Myths and Legends of Our Own Land (1896).
 
 #reference
 https://www.legendsofamerica.com/ne-saltwitch/
+
+#proposed-tags
+witch

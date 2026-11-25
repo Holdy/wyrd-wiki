@@ -18,3 +18,6 @@ Folk Beliefs and Legends of Bay Roberts and Area, edited by Lisa Wilson, forewor
 
 #reference
 https://collections.mun.ca/digital/collection/ich_other/id/34/
+
+#proposed-tags
+haunting

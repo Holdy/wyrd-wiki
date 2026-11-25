@@ -18,3 +18,6 @@ The Almonte Gazette (1981).
 
 #reference
 https://lindaseccaspina.wordpress.com/2018/11/20/the-ghost-in-the-glen/
+
+#proposed-tags
+haunting

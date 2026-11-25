@@ -18,3 +18,6 @@ Canadian Haunting and Paranormal Society (CHAPS) investigation reports.
 
 #reference
 https://www.insideottawavalley.com/things-to-do/8-reportedly-haunted-places-in-the-ottawa-valley/article_fcbdcadf-8227-54ce-9a30-307b236e6f38.html
+
+#proposed-tags
+haunting

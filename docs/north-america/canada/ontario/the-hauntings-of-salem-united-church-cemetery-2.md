@@ -18,3 +18,6 @@ None.
 
 #reference
 https://yorkdurhamheadwaters.ca/tales-from-the-headstones-the-hauntings-of-salem-united-church-cemetery/
+
+#proposed-tags
+haunting

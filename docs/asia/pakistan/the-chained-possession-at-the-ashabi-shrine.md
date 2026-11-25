@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.reuters.com/article/lifestyle/troubled-pakistanis-turn-to-exorcism-for-help-idUSTRE7BJ0H0/
+
+#proposed-tags
+possession

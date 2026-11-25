@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.galtmuseum.com/articles/2009/10/galt-hospital-hauntings.html
+
+#proposed-tags
+haunting

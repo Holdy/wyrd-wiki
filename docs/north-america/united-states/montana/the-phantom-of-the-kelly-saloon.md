@@ -18,3 +18,6 @@ Ellen Baumler, Montana Moments: History on the Go and Spirit Tailings: Ghost Tal
 
 #reference
 https://www.bigskytreasure.org/history/mysteries/the-ghosts-of-garnet
+
+#proposed-tags
+haunting

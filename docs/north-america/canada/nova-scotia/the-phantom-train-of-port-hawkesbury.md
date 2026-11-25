@@ -18,3 +18,6 @@ Mary L. Fraser's *Folklore of Nova Scotia* (1932).
 
 #reference
 https://mysteriesofcanada.com/nova-scotia/ghost-cars-in-canada/
+
+#proposed-tags
+haunting

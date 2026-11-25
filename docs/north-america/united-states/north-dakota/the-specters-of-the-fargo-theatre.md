@@ -18,3 +18,6 @@ None.
 
 #reference
 https://paranormaltraveler.com/1644/fargo-theatre-a-haunted-north-dakota-landmark/
+
+#proposed-tags
+haunting

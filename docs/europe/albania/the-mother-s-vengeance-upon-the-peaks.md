@@ -18,3 +18,6 @@ None.
 
 #reference
 https://feel-albania.com/blog/bjeshket-e-namuna-accursed-mountains-and-their-legend/
+
+#proposed-tags
+curse

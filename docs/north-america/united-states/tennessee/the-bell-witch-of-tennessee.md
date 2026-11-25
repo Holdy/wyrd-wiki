@@ -20,3 +20,6 @@ The historic site of the Bell family farm and the Bell Witch Cave are located ne
 
 #reference
 https://sharetngov.tnsosfiles.com/tsla/exhibits/myth/bellwitch.htm
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ https://www.abergavennychronicle.com/news/the-welsh-castle-haunted-by-a-restless
 
 #coordinates
 51.82506914875862, -3.684079796390858
+
+#proposed-tags
+curse

@@ -18,3 +18,6 @@ A newspaper clipping from the *Hartland Advertiser* found in a scrapbook kept by
 
 #reference
 https://saltscapes.com/not-giving-up-the-ghost/
+
+#proposed-tags
+haunting

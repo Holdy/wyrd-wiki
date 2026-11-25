@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.atlasobscura.com/places/manresa-castle
+
+#proposed-tags
+haunting

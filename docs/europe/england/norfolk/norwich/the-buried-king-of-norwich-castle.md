@@ -19,3 +19,6 @@ None.
 
 #reference
 https://edwardcouzenslake.substack.com/p/more-spooky-norfolk-stories
+
+#proposed-tags
+folklore

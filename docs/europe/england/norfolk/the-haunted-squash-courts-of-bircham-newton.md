@@ -18,3 +18,6 @@ None.
 
 #reference
 https://edwardcouzenslake.substack.com/p/the-haunted-squash-courts
+
+#proposed-tags
+haunting

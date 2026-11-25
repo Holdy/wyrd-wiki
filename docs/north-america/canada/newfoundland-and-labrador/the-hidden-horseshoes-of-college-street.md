@@ -18,3 +18,6 @@ Originally published as "Bewitched in Grand Bank" by Dale Jarvis in *Downhomer*,
 
 #reference
 http://www.dalejarvis.ca/2024/08/bewitched-in-grand-bank-of-witches.html
+
+#proposed-tags
+folklore

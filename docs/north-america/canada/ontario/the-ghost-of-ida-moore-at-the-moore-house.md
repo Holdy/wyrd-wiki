@@ -18,3 +18,6 @@ From the book _“Titling the Kilt” Vintage Stories of Carleton Place_ by Lind
 
 #reference
 https://lindaseccaspina.wordpress.com/2015/03/11/walking-with-ghosts-the-hauntings-of-ida-moore/
+
+#proposed-tags
+haunting

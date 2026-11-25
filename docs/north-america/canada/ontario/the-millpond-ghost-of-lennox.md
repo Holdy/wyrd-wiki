@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.innisfiltoday.ca/postcard-memories/postcard-memories-legend-and-history-converge-at-innisfils-lost-hamlet-of-lennox-12901263
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ None.
 
 #reference
 http://www.dalejarvis.ca/2024/06/an-urban-legend-from-baie-verte.html
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://rightforeducation.org/fr/2024/11/22/mont-loura/
+
+#proposed-tags
+curse

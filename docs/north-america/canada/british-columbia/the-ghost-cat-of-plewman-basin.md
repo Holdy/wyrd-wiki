@@ -18,3 +18,6 @@ Wayne Krewski's Ridge Records folklore and song collection.
 
 #reference
 https://rosslandtelegraph.com/2013/08/21/tales-and-legends-mountain-kingdom-plane-crash-and-plewman-ghost-cat-26037/
+
+#proposed-tags
+haunting

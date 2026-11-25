@@ -15,3 +15,6 @@ The guardhouse of the Swiss Guards, located just outside the colonnade of St. Pe
 
 #reference
 https://www.ewtnnews.com/vatican/exorcisms-and-the-popes-stories-from-inside-the-vatican
+
+#proposed-tags
+possession

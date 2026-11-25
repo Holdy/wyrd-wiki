@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.winnipegregionalrealestatenews.com/publications/real-estate-news/2827
+
+#proposed-tags
+haunting

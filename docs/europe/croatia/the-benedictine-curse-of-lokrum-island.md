@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.lokrum.hr/en/legends
+
+#proposed-tags
+curse

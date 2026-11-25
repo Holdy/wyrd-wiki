@@ -18,3 +18,6 @@ Dennis William Hauck, *Haunted Places: The National Directory*; Michael J. Varho
 
 #reference
 https://www.southernspiritguide.org/a-road-of-legend-us-1-in-maryland/
+
+#proposed-tags
+haunting

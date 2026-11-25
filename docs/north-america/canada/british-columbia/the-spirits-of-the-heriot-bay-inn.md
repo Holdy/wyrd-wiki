@@ -18,3 +18,6 @@ Shanon Sinn's book "The Haunting of Vancouver Island" and Jeanette Taylor's book
 
 #reference
 https://campbellrivermirror.com/2024/10/24/looking-back-the-haunting-history-of-heriot-bay-inn/
+
+#proposed-tags
+haunting

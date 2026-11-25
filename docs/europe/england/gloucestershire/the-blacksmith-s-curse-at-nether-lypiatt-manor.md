@@ -18,3 +18,6 @@ https://www.greatbritishlife.co.uk/magazines/cotswold/22571693.folklore-walk-net
 
 #coordinates
 51.7326095967363, -2.1839835050619874
+
+#proposed-tags
+curse

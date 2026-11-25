@@ -18,3 +18,6 @@ Kirsty Hartsiotis and Anthony Nanson (drawing upon traditional British folklore 
 
 #reference
 https://www.greatbritishlife.co.uk/magazines/cotswold/26291607.strange-tales-summer-gloucestershire-wiltshire/
+
+#proposed-tags
+folklore

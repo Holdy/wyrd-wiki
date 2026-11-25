@@ -18,3 +18,6 @@ William Jackson, *More Dakota Mysteries and Oddities*.
 
 #reference
 https://www.inforum.com/news/north-dakota/the-real-story-behind-north-dakotas-most-famous-ghost-the-gray-lady-of-sims
+
+#proposed-tags
+haunting

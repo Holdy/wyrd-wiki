@@ -18,3 +18,6 @@ Aldabra Conservation Oral Heritage Records (2005).
 
 #reference
 https://folktales.africa/the-curse-of-the-broken-tortoise-shell/
+
+#proposed-tags
+curse

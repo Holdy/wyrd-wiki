@@ -18,3 +18,6 @@ Our Lady's Well is located near a small stream just north of the Carmelite Friar
 
 #reference
 https://www.hiddenea.com/norfolkb.htm
+
+#proposed-tags
+folklore

@@ -18,3 +18,6 @@ Haunted Canada 5: Terrifying True Stories by Joel A Sutherland
 
 #reference
 http://bwlcanadianhistoricalbrides.blogspot.com/2017/10/the-haunting-of-lanse-aux-meadows-nl-by.html
+
+#proposed-tags
+haunting

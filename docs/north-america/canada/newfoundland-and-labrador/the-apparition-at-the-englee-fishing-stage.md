@@ -18,3 +18,6 @@ Collected by Bobby Fillier in *Two local ghost stories from Englee, White Bay, N
 
 #reference
 https://capelin.library.mun.ca/v/folklore/4704
+
+#proposed-tags
+haunting

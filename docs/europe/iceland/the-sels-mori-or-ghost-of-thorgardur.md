@@ -17,3 +17,6 @@ The farm of Sel in Seltjarnarnes, east of Reykjavík, Iceland, near the Elliða�
 
 #reference
 https://moonmausoleum.com/the-sels-mori-or-ghost-of-thorgardur-haunting-for-generations/
+
+#proposed-tags
+haunting

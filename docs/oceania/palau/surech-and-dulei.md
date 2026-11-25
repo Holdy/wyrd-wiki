@@ -18,3 +18,6 @@ Palauan Storyboards: Art, Narrative, and Heritage by the Belau National Museum (
 
 #reference
 https://oceanianfolktales.com/surech-and-dulei-palauan-folktale/
+
+#proposed-tags
+curse

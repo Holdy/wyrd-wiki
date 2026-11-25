@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.norfolkfolkloresociety.co.uk/post/the-witch-of-east-somerton
+
+#proposed-tags
+haunting

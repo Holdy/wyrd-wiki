@@ -18,3 +18,6 @@ Mike Helm, *Oregon’s Ghosts and Monsters*; Debbi Gentling, *The Bandage Man: A
 
 #reference
 https://ghostlyactivities.com/the-bandage-man-of-cannon-beach-oregons-roadside-legend/
+
+#proposed-tags
+folklore

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.historichotels.org/us/press-room/in-the-news/meet-the-lady-in-red-nevadas-most-famous-ghost/
+
+#proposed-tags
+haunting

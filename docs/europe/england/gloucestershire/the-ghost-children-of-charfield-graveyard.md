@@ -18,3 +18,6 @@ Modern Day Ghosts of England by Matthew Kenton
 
 #reference
 https://www.stroudnewsandjournal.co.uk/news/17185061.z-haunted-places-ghostly-sightings-near/
+
+#proposed-tags
+haunting

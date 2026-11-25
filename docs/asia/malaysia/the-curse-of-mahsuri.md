@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.atlasobscura.com/places/kota-mahsuri
+
+#proposed-tags
+curse

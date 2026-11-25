@@ -18,3 +18,6 @@ Clement Scott, "The Garden of Sleep" (poetry and Daily Telegraph dispatches).
 
 #reference
 https://diamondgeezer.blogspot.com/2010/06/poppyland.html
+
+#proposed-tags
+folklore

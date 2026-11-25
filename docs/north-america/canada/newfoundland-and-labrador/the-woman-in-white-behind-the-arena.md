@@ -18,3 +18,6 @@ Historic Wabana archives and oral history interviews collected by Gail Weir, ref
 
 #reference
 https://www.historic-wabana.com/woman-in-white.html
+
+#proposed-tags
+haunting

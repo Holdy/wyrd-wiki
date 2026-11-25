@@ -19,3 +19,6 @@ None.
 
 #reference
 https://historyofnorfolk.com/broads/burgh-castle-ghosts/
+
+#proposed-tags
+haunting

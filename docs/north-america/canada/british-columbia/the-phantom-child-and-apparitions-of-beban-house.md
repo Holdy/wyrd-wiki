@@ -21,3 +21,6 @@ https://thediscourse.ca/nanaimo/haunted-nanaimo-spooky-spots-in-the-city
 
 #coordinates
 49.16199, -123.93697
+
+#proposed-tags
+haunting

@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.saltwire.com/prince-edward-island/employees-face-ghostly-encounters-at-tube-fab-aerospace-156661
+
+#proposed-tags
+haunting

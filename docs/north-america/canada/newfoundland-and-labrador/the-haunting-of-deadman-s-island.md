@@ -18,3 +18,6 @@ Jarvis, Dale. "The haunted house of Deadman's Island." *Downhomer*, February 200
 
 #reference
 https://capelin.library.mun.ca/v/pab/advanced?t=subject&v=ISLE%20AUX%20MORTS
+
+#proposed-tags
+haunting

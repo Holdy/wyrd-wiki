@@ -18,3 +18,6 @@ Michael Sidney Tyler-Whittle, 'Witchcraft', East Anglian Magazine (October 1952)
 
 #reference
 https://www.norfolkfolkloresociety.co.uk/post/the-norfolk-entrance-to-the-magical-st-martin-s-land
+
+#proposed-tags
+folklore

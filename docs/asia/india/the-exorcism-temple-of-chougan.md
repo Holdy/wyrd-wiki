@@ -18,3 +18,6 @@ None.
 
 #reference
 https://lakshmisharath.com/chogan-mandla-exorcism-in-india/
+
+#proposed-tags
+possession

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://newengland.com/travel/new-hampshire/the-legend-of-ocean-born-mary/
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ Tales of Fogo Island (1999), compiled and edited by Della Coish for the Fogo Isl
 
 #reference
 http://www.dalejarvis.ca/2016/11/do-you-know-about-two-headless-ghosts.html
+
+#proposed-tags
+haunting

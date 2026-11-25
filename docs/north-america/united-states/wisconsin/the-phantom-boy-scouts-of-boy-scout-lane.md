@@ -18,3 +18,6 @@ Chad Lewis and Terry Fisk, *The Wisconsin Road Guide to Haunted Locations* (Unex
 
 #reference
 https://en.wikipedia.org/wiki/Boy_Scout_Lane
+
+#proposed-tags
+haunting

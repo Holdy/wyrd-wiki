@@ -18,3 +18,6 @@ Robert Halliday: 'The Roadside Burial of Suicides: An East Anglian Study' in 'Fo
 
 #reference
 https://www.hiddenea.com/oddburials.htm
+
+#proposed-tags
+folklore

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://portlandghosts.com/geiser-grand-hotel/
+
+#proposed-tags
+haunting

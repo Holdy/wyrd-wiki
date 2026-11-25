@@ -18,3 +18,6 @@ https://carscombined.com/blog/en/uae/mystical-places-in-the-united-arab-emirates
 
 #coordinates
 25.740170551832723, 55.94568004509696
+
+#proposed-tags
+curse

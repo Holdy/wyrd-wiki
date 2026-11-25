@@ -20,3 +20,6 @@ Lesley Grinsell, "Gloucestershire Barrows" (Bristol and Gloucestershire Archaeol
 
 #reference
 https://www.greatbritishlife.co.uk/magazines/cotswold/25978088.myths-legends-old-cotswolds-burial-mounds/
+
+#proposed-tags
+haunting

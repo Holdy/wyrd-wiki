@@ -18,3 +18,6 @@ https://ournewenglandlegends.com/podcast-159-the-witch-tree/
 
 #coordinates
 41.90035503733743, -71.56617956627133
+
+#proposed-tags
+curse

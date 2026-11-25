@@ -18,3 +18,6 @@ Morgan County Historical Society local archives and oral traditions.
 
 #reference
 https://visitmadisonga.com/uncover-the-haunted-history-of-madison-ga/
+
+#proposed-tags
+haunting

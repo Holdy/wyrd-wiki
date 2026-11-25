@@ -18,3 +18,6 @@ None.
 
 #reference
 https://en.wikipedia.org/wiki/List_of_reportedly_haunted_locations_in_Romania
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ David Phillips' Legendary Connecticut.
 
 #reference
 https://www.damnedct.com/hannah-cranna/
+
+#proposed-tags
+curse

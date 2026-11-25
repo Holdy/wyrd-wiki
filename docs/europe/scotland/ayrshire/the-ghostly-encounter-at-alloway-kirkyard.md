@@ -18,3 +18,6 @@ https://afhs.co.uk/ayrshires-most-haunted-ten-top-ayrshire-ghost-encounters/
 
 #coordinates
 55.42801942682613, -4.63744754106405
+
+#proposed-tags
+haunting

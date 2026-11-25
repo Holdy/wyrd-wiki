@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.paranormalarabia.com/en/articles/2025/09/abrash-family-house-in-damascus-the-legend-of-a-haunted-place
+
+#proposed-tags
+curse

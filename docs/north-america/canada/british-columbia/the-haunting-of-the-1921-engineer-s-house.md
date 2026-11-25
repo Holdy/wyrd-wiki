@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.castanet.net/news/Penticton/150739/Haunted-South-Okanagan
+
+#proposed-tags
+haunting

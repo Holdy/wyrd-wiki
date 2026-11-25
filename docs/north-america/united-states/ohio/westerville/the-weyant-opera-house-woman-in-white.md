@@ -14,3 +14,5 @@ North America/United States/Ohio/Westerville
 None.
 #reference
 https://abc6onyourside.com/news/local/10-spooky-legends-from-around-central-ohio-and-beyond-halloween-scary-true-tales-spirits-ghosts-cryptids-local-folklore
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://medium.com/@The_naeth/the-real-haunted-story-of-cursed-grave-of-seath-mor-56b9c50d51bb
+
+#proposed-tags
+curse

@@ -18,3 +18,6 @@ Cynthia McLeod, "Tweemaal Mariënburg"
 
 #reference
 https://suriname.nu/302ges/archi140.html
+
+#proposed-tags
+curse

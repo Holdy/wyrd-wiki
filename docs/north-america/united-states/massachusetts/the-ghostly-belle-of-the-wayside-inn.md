@@ -18,3 +18,6 @@ None.
 
 #reference
 https://ancestorsinaprons.com/2014/09/jerusha-howe-ghost-wayside-inn/
+
+#proposed-tags
+haunting

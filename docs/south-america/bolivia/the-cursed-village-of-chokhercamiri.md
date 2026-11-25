@@ -18,3 +18,6 @@ Antonio Paredes Candía, *Literatura Popular Boliviana* (or related folklore com
 
 #reference
 https://es.scribd.com/document/645440807/Text-Bernita-de-Chokhercamiri
+
+#proposed-tags
+curse

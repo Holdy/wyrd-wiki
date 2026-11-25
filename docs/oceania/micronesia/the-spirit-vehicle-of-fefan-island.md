@@ -18,3 +18,6 @@ Francis X. Hezel and Jay D. Dobbin, "Spirit Possession in Chuuk" and "The Distri
 
 #reference
 https://micsem.org/article/spirit-possession-in-chuuk-a-socio-cultural-interpretation/
+
+#proposed-tags
+folklore

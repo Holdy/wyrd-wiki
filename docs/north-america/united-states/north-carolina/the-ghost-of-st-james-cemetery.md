@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.wwaytv3.com/haunted-history-buried-alive-mans-ghost-still-roams-wilmington-cemetery/
+
+#proposed-tags
+haunting

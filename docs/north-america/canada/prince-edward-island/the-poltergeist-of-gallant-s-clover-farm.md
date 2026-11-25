@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.cbc.ca/news/canada/prince-edward-island/pei-gallants-clover-farm-poltergeist-1.4379728
+
+#proposed-tags
+haunting

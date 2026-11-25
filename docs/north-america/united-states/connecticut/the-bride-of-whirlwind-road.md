@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.cthauntedhouses.com/blog/connecticuts-haunted-roads.html
+
+#proposed-tags
+haunting

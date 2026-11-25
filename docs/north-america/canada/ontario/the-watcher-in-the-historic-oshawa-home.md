@@ -18,3 +18,6 @@ Featured in the eBook *Haunted Durham* published by DurhamRegion.com.
 
 #reference
 https://www.durhamregion.com/life/ghost-haunts-oshawa-family/article_5763b376-c961-5a7e-9542-d4088fcbcdd5.html
+
+#proposed-tags
+haunting

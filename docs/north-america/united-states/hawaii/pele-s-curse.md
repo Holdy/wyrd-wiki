@@ -18,3 +18,6 @@ https://en.wikipedia.org/wiki/Pele%27s_Curse
 
 #coordinates
 19.406599187945034, -155.28537626941892
+
+#proposed-tags
+curse

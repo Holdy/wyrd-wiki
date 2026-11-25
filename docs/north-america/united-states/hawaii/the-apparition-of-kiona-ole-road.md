@@ -18,3 +18,6 @@ None.
 
 #reference
 https://alohastatedaily.com/2026/04/28/ghosts-of-kionaole-road/
+
+#proposed-tags
+haunting

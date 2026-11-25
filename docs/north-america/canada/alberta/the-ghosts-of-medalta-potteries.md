@@ -18,3 +18,6 @@ None.
 
 #reference
 https://medicinehatnews.com/news/local-news/2021/10/30/former-workers-long-past-roam-the-halls-of-medalta/
+
+#proposed-tags
+haunting

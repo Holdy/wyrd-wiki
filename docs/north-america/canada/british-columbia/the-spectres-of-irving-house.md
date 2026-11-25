@@ -18,3 +18,6 @@ At Home with History: The Secrets of Greater Vancouver’s Heritage Homes by Eve
 
 #reference
 https://evelazarus.com/irving-house-a-gothic-ghost-story/
+
+#proposed-tags
+haunting

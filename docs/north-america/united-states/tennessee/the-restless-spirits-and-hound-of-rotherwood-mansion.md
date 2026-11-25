@@ -18,3 +18,6 @@ Charles Edwin Price, Haints, Witches, and Boogers: Tales from Upper East Tenness
 
 #reference
 https://thekayseean.com/inside-king-life/arts-and-culture/the-legends-of-rotherwood-mansion/
+
+#proposed-tags
+haunting

@@ -15,3 +15,6 @@ None.
 
 #reference
 https://journalsaint-francois.ca/video-riviere-la-guerre-encore-hante-sans-aucun-doute-patrick-sabourin/
+
+#proposed-tags
+folklore

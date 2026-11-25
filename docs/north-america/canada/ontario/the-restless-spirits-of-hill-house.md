@@ -18,3 +18,6 @@ Andrew Hind, *Muskoka’s Most Haunted*
 
 #reference
 https://www.collingwoodtoday.ca/local-news/some-of-muskokas-spooky-stories-shared-in-local-authors-newest-book-4475705
+
+#proposed-tags
+haunting

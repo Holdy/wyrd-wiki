@@ -15,3 +15,6 @@ Ndi-deng, recorded by Divine Che Neba in *Our Mythical Childhood Survey*.
 
 #reference
 https://omc.obta.al.uw.edu.pl/myth-survey/item/190
+
+#proposed-tags
+curse

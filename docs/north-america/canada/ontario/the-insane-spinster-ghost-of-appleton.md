@@ -18,3 +18,6 @@ Ontario Ghost Stories by Barbara Smith.
 
 #reference
 https://lindaseccaspina.wordpress.com/2015/06/06/the-insane-spinster-ghost-of-appleton-ontario/
+
+#proposed-tags
+haunting

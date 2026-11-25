@@ -18,3 +18,6 @@ None.
 
 #reference
 https://ghostwalks.com/articles/mothers-love-survives-death-castle-kilbride
+
+#proposed-tags
+curse

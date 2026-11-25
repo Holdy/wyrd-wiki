@@ -18,3 +18,6 @@ Muskoka’s Most Haunted 2 by Andrew Hind
 
 #reference
 https://chantallarochelle.ca/2025/11/02/october-stone-stories-the-bird-family-and-woodchester-villa/
+
+#proposed-tags
+haunting

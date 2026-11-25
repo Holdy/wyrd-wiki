@@ -18,3 +18,6 @@ None.
 
 #reference
 https://atlantaghosts.com/haunted-oakland-cemetery/
+
+#proposed-tags
+haunting

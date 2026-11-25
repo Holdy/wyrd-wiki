@@ -22,3 +22,6 @@ https://www.dailypost.co.uk/news/north-wales-news/ghost-rock-haunted-headless-ma
 
 #coordinates
 53.29563695141169, -4.643770213782847
+
+#proposed-tags
+haunting

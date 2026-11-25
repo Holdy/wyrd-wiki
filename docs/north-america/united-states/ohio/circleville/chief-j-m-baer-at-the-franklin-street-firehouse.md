@@ -14,3 +14,5 @@ North America/United States/Ohio/Circleville
 None.
 #reference
 https://www.ohioexploration.com/paranormal/hauntings/pickawaycounty/
+#proposed-tags
+haunting

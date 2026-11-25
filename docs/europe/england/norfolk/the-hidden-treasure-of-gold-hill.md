@@ -18,3 +18,6 @@ W. H. Barrett: ‘Tales from the Fens’ (Routledge & Kegan Paul, 1963), p.133-5
 
 #reference
 https://www.hiddenea.com/norfolkw.htm
+
+#proposed-tags
+folklore

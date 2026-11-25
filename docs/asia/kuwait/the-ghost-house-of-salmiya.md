@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.arabtimesonline.com/news/salmiyas-ghost-house-the-truth-behind-its-disappearance/
+
+#proposed-tags
+haunting

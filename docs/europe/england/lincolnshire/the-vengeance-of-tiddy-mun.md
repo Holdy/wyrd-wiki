@@ -18,3 +18,6 @@ M. C. Balfour, "Legends Of The Cars", published in the journal *Folk-Lore* (Vol.
 
 #reference
 https://en.wikipedia.org/wiki/Tiddy_Mun
+
+#proposed-tags
+curse

@@ -18,3 +18,6 @@ https://earlybirdonthetrail.com/haunted-hikes-in-connecticut/
 
 #coordinates
 41.19140242910711, -73.05485360801941
+
+#proposed-tags
+curse

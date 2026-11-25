@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.paranormalarabia.com/en/articles/2025/05/the-aqaba-jinni-yemens-phantom-bride-of-the-mountain-pass
+
+#proposed-tags
+haunting

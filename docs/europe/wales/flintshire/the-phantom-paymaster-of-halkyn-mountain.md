@@ -18,3 +18,6 @@ The road connecting Pentre Halkyn and Milwr across Halkyn Mountain in Flintshire
 
 #reference
 https://www.dailypost.co.uk/news/north-wales-news/phantoms-roaming-our-roads-2910166
+
+#proposed-tags
+haunting

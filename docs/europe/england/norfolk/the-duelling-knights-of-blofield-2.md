@@ -18,3 +18,6 @@ None.
 
 #reference
 https://hauntedhosts.com/haunted-places/norfolk/location/1865-duelling-knights-of-blofield/
+
+#proposed-tags
+haunting

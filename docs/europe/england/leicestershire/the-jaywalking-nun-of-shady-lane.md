@@ -18,3 +18,6 @@ https://www.leicestermercury.co.uk/news/leicester-news/terrifying-tale-ghostly-n
 
 #coordinates
 52.61632472827398, -1.0739872828662986
+
+#proposed-tags
+haunting

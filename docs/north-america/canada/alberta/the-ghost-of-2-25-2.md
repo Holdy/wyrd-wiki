@@ -18,3 +18,6 @@ None.
 
 #reference
 https://lakelandconnect.net/2020/10/31/the-haunting-of-the-lakeland-the-ghost-of-2-25/
+
+#proposed-tags
+haunting

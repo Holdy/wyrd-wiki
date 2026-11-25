@@ -18,3 +18,6 @@ http://news.bbc.co.uk/local/shropshire/hi/people_and_places/history/newsid_83290
 
 #coordinates
 52.80417525101972, -2.65222905305812
+
+#proposed-tags
+curse

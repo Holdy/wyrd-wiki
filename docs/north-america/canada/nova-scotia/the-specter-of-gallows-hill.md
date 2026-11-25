@@ -18,3 +18,6 @@ None.
 
 #reference
 https://edwingcoleman.com/1997/04/04/old-ghosts-in-old-places-april-497/
+
+#proposed-tags
+haunting

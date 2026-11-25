@@ -18,3 +18,6 @@ https://www.penparkhole.org.uk/history/goblin/
 
 #coordinates
 51.510273580293074, -2.599052276001807
+
+#proposed-tags
+curse

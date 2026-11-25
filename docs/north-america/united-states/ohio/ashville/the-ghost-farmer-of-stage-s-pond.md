@@ -19,3 +19,6 @@ None.
 
 #reference
 https://www.dispatch.com/story/entertainment/2024/10/29/odnr-ghost-story-dead-farmer-haunts-stages-pond-pickaway-ashville/75899023007/
+
+#proposed-tags
+haunting

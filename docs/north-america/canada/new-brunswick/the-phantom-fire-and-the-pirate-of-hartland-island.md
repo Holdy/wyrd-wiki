@@ -18,3 +18,6 @@ Hartland Advertiser clipping in the William Ganong scrapbook.
 
 #reference
 https://saltscapes.com/not-giving-up-the-ghost/
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://flordonhistory.webnode.page/railway/
+
+#proposed-tags
+folklore

@@ -18,3 +18,6 @@ https://www.historic-uk.com/CultureUK/Lambton-Worm-Sir-John-Lambton/
 
 #coordinates
 54.88302913042398, -1.4805872004580383
+
+#proposed-tags
+curse

@@ -22,3 +22,6 @@ https://en.wikipedia.org/wiki/Swansea_Devil
 
 #coordinates
 51.61885017147757, -3.943546108447249
+
+#proposed-tags
+curse

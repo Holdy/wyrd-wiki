@@ -15,3 +15,6 @@ Katherine Ryalen via York Durham Headwaters
 
 #reference
 https://yorkdurhamheadwaters.ca/tales-from-the-headstones-who-are-the-spirits-of-boston-mills-cemetery/
+
+#proposed-tags
+haunting

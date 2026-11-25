@@ -18,3 +18,6 @@ Town of Cape Broyle Regular Council Meeting Motion 36/06 and Heritage Foundation
 
 #reference
 https://www.historicplaces.ca/en/rep-reg/place-lieu.aspx?id=5764
+
+#proposed-tags
+folklore

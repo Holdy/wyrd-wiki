@@ -18,3 +18,6 @@ The Haunting of Vancouver Island: Supernatural Encounters with the Other Side by
 
 #reference
 https://albernivalleynews.com/2017/10/25/life-in-the-valley-alberni-valley-haunts/
+
+#proposed-tags
+haunting

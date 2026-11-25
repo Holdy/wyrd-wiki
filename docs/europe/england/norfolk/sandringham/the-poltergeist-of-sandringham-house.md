@@ -14,3 +14,5 @@ Europe/England/Norfolk/Sandringham
 None.
 #reference
 https://www.visitnorthnorfolk.com/blog/read/2019/09/haunted-north-norfolk-b64
+#proposed-tags
+haunting

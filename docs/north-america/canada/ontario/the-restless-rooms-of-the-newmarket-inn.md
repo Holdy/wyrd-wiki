@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.hauntedplaces.org/item/newmarket-inn/
+
+#proposed-tags
+haunting

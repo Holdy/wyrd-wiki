@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.reddit.com/r/newfoundland/comments/cqgnzv/west_coast_ghost_stories/
+
+#proposed-tags
+haunting

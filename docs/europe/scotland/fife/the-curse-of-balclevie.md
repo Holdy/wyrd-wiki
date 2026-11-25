@@ -18,3 +18,6 @@ https://hauntedpalaceblog.com/2024/01/27/lady-janet-anstruther-jenny-fall-siren-
 
 #coordinates
 56.19676331633305, -2.814616509732906
+
+#proposed-tags
+curse

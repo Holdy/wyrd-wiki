@@ -19,3 +19,6 @@ None.
 
 #reference
 https://www.mjwayland.com/uncategorized/richland-county-ohio-ghosts/
+
+#proposed-tags
+haunting

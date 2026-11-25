@@ -18,3 +18,6 @@ https://vocal.media/history/the-mystery-of-the-well-of-barhout-yemen-s-gate-to-t
 
 #coordinates
 17.34027867681379, 52.44390568781026
+
+#proposed-tags
+curse

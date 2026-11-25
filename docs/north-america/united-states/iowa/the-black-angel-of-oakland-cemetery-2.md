@@ -18,3 +18,6 @@ Oakland Cemetery is located at 1000 Brown Street in Iowa City, Iowa, where the B
 
 #reference
 https://notebookofghosts.com/2023/07/08/the-black-angel-of-iowa-fact-fiction/
+
+#proposed-tags
+folklore

@@ -15,3 +15,6 @@ Dániel Bárth, "Exorcism and sexuality: The 'thick description' of an 18th-cent
 
 #reference
 https://akjournals.com/view/journals/022/63/1/article-p107.xml
+
+#proposed-tags
+possession

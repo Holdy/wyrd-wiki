@@ -18,3 +18,6 @@ None.
 
 #reference
 https://horrorfam.com/bride-of-karsaz/
+
+#proposed-tags
+haunting

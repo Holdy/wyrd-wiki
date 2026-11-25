@@ -20,3 +20,6 @@ https://buenosairesherald.com/sports/heralds-halloween-special-the-legend-of-rac
 
 #coordinates
 -34.66752235042836, -58.368591995491826
+
+#proposed-tags
+curse

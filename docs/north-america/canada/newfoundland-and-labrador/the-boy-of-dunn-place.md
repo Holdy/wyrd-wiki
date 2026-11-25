@@ -18,3 +18,6 @@ None.
 
 #reference
 http://www.dalejarvis.ca/2012/08/grand-falls-ghost-story-on-silver-screen.html
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ History of the Borough of King's Lynn, volume 1 by Henry J. Hillen (1907).
 
 #reference
 https://shuckzine.substack.com/p/shuckstack-20
+
+#proposed-tags
+haunting

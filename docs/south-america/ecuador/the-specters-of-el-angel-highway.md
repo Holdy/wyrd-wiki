@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.extra.ec/noticia/quito/misteriosa-historia-mujer-aseguro-ver-fantasmas-carretera-carchi-153670.html
+
+#proposed-tags
+haunting

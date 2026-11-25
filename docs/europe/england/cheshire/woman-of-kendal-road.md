@@ -22,3 +22,6 @@ https://www.deadlive.co.uk/woman-of-kendal-road-macclesfield-haunted-cheshire-hi
 
 #coordinates
 53.25269193444847, -2.15314167912622
+
+#proposed-tags
+haunting

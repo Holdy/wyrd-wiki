@@ -18,3 +18,6 @@ Fort Point Lighthouse and the public wharf near the narrows of Trinity Harbour, 
 
 #reference
 https://collections.mun.ca/digital/collection/telegram20/id/27457/rec/21
+
+#proposed-tags
+haunting

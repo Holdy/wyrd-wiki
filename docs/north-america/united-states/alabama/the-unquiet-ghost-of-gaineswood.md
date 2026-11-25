@@ -18,3 +18,6 @@ Kathryn Tucker Windham and Margaret Gillis Figh, Thirteen Alabama Ghosts and Jef
 
 #reference
 https://paranormaltraveler.com/1208/gaineswood-a-portal-to-southern-elegance-and-paranormal-legends/
+
+#proposed-tags
+haunting

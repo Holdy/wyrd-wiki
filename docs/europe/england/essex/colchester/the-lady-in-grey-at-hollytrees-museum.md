@@ -14,3 +14,5 @@ Europe/England/Essex/Colchester
 None.
 #reference
 https://www.hauntedplaces.org/rackheath-uk-i/
+#proposed-tags
+haunting

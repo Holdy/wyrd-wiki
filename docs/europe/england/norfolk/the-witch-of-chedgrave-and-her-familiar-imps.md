@@ -18,3 +18,6 @@ Margaret Helen James, Bogie Tales of East Anglia (1891).
 
 #reference
 https://www.edp24.co.uk/lifestyle/20772201.weird-norfolk-cleavage-biting-imps-loddon-turned-women-witches/
+
+#proposed-tags
+witch

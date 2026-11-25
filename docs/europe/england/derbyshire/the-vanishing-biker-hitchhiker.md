@@ -18,3 +18,6 @@ None.
 
 #reference
 https://drdavidclarke.co.uk/urban-legendary/road-ghosts/
+
+#proposed-tags
+haunted-road

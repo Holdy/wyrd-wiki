@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.parrysound.com/life/parry-sound-central-school-s-haunted-bell/article_1615a12b-034a-5337-b893-3ee43b134075.html
+
+#proposed-tags
+haunting

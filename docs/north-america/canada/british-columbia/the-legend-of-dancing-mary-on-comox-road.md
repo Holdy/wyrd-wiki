@@ -18,3 +18,6 @@ None.
 
 #reference
 https://comoxvalleyrecord.com/2025/06/15/local-author-sheds-light-on-gripping-paranormal-comox-tale/
+
+#proposed-tags
+haunting

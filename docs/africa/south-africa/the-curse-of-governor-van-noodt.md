@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.timeout.com/cape-town/city-life/cape-towns-myths-legends-and-ghost-stories
+
+#proposed-tags
+curse

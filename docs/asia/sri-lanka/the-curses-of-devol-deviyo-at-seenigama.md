@@ -18,3 +18,6 @@ Journal of Asian and African Studies Vol. 32 No. 3-4 (1997), "The Cursing Practi
 
 #reference
 https://amazinglanka.com/wp/seenigama-devalaya/
+
+#proposed-tags
+curse

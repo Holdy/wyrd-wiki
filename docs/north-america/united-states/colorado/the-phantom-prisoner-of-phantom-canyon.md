@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.atlasobscura.com/places/phantom-canyon-road-2
+
+#proposed-tags
+haunting

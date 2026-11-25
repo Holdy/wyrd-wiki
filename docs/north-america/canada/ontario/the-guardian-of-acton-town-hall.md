@@ -18,3 +18,6 @@ Esquesing Historical Society newsletter.
 
 #reference
 https://georgetownon.ca/ghost-of-jimmy-still-protects-the-acton-town-hall
+
+#proposed-tags
+haunting

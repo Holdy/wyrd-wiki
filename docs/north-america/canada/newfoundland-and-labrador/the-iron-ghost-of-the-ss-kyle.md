@@ -18,3 +18,6 @@ None.
 
 #reference
 https://downhomelife.com/ghosts-of-the-kyle/
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.cbc.ca/news/canada/new-brunswick/nb-bathurst-historical-house-haunted-1.5421243
+
+#proposed-tags
+haunting

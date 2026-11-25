@@ -18,3 +18,6 @@ None.
 
 #reference
 https://ghostcatcherisles.com/2025/10/12/pirates-witches-and-ghostly-knights-exploring-great-yarmouths-darker-side/
+
+#proposed-tags
+haunting

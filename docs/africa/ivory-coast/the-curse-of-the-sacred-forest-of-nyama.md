@@ -15,3 +15,6 @@ None.
 
 #reference
 https://folktales.africa/the-tale-of-the-madebele-and-the-village-of-nyama-cote-divoire-folktale-retold/
+
+#proposed-tags
+curse

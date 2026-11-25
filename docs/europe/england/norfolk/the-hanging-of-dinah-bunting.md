@@ -18,3 +18,6 @@ Information supplied by Wymondham Heritage Society.
 
 #reference
 https://www.spoonerrow.f2s.com/historic.htm
+
+#proposed-tags
+folklore

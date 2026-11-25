@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.hauntedplaces.org/item/hudsons-bay-company-buildings/
+
+#proposed-tags
+haunting

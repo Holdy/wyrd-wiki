@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.ctvnews.ca/ottawa/article/haunted-histories-tour-exposes-the-darker-side-of-brockville/
+
+#proposed-tags
+haunting

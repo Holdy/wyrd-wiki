@@ -18,3 +18,6 @@ Haunted Kansas: Ghost Stories and Other Eerie Tales by Lisa Hefner Heitz (Univer
 
 #reference
 https://www.legendsofamerica.com/ks-theorosabridge/
+
+#proposed-tags
+folklore

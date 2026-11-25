@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.gloucestershirelive.co.uk/news/gloucester-news/executed-witch-haunts-cotswolds-town-8156028
+
+#proposed-tags
+haunting

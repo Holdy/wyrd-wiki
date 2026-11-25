@@ -18,3 +18,6 @@ The Cursed Countess by Uroš Grilc and Maša Kozjek.
 
 #reference
 https://www.skrateljc.org/en/zven-zaklete-grofice/
+
+#proposed-tags
+curse

@@ -18,3 +18,6 @@ Kelowna Record (November 21, 1918 edition) as reported by historian Bob Hayes vi
 
 #reference
 https://globalnews.ca/news/8339442/kelowna-ghost-tale-leon-avenue/
+
+#proposed-tags
+haunting

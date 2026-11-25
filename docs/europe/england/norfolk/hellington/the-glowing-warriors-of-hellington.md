@@ -19,3 +19,6 @@ None.
 
 #reference
 https://www.norfolkfolkloresociety.co.uk/stories
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://utahstories.com/2023/10/is-the-rio-grande-depot-in-downtown-slc-haunted/
+
+#proposed-tags
+haunting

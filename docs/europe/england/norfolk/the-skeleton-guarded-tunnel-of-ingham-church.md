@@ -18,3 +18,6 @@ Ernest R. Suffling, *History and Legends of the Broads District* (Jarrold and So
 
 #reference
 https://norfolkfolkloresociety.substack.com/p/norfolk-folklore-society-november-c1d
+
+#proposed-tags
+folklore

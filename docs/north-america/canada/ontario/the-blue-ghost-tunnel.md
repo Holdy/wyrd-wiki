@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.atlasobscura.com/places/blue-ghost-tunnel
+
+#proposed-tags
+haunting

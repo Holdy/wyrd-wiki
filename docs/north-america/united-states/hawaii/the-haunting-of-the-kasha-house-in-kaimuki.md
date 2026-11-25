@@ -13,3 +13,6 @@ The former house was located near the intersection of 8th Avenue and Harding Ave
 None.
 #reference
 https://honoluluhaunts.com/haunted-kasha-house-of-kaimuki/
+
+#proposed-tags
+folklore

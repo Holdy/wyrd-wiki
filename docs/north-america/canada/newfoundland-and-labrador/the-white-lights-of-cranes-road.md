@@ -18,3 +18,6 @@ Edited by Lisa Wilson, with a foreword by Dale Jarvis, *Folk beliefs and legends
 
 #reference
 https://collections.mun.ca/digital/collection/ich_other/id/34/
+
+#proposed-tags
+folklore

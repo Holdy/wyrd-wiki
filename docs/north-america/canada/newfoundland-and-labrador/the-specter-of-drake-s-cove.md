@@ -18,3 +18,6 @@ Memorial University of Newfoundland Folklore and Language Archive (MUNFLA), Acce
 
 #reference
 https://capelin.library.mun.ca/v/folklore/2609
+
+#proposed-tags
+haunting

@@ -15,3 +15,6 @@ None
 
 #reference
 https://www.scottish-paranormal.co.uk/post/the-haunting-of-a75-scotland-s-ghost-road-unveiled
+
+#proposed-tags
+haunting

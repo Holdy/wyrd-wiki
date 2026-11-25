@@ -18,3 +18,6 @@ Gimingham Hall is situated in the village of Gimingham, Norfolk (specifically at
 
 #reference
 https://www.hiddenea.com/norfolkg.htm
+
+#proposed-tags
+folklore

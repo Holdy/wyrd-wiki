@@ -18,3 +18,6 @@ None.
 
 #reference
 https://ournewenglandlegends.com/podcast-151-the-haunting-of-wood-island/
+
+#proposed-tags
+haunting

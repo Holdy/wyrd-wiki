@@ -15,3 +15,6 @@ Benevolent Irish Society Oral History Collection, interview with Margaret Kelly,
 
 #reference
 https://islandvoices.ca/islandora/object/ivoices%3A455
+
+#proposed-tags
+haunting

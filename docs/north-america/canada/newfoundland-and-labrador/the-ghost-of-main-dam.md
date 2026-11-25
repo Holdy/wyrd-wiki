@@ -18,3 +18,6 @@ Dale Gilbert Jarvis, *Haunted Waters*
 
 #reference
 https://www.hiddennewfoundland.ca/main-dam
+
+#proposed-tags
+haunting

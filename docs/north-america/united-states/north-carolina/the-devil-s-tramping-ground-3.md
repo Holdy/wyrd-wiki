@@ -18,3 +18,6 @@ None.
 
 #reference
 https://northcarolinaghosts.com/piedmont/the-devils-tramping-ground/
+
+#proposed-tags
+folklore

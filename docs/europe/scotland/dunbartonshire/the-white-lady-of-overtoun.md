@@ -18,3 +18,6 @@ None.
 
 #reference
 https://nen.press/ghost-roads-the-uks-most-haunted-highways-revealed/
+
+#proposed-tags
+haunting

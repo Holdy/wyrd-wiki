@@ -17,3 +17,6 @@ None.
 
 #reference
 https://www.historicsdgjail.com/paranormal
+
+#proposed-tags
+haunting

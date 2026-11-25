@@ -18,3 +18,6 @@ https://ramblingscot.com/walks/south-queensferry-and-the-dalmeny-estate/
 
 #coordinates
 56.00078967306516, -3.35130606326446
+
+#proposed-tags
+haunting

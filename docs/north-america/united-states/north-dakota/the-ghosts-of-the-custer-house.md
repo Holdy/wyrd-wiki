@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.ndtourism.com/articles/north-dakota-legend-and-lore
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.legendsofamerica.com/co-gilpincohaunting/
+
+#proposed-tags
+haunting

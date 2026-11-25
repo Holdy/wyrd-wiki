@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.walesonline.co.uk/whats-on/whats-on-news/haunted-places-newport-woolos-castle-17577965
+
+#proposed-tags
+curse

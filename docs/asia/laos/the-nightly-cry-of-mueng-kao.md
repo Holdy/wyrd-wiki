@@ -15,3 +15,6 @@ None.
 
 #reference
 https://nyenoona.wordpress.com/2007/04/18/lao-ghost-story-from-my-memory/
+
+#proposed-tags
+haunting

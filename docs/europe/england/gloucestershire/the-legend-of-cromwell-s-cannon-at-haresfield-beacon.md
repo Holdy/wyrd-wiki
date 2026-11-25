@@ -18,3 +18,6 @@ William Simmonds' Local Oral History Collection (referenced in regional antiquar
 
 #reference
 https://www.themodernantiquarian.com/site/5236/haresfield-camp
+
+#proposed-tags
+folklore

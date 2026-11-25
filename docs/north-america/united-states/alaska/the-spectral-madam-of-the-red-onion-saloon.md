@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.hauntedrooms.com/alaska/haunted-places/red-onion-saloon-skagway
+
+#proposed-tags
+haunting

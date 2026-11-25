@@ -18,3 +18,6 @@ Samuel Lewis's *A Topographical Dictionary of England* (1848); local folklore re
 
 #reference
 https://www.hiddenea.com/norfolkn.htm
+
+#proposed-tags
+folklore

@@ -20,3 +20,6 @@ https://www.atlasobscura.com/places/sword-of-okomfo-anokye
 
 #coordinates
 6.696395774175505, -1.6289818275076817
+
+#proposed-tags
+curse

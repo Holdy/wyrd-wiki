@@ -14,3 +14,5 @@ Europe/England/Norfolk/Aylmerton
 None.
 #reference
 https://thefolkloremap.com/england/norfolk/
+#proposed-tags
+haunting

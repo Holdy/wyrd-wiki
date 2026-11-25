@@ -18,3 +18,6 @@ Ghost Hunters by James M. Deem (Avon, 1992)
 
 #reference
 https://jamesmdeem.com/stories.ghost.goodeve.html
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.visitvicksburg.com/blog/mcraven-house-vicksburgs-most-haunted-mansion/
+
+#proposed-tags
+haunting

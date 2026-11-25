@@ -18,3 +18,6 @@ Sergio González Ruíz, *Narraciones Panameñas*
 
 #reference
 http://leyendasdemipanama.blogspot.com/p/blog-page.html
+
+#proposed-tags
+curse

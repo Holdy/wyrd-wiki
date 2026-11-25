@@ -18,3 +18,6 @@ None.
 
 #reference
 https://seguinisland.org/the-haunting-of-seguin-island-light/
+
+#proposed-tags
+haunting

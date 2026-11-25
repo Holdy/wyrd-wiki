@@ -18,3 +18,6 @@ P.J. Kinsella's 1919 book *Some Superstitions and Traditions of Newfoundland*.
 
 #reference
 https://www.productofnewfoundland.ca/articles/corpse-candle
+
+#proposed-tags
+folklore

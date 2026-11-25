@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.theparanormalseekers.ca/burgarglasgowfortner-house---welland-ont.html
+
+#proposed-tags
+haunting

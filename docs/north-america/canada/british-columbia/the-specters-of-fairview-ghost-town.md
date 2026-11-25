@@ -18,3 +18,6 @@ None.
 
 #reference
 https://saobserver.net/2021/10/18/are-you-brave-enough-to-tour-olivers-ghost-town-at-night/
+
+#proposed-tags
+haunting

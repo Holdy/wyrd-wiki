@@ -18,3 +18,6 @@ https://fabulousfolklore.substack.com/p/the-screaming-skulls-guardian-spirits
 
 #coordinates
 54.05351143282195, -0.3166888683624467
+
+#proposed-tags
+curse

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://canadaehx.com/2022/02/09/the-history-of-onoway/
+
+#proposed-tags
+folklore

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.cbc.ca/news/canada/british-columbia/is-the-port-moody-station-museum-haunted-1.3828869
+
+#proposed-tags
+haunting

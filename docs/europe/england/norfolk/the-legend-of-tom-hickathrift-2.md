@@ -18,3 +18,6 @@ None.
 
 #reference
 https://benorfolk.co.uk/activities/tom-hickathrift-and-the-ogre-of-smeeth/
+
+#proposed-tags
+folklore

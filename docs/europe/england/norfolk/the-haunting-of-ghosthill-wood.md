@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.norfolklive.co.uk/news/history/paranormal-haunted-woodland-taverham-norfolk-5889319
+
+#proposed-tags
+folklore

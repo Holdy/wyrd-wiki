@@ -18,3 +18,6 @@ Oral history interview by Linda Cooper, collected by the Baccalieu Trail Heritag
 
 #reference
 https://collections.mun.ca/digital/collection/ich_avalon/id/4834/
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.museumofthehighwood.com/stories-1/ghostly-tales-of-the-foothills
+
+#proposed-tags
+haunting

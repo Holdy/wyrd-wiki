@@ -20,3 +20,6 @@ None
 
 #reference
 https://www.coventrytelegraph.net/news/local-news/visited-creepy-countryside-lane-fabled-27884940
+
+#proposed-tags
+haunting

@@ -15,3 +15,6 @@ None.
 
 #reference
 https://shabait.com/2021/10/30/halloween-and-eritrea-2-0/
+
+#proposed-tags
+folklore

@@ -15,3 +15,6 @@ Mentioned in Sherwood Fox's book *The Bruce Beckons* and originally published in
 
 #reference
 https://www.history-articles.com/gillies-lake.html
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.norfolkfolkloresociety.co.uk/post/shelfanger-s-spectral-legacy-the-haunting-of-bumbler-s-farm
+
+#proposed-tags
+curse

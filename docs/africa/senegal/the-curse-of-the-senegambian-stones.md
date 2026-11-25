@@ -18,3 +18,6 @@ Henry Parker, "Stone Circles in Gambia," Journal of the Royal Anthropological In
 
 #reference
 https://northernearth.co.uk/1683-2/
+
+#proposed-tags
+curse

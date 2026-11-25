@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.oregonwinepress.com/spooked-at-mcmenamins
+
+#proposed-tags
+haunting

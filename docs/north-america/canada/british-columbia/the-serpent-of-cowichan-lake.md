@@ -18,3 +18,6 @@ None.
 
 #reference
 https://lakecowichangazette.com/2012/11/28/the-mystery-of-the-stin-qua-remains/
+
+#proposed-tags
+folklore

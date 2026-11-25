@@ -14,3 +14,5 @@ Europe/England/Norfolk/Norwich
 None.
 #reference
 https://tracymonger.wordpress.com/2012/10/15/ghosts-of-norwich/
+#proposed-tags
+curse

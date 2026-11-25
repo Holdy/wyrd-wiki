@@ -18,3 +18,6 @@ https://www.northantslive.news/news/northamptonshire-road-phantom-monk-could-537
 
 #coordinates
 52.44187701677798, -0.7349491957354222
+
+#proposed-tags
+haunting

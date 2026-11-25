@@ -18,3 +18,6 @@ Archie Miles, *Hidden Trees of Britain*, and the historical accounts of Rev. Blo
 
 #reference
 https://en.wikipedia.org/wiki/Bale_Oak
+
+#proposed-tags
+folklore

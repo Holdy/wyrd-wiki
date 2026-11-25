@@ -19,3 +19,6 @@ John Knifton’s Blog on Black Shuck
 
 #reference
 https://www.foxboats.co.uk/famous-ghosts-and-haunting-legends-on-the-water/
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://globalnews.ca/news/4611840/haunted-bc-ghost-stories/
+
+#proposed-tags
+haunting

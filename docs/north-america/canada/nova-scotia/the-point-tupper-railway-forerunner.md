@@ -18,3 +18,6 @@ Mary L. Fraser's *Folklore of Nova Scotia* (1932).
 
 #reference
 https://ns-ghost-stories.wixsite.com/folklore-and-legends/post/the-ghost-trains-of-cape-breton-island
+
+#proposed-tags
+haunting

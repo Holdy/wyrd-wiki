@@ -18,3 +18,6 @@ William A. Cutting: 'Gleanings about Gayton (Norfolk) in the olden time' (Agas G
 
 #reference
 https://www.hiddenea.com/norfolkg.htm
+
+#proposed-tags
+curse

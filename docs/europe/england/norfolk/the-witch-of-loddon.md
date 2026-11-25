@@ -18,3 +18,6 @@ Margaret Helen James, *Bogie Tales of East Anglia* (1891).
 
 #reference
 https://innerlivesblog.wordpress.com/2019/04/17/the-witch-of-loddon-and-changing-perceptions-of-witchcraft-in-victorian-england/
+
+#proposed-tags
+witch

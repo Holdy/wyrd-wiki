@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.americanhauntingsink.com/hoosac
+
+#proposed-tags
+haunting

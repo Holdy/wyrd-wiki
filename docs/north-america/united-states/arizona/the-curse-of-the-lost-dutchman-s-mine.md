@@ -18,3 +18,6 @@ https://www.legendsofamerica.com/az-lostdutchman/
 
 #coordinates
 33.43390392068484, -111.37125887513479
+
+#proposed-tags
+curse

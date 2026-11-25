@@ -15,3 +15,6 @@ None.
 
 #reference
 https://superstitionsmap.com/basotho-superstitions/
+
+#proposed-tags
+curse

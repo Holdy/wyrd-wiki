@@ -15,3 +15,6 @@ Northern Ontario Travel
 
 #reference
 https://northernontario.travel/sunset-country/white-otter-castle-story-hope-and-dreams
+
+#proposed-tags
+curse

@@ -18,3 +18,6 @@ Haunted Ontario: Ghostly Inns, Hotels and Other Eerie Places by Terry Boyle
 
 #reference
 https://hauntedwalk.com/news/ghosts-staying-at-inn-at-the-falls/
+
+#proposed-tags
+haunting

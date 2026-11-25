@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.legendsofamerica.com/wa-thornewoodcastle/
+
+#proposed-tags
+haunting

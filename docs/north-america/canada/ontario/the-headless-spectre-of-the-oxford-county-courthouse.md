@@ -15,3 +15,6 @@ Oxford County Archives (Online Exhibits: Oxford County Gaol / Hangings).
 
 #reference
 https://archives.oxfordcounty.ca/exhibits/oxford-county-gaol/hangings/thomas-cook-hanging/
+
+#proposed-tags
+haunting

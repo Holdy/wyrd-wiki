@@ -18,3 +18,6 @@ Dr. N. Gredt, *Sagenschatz des Luxemburger Landes*
 
 #reference
 https://www.mondelegendaire.com/en/articles/canton-de-luxembourg_strassen_1718_the-legend-of-the-card-players-of-strassen-en/
+
+#proposed-tags
+devil

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.travelextra.ie/haunted-places-in-irelands-county-down/
+
+#proposed-tags
+curse

@@ -18,3 +18,6 @@ Charles Mair, *Through the Mackenzie Basin: A Narrative of the Athabasca and Pea
 
 #reference
 https://mysteriesofcanada.com/alberta/true-wendigo-stories-from-northern-alberta/
+
+#proposed-tags
+possession

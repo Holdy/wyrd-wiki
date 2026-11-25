@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.atlasobscura.com/places/the-witchs-leg-at-st-marys-church
+
+#proposed-tags
+folklore

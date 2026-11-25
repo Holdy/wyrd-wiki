@@ -14,3 +14,5 @@ Europe/England/Norfolk/East Raynham
 None.
 #reference
 https://www.norfolklive.co.uk/news/history/norfolkls-most-spine-chilling-ghost-5699172
+#proposed-tags
+haunting

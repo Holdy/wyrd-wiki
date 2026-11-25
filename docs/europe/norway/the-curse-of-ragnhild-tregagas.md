@@ -18,3 +18,6 @@ Rune Blix Hagen, *Myths and Magic in the Medieval Far North* (2020); Edvard Bull
 
 #reference
 https://en.wikipedia.org/wiki/Ragnhild_Tregag%C3%A5s
+
+#proposed-tags
+curse

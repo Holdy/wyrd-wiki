@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.roadxs.com/insights/most-haunted-roads/
+
+#proposed-tags
+haunting

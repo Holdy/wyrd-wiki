@@ -10,3 +10,5 @@ Trowbridge Falls park and campground is located off Copenhagen Road in Thunder B
 None.
 #reference
 https://www.thewalleye.ca/stories/haunted-thunder-bay
+#proposed-tags
+haunting

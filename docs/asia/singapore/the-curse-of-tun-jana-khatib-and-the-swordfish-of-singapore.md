@@ -18,3 +18,6 @@ Tanjung Pagar (historically associated with Hujung Pasar and Kampung Gelam) is a
 
 #reference
 https://188hughlowstreet.wordpress.com/2012/05/30/the-boy-genius-who-saved-singapore/
+
+#proposed-tags
+curse

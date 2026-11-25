@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.muskokaregion.com/life/tour-seeks-spirits-at-muskoka-heritage-place/article_f740b1d4-6a13-539d-84cf-89374666affd.html
+
+#proposed-tags
+haunting

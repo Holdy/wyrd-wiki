@@ -15,3 +15,6 @@ Niagara Falls Evening Review (1933) / Kitchener Public Library local history col
 
 #reference
 https://codygroup.ca/spooky-properties-haunted-houses-legends-in-waterloo-region/
+
+#proposed-tags
+haunted-road

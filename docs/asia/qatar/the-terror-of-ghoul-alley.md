@@ -18,3 +18,6 @@ None.
 
 #reference
 https://en.wikipedia.org/wiki/Qatari_folklore
+
+#proposed-tags
+folklore

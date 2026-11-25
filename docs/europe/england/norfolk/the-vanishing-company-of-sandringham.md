@@ -18,3 +18,6 @@ None.
 
 #reference
 http://www.norfolkchurches.co.uk/westnewton/westnewton.htm
+
+#proposed-tags
+folklore

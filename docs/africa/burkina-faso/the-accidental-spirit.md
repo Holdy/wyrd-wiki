@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.transitionsabroad.com/listings/travel/articles/exorcism-in-burkina-faso-west-africa.shtml
+
+#proposed-tags
+possession

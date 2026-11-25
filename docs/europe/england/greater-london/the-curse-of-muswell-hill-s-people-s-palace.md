@@ -18,3 +18,6 @@ https://www.mylondon.news/news/nostalgia/full-story-curse-ally-pally-20835507
 
 #coordinates
 51.59426324726162, -0.13085407941369534
+
+#proposed-tags
+curse

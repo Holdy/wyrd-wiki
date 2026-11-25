@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.bbc.com/mundo/noticias-america-latina-43209476
+
+#proposed-tags
+devil

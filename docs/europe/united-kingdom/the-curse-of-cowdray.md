@@ -18,3 +18,6 @@ Mrs Charles Roundell, Cowdray: The History of a Great House
 
 #reference
 https://thetudortravelguide.com/cowdray-house-the-sinister-curse-of-fire-and-water/
+
+#proposed-tags
+curse

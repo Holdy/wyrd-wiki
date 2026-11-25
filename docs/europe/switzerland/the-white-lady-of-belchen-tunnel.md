@@ -18,3 +18,6 @@ None.
 
 #reference
 https://moonmausoleum.com/the-mysterious-white-woman-haunting-the-belchen-tunnel-in-the-80s/
+
+#proposed-tags
+haunted-road

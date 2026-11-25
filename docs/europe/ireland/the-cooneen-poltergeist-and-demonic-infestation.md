@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.belfastentries.com/stories/cooneen-ghost/
+
+#proposed-tags
+haunting

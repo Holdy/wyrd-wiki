@@ -15,3 +15,6 @@ Watson, J. (1988). *Ghost Stories and Legends of Prince Edward Island*. Dundurn 
 
 #reference
 https://pointseastcoastaldrive.com/scary-stories-of-points-east-coastal-drive/
+
+#proposed-tags
+haunting

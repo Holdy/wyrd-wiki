@@ -15,3 +15,6 @@ Pavel Rovinsky, *Черногорія въ ея прошломъ и настоя
 
 #reference
 https://en.wikipedia.org/wiki/Zduha%C4%87
+
+#proposed-tags
+folklore

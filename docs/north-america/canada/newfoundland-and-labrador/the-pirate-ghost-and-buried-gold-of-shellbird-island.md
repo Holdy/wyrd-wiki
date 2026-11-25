@@ -18,3 +18,6 @@ Frank Galgay and Michael McCarthy, Buried Treasures of Newfoundland and Labrador
 
 #reference
 https://www.theadventureblog.ca/2013/11/pirates-of-shellbird-island.html
+
+#proposed-tags
+haunting

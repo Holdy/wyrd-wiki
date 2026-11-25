@@ -15,3 +15,6 @@ None.
 
 #reference
 https://cruxnow.com/uncategorized/2017/10/not-great-pumpkin-halloween-tale-try-vatican-curse
+
+#proposed-tags
+curse

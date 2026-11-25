@@ -19,3 +19,6 @@ None.
 
 #reference
 https://www.statenews.org/news/2023-10-12/how-the-ghosts-of-moonville-are-keeping-the-towns-history-alive
+
+#proposed-tags
+haunting

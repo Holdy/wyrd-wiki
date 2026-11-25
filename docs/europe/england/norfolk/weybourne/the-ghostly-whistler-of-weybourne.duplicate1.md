@@ -14,3 +14,5 @@ Europe/England/Norfolk/Weybourne
 None.
 #reference
 https://www.norfolkparadise.com/post/phantom-fairies-and-ghosts-on-the-coast-at-blakeney
+#proposed-tags
+haunting

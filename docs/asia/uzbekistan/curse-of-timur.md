@@ -15,3 +15,6 @@ J. W. Ocker, *Cursed Objects: Strange but True Stories of the World's Most Infam
 
 #reference
 https://en.wikipedia.org/wiki/Curse_of_Timur
+
+#proposed-tags
+curse

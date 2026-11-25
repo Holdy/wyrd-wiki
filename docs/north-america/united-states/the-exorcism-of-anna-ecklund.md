@@ -18,3 +18,6 @@ Carl Vogl, *Begone, Satan!*
 
 #reference
 https://www.darkhistories.com/the-exorcism-of-anna-ecklund/
+
+#proposed-tags
+possession

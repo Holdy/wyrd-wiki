@@ -18,3 +18,6 @@ José Antonio Pulido, *13 Leyendas Urbanas de San Cristóbal*.
 
 #reference
 https://lanacionweb.com/regional/muchos-espantos-aparecidos-y-brujas-todavia-se-mantienen-en-san-cristobal/
+
+#proposed-tags
+possession

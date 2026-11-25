@@ -10,3 +10,5 @@ Paulucci's Wayland Bar & Grill is located on Gore Street in Thunder Bay, Ontario
 None.
 #reference
 https://www.thewalleye.ca/stories/haunted-thunder-bay
+#proposed-tags
+haunting

@@ -20,3 +20,6 @@ https://jerome23.wordpress.com/2010/01/18/a-gloucester-road-ghost/
 
 #coordinates
 51.874083079203345, -2.210552016790716
+
+#proposed-tags
+haunting

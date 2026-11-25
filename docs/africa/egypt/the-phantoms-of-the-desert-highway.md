@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.el-shai.com/haunted-places-in-egypt/
+
+#proposed-tags
+haunting

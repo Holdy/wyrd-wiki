@@ -18,3 +18,6 @@ White Dragon Magazine ("The Enchanted Crossroads" by Liam Rogers, citing Paul De
 
 #reference
 http://www.whitedragon.org.uk/articles/crossroad.htm
+
+#proposed-tags
+folklore

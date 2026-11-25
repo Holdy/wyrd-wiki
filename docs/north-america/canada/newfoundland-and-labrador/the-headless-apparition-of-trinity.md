@@ -18,3 +18,6 @@ Near Paddy Murphy's historic home in the town of Trinity, Newfoundland and Labra
 
 #reference
 https://collections.mun.ca/digital/collection/telegram20/id/27457/rec/21
+
+#proposed-tags
+haunting

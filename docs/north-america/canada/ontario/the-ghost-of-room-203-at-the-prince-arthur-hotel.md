@@ -10,3 +10,5 @@ The Prince Arthur Hotel is located at 29 Cumberland Street North in Thunder Bay,
 None.
 #reference
 https://northernwilds.com/strange-tales-ghostly-encounters-and-strange-hauntings/
+#proposed-tags
+haunting

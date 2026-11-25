@@ -18,3 +18,6 @@ None.
 
 #reference
 https://vocal.media/horror/the-haunted-history-of-stull-cemetery-kansas-gateway-to-hell-and-its-ghostly-legends
+
+#proposed-tags
+folklore

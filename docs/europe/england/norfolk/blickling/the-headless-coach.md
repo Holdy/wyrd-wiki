@@ -14,3 +14,5 @@ Europe/England/Norfolk/Blickling
 None.
 #reference
 https://thefolkloremap.com/england/norfolk/
+#proposed-tags
+haunting

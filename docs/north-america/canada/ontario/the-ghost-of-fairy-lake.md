@@ -18,3 +18,6 @@ None.
 
 #reference
 https://sideroadsofmuskoka.wordpress.com/fall/haunted-muskoka-cont/
+
+#proposed-tags
+haunting

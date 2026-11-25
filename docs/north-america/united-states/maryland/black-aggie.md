@@ -18,3 +18,6 @@ Spooky Maryland by S.E. Schlosser.
 
 #reference
 https://www.americanfolklore.net/black-aggie/
+
+#proposed-tags
+curse

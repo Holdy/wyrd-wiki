@@ -20,3 +20,6 @@ https://www.marevar.hu/hu/
 
 #coordinates
 46.225346917638824, 18.322001861438974
+
+#proposed-tags
+curse

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.onlyinyourstate.com/experiences/montana/hitchhiker-of-black-horse-lake-mt
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://visitoxfordms.com/blog/ghost-stories-of-oxford/
+
+#proposed-tags
+haunting

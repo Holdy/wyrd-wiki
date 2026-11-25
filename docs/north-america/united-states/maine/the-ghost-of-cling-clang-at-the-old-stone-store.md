@@ -18,3 +18,6 @@ The Old Stone Store, located in Sullivan Harbor, Maine.
 
 #reference
 https://sullivansorrentohistory.org/pages/5359
+
+#proposed-tags
+haunting

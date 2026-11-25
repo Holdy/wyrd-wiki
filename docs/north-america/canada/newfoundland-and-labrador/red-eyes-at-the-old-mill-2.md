@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.productofnewfoundland.ca/articles/Newfoundland-scary-stories
+
+#proposed-tags
+haunting

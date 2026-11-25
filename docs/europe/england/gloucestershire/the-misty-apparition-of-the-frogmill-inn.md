@@ -18,3 +18,6 @@ None.
 
 #reference
 http://www.paullee.com/ghosts/hotels.php
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.hoteldel.com/blog/the-dels-true-ghost-story/
+
+#proposed-tags
+haunting

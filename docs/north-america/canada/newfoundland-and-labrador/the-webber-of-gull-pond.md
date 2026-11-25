@@ -18,3 +18,6 @@ John Ashton, "The Webber Cycle in Western Newfoundland" (Contemporary Legend, 20
 
 #reference
 http://www.dalejarvis.ca/2016/11/meet-webber-newfoundlands-creepiest.html
+
+#proposed-tags
+folklore

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://factschology.com/mmm-podcast-articles/black-angel-cemetery-iowa
+
+#proposed-tags
+curse

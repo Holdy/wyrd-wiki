@@ -14,3 +14,5 @@ Europe/England/Leicestershire/Husbands Bosworth
 None.
 #reference
 https://anniewhitehead2.blogspot.com/2017/11/noises-off-folklore-ghostly-goings-on.html
+#proposed-tags
+haunting

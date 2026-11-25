@@ -18,3 +18,6 @@ None.
 
 #reference
 https://frightfind.com/grand-union-hotel/
+
+#proposed-tags
+haunting

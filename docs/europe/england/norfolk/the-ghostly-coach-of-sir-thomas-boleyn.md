@@ -18,3 +18,6 @@ Thomas Firminger Thiselton-Dyer, The Ghost World
 
 #reference
 https://timelesstravelsteps.com/ghosts-of-blickling-hall-norfolk/
+
+#proposed-tags
+haunting

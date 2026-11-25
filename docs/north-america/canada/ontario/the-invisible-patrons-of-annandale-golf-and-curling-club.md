@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.theparanormalseekers.ca/places-weve-investigated.html
+
+#proposed-tags
+haunting

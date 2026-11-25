@@ -18,3 +18,6 @@ Margaret Helen James, *Bogie Tales of East Anglia* (1891).
 
 #reference
 https://www.norfolkfolkloresociety.co.uk/post/the-shapeshifting-horror-of-the-hateful-thing-in-geldeston
+
+#proposed-tags
+folklore

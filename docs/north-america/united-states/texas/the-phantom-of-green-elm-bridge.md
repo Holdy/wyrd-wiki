@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.themoonlitroad.com/haunting-green-elm-cemetery-bridge-texas-ghost-story/
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ F. W. Sprecher, Yearbook, Alpine Club.
 
 #reference
 https://stgallenmyths.com/2021/07/14/246-eternally-cursed/
+
+#proposed-tags
+curse

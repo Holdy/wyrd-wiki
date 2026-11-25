@@ -18,3 +18,6 @@ Walter Barrett, *Tales from the Fens* (1963)
 
 #reference
 https://www.norfolkfolkloresociety.co.uk/post/the-spectral-wolf-of-southery
+
+#proposed-tags
+haunting

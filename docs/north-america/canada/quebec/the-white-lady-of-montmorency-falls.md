@@ -15,3 +15,6 @@ None.
 
 #reference
 https://moonmausoleum.com/the-hauntings-of-the-chute-de-la-dame-blanche/
+
+#proposed-tags
+haunting

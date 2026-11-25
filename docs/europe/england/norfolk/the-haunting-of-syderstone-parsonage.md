@@ -18,3 +18,6 @@ Syderstone Parsonage (the old rectory building) located in the village of Syders
 
 #reference
 https://www.edp24.co.uk/lifestyle/20783577.weird-norfolk-poltergeist-terrorised-norfolk-parsonage/
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ The lonely cliff-edge and coastal path between Bacton and Mundesley in Norfolk, 
 
 #reference
 https://www.edp24.co.uk/lifestyle/20619282.norfolk-cliff-haunted-ghostly-coastguard/
+
+#proposed-tags
+haunting

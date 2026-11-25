@@ -18,3 +18,6 @@ Lily Marion Newton, *Faraway Sandy Trails*.
 
 #reference
 https://padlangsnamibia.com/padlangs-namibia/on-the-road-with-faraway-sandy-trails-the-ghost-tales-of-lake-otjikoto
+
+#proposed-tags
+haunting

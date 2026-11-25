@@ -18,3 +18,6 @@ None.
 
 #reference
 https://backyardhistory.ca/articles/the-ghost-of-ryans-castle/
+
+#proposed-tags
+haunting

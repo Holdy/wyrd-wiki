@@ -18,3 +18,6 @@ Ben Sigurdson, "The ghosts of New Iceland" (Winnipeg Free Press).
 
 #reference
 https://www.winnipegfreepress.com/arts-and-life/2023/08/04/the-ghosts-of-new-iceland
+
+#proposed-tags
+haunting

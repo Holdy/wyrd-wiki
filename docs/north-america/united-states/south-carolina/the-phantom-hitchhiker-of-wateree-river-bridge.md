@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.onlyinyourstate.com/experiences/south-carolina/haunted-roads-sc
+
+#proposed-tags
+haunting

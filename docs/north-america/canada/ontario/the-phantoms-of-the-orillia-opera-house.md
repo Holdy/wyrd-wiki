@@ -18,3 +18,6 @@ None.
 
 #reference
 https://experience.simcoe.ca/exploring-the-shadows-dark-tourism-in-simcoe-county/
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ https://blueridgetales.com/the-curse-of-the-coffin/
 
 #coordinates
 36.97065016687592, -82.56060760905147
+
+#proposed-tags
+curse

@@ -15,3 +15,6 @@ Local oral legend documented by regional historians and the Bruce County Museum 
 
 #reference
 https://www.brucemuseum.ca/collection/the-corran/
+
+#proposed-tags
+haunting

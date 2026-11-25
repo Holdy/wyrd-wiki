@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.wnypapers.com/news/article/2014/10/09/117930/old-fort-niagara-haunted-fortress-brings-ghost-stories-to-life
+
+#proposed-tags
+haunting

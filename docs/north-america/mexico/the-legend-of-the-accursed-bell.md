@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.gutenberg.org/files/45852/45852-h/45852-h.htm
+
+#proposed-tags
+curse

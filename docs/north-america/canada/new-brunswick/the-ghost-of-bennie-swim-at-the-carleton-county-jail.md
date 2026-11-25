@@ -18,3 +18,6 @@ None.
 
 #reference
 https://mynewbrunswick.ca/carleton-county-courthouse-woodstock/
+
+#proposed-tags
+haunting

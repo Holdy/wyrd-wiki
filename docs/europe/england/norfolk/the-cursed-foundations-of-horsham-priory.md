@@ -18,3 +18,6 @@ Sir William Dugdale, Monasticon Anglicanum (1817-30), Vol.3, p.636.
 
 #reference
 https://www.hiddenea.com/norfolkh.htm
+
+#proposed-tags
+curse

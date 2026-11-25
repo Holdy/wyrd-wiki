@@ -18,3 +18,6 @@ Spooky New Jersey by S.E. Schlosser
 
 #reference
 https://www.americanfolklore.net/ghosts-of-ringwood-manor/
+
+#proposed-tags
+haunting

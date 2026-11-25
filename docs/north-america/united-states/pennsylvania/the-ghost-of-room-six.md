@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.loganinn.com/blog/is-the-logan-inn-haunted-the-stories-behind-new-hopes-most-historic-hotel
+
+#proposed-tags
+haunting

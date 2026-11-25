@@ -18,3 +18,6 @@ https://www.eadt.co.uk/news/21426426.weird-suffolk-cannot-get-memory-horrible-sn
 
 #coordinates
 52.50987879497505, 1.730542576432698
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ Andrew Hind, Silver and Ghosts: Creepy Cobalt and Region.
 
 #reference
 https://northernontario.travel/northeastern-ontario/weekenders-guide-haunted-cobalt
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://whalehouse.ca/blogs/blog/shipwrecks-and-ghost-ships-of-southern-newfoundland
+
+#proposed-tags
+haunting

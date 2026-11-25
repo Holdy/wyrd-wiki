@@ -20,3 +20,6 @@ https://www.edp24.co.uk/news/20719997.weird-norfolk-ghost-riding-horse-guards-le
 
 #coordinates
 52.59892975584947, 1.3636978067364742
+
+#proposed-tags
+haunting

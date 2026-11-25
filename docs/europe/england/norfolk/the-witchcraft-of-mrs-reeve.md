@@ -18,3 +18,6 @@ The hamlet of Lakes End in the parish of Upwell, Norfolk, where Bob Crawford wor
 
 #reference
 https://capturingcambridge.org/further-afield/lakes-end-norfolk/
+
+#proposed-tags
+curse

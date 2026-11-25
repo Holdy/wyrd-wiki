@@ -18,3 +18,6 @@ Kelly Lidji, *Maggie, I Have Your Baby: The Haunting Of Maggie’s Bridge*.
 
 #reference
 https://chesapeakeghosts.com/maggies-bridge-woodland-de/
+
+#proposed-tags
+haunting

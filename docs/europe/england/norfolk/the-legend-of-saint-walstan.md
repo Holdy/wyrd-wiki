@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.bawburghvillage.co.uk/church/st-walstan
+
+#proposed-tags
+folklore

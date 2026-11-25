@@ -18,3 +18,6 @@ None.
 
 #reference
 https://paranormaltraveler.com/1076/benson-grist-mill-haunted-pioneer-landmark-in-tooele-county/
+
+#proposed-tags
+haunting

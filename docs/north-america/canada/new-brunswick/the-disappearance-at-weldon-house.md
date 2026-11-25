@@ -18,3 +18,6 @@ The historic Weldon House site on Weldon Street in Shediac, New Brunswick.
 
 #reference
 https://www.instagram.com/p/DYo-kolmYzc/?hl=en
+
+#proposed-tags
+folklore

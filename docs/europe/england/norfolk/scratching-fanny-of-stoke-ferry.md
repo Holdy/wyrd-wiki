@@ -18,3 +18,6 @@ None.
 
 #reference
 https://stokeferrydhg.org/scratching-fanny-of-stoke-ferry/
+
+#proposed-tags
+haunting

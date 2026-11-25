@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.news24.com/business/friends-friction-swaziland-is-a-true-kingdom-of-mystique-20170827-2
+
+#proposed-tags
+haunting

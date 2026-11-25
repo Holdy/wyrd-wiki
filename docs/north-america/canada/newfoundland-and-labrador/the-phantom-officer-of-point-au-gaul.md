@@ -18,3 +18,6 @@ P. J. Kinsella, *Some Superstitions and Traditions of Newfoundland: A Collection
 
 #reference
 https://collections.mun.ca/digital/collection/cns/id/74505/rec/5
+
+#proposed-tags
+haunting

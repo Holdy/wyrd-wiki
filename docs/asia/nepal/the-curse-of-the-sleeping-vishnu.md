@@ -18,3 +18,6 @@ None.
 
 #reference
 https://en.wikipedia.org/wiki/Budhanilkantha_Temple
+
+#proposed-tags
+curse

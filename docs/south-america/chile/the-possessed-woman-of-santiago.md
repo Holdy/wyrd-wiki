@@ -18,3 +18,6 @@ José Raimundo Zisternas, *La endemoniada de Santiago*
 
 #reference
 https://www.lacuarta.com/paranormal/noticia/la-endemoniada-de-santiago-el-primer-exorcismo-documentado-en-chile/5LKATYO62JAC7PM4DM5PRDL6GE/
+
+#proposed-tags
+curse

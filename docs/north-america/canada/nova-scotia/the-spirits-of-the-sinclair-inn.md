@@ -18,3 +18,6 @@ None.
 
 #reference
 https://annapolisheritagesociety.com/sinclair-inn-museum/
+
+#proposed-tags
+haunting

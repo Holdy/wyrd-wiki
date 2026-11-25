@@ -19,3 +19,6 @@ None.
 
 #reference
 https://ludchurchmyblog.wordpress.com/places-further-afield/ghosts-and-legends-of-the-norfolk-broads/about/the-face-in-barton-broad/
+
+#proposed-tags
+haunting

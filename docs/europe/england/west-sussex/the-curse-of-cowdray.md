@@ -18,3 +18,6 @@ https://sussexexclusive.com/cowdray-heritage-ruins/
 
 #coordinates
 50.98773868505571, -0.7320017669327371
+
+#proposed-tags
+curse

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://horaenpunto.com/la-historia-detras-del-aterrador-castillo-de-la-alboraya/
+
+#proposed-tags
+curse

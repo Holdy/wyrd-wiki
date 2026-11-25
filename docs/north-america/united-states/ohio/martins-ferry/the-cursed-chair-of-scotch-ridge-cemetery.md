@@ -19,3 +19,6 @@ None.
 
 #reference
 https://ledenews.com/the-valleys-whispered-tales/
+
+#proposed-tags
+curse

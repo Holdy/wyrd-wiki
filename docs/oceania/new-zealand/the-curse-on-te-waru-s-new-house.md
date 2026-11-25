@@ -18,3 +18,6 @@ Hon. Sir Māui Pōmare and James Cowan, *Legends of the Maori*
 
 #reference
 https://steemit.com/history/@len.george/the-curse-on-te-waru-s-new-house
+
+#proposed-tags
+curse

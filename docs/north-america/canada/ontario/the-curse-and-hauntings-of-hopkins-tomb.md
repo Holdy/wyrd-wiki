@@ -18,3 +18,6 @@ None.
 
 #reference
 https://hamiltonparanormal.com/hopkins1.html
+
+#proposed-tags
+curse

@@ -15,3 +15,6 @@ None.
 
 #reference
 https://medium.com/@shash-wat2206/the-legend-of-the-snake-rock-khong-long-lake-thailand-9da7492b1f38
+
+#proposed-tags
+curse

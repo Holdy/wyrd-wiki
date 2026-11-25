@@ -18,3 +18,6 @@ Backyard History: Forgotten Stories From Atlantic Canada’s Past Volume Two by 
 
 #reference
 https://backyardhistory.ca/articles/the-ghostly-fire-ship-of-the-baie-des-chaleurs/
+
+#proposed-tags
+haunting

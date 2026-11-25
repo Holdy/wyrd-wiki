@@ -15,3 +15,6 @@ Katharine Berry Judson, *Myths and Legends of British North America*.
 
 #reference
 https://en.wikisource.org/wiki/Myths_and_Legends_of_British_North_America/Tradition_of_Iroquois_Falls_(Eastern_Cree)
+
+#proposed-tags
+folklore

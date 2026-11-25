@@ -18,3 +18,6 @@ Will O' The Wisp - Folk Tales and Legends of New Brunswick by Carole Spray (1979
 
 #reference
 http://www.rubycusack.com/issue547A.html
+
+#proposed-tags
+folklore

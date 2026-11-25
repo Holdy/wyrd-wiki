@@ -18,3 +18,6 @@ https://carthagemagazine.com/tunisian-myths-uncovered/
 
 #coordinates
 36.854930812673004, 10.333903760818
+
+#proposed-tags
+curse

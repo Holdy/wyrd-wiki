@@ -15,3 +15,6 @@ None.
 
 #reference
 https://koccult.com/creatures/jayu-ro-ghost
+
+#proposed-tags
+haunting

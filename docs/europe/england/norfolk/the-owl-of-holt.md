@@ -18,3 +18,6 @@ Enid Porter: 'Folklore of East Anglia' (Batsford, 1974), p.129-30.
 
 #reference
 https://www.hiddenea.com/norfolkh.htm
+
+#proposed-tags
+folklore

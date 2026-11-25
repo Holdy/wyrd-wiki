@@ -18,3 +18,6 @@ Tradiciones de la Ciudad de Gracias, Lempira by Juan-Carlos Torres.
 
 #reference
 https://www.graciaslempira.com/blog/leyenda-del-bulero.html
+
+#proposed-tags
+curse

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.americanhauntingsink.com/dudleytown
+
+#proposed-tags
+curse

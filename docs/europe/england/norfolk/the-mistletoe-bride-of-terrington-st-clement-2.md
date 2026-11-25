@@ -18,3 +18,6 @@ Thomas Haynes Bayly, *The Mistletoe Bough*; *The East Anglian Magazine* (1946).
 
 #reference
 https://norfolkfolkloresociety.substack.com/p/norfolk-folklore-society-november-afb
+
+#proposed-tags
+haunting

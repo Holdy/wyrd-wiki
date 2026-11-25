@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.legendsofamerica.com/mo-spooklight/
+
+#proposed-tags
+devil

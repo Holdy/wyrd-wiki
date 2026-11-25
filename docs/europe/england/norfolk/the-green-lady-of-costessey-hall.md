@@ -18,3 +18,6 @@ Ernest Gage, *Costessey Hall: A Retrospect of the Jernegans, Jeringhams and Staf
 
 #reference
 https://www.norfolkfolkloresociety.co.uk/post/the-green-lady-of-costessey-hall
+
+#proposed-tags
+curse

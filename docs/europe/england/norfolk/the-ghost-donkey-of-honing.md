@@ -18,3 +18,6 @@ Weird Norfolk by Stacia Briggs and Siofra Connor (originally published in the Ea
 
 #reference
 https://www.edp24.co.uk/news/20714245.weird-norfolk-ghost-donkey-honing/
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ Chris Woodyard, *Haunted Ohio III: Still More Ghostly Tales from the Buckeye Sta
 
 #reference
 http://hauntedohiobooks.com/news/featureless-horror-road-ghost/
+
+#proposed-tags
+haunted-road

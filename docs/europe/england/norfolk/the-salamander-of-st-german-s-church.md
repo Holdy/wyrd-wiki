@@ -18,3 +18,6 @@ None.
 
 #reference
 https://blosslynspage.wordpress.com/2013/04/15/salamander-of-st-germans-parish-church/
+
+#proposed-tags
+folklore

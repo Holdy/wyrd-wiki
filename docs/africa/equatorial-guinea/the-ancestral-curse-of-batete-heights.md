@@ -18,3 +18,6 @@ Father Antonio Aymemí, *Los Bubis en Fernando Poo* (Imprenta de Galo Saez, Madr
 
 #reference
 https://www.thebubis.com/Chapters%2026%20to%2028.html
+
+#proposed-tags
+curse

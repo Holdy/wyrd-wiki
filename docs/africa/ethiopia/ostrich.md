@@ -18,3 +18,6 @@ The road directly in front of the National Palace in Addis Ababa, Ethiopia.
 
 #reference
 https://ink19.com/2020/09/magazine/print-reviews/fzddes-addis-ababa-noir/
+
+#proposed-tags
+haunting

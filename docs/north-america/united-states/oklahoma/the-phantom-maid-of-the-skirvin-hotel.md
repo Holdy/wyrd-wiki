@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.legendsofamerica.com/ok-skirvinhotel/
+
+#proposed-tags
+haunting

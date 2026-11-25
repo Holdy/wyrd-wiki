@@ -18,3 +18,6 @@ Ghost Stories of Newfoundland and Labrador by Edward Butts
 
 #reference
 https://mysteriesofcanada.com/newfoundland/the-treasure-of-shellbird-island/
+
+#proposed-tags
+haunting

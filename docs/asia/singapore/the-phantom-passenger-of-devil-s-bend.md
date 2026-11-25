@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.motorist.sg/article/961/7-haunted-roads-in-singapore-to-avoid-at-night-during-the-hungry-ghost-festival?srsltid=AfmBOorD2vQLdRnQoRatZDIMiwHwf71WGt3ky3aAHV0goaVO7l_QsSuH
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ Rev. William J. Lockyear, *St. John's Evening Telegram* (July 22, 1922) and Wils
 
 #reference
 https://www.productofnewfoundland.ca/articles/mockbeggar
+
+#proposed-tags
+haunting

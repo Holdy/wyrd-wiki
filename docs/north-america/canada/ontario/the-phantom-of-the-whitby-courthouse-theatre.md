@@ -15,3 +15,6 @@ None.
 
 #reference
 https://globalnews.ca/news/6103910/whitby-centennial-building-ghosts/
+
+#proposed-tags
+haunting

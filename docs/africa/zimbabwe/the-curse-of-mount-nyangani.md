@@ -18,3 +18,6 @@ https://zambianobserver.com/the-curse-of-nyangani-mountain-inside-zimbabwes-most
 
 #coordinates
 -18.29556322471136, 32.841935463198546
+
+#proposed-tags
+curse

@@ -18,3 +18,6 @@ Barrie Historical Archive via BarrieToday.
 
 #reference
 https://www.barrietoday.com/columns/remember-this/remember-this-slightly-spooky-stories-justice-for-elizabeth-4498456
+
+#proposed-tags
+haunting

@@ -12,3 +12,6 @@ Oconee/Pickens counties, SC
 
 #reference
 https://www.blueridgeoutdoors.com/go-outside/sunken-secrets-the-underwater-ghost-towns-of-the-blue-r
+
+#proposed-tags
+sunken-settlement

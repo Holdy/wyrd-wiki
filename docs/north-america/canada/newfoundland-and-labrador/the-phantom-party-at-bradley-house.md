@@ -18,3 +18,6 @@ None.
 
 #reference
 http://www.dalejarvis.ca/2013/05/four-favourite-haunted-spots-in.html
+
+#proposed-tags
+haunting

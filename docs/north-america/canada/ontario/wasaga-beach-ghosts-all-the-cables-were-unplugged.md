@@ -15,3 +15,6 @@ Submitted by Amanda to Michelle McKay Paranormal (ColdSpot), published June 4, 2
 
 #reference
 https://coldspot.org/2012/06/04/true-ghost-story-wasaga-beach-georgian-bay-ontario-canada-all-the-cables-were-unplugged/
+
+#proposed-tags
+haunting

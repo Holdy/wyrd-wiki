@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.visitwestside.com/events/the-wild-wild-westside-ghostly-walk/
+
+#proposed-tags
+folklore

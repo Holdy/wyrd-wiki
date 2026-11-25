@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.queensjournal.ca/kingstons-most-haunted/
+
+#proposed-tags
+haunting

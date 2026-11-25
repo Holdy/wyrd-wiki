@@ -18,3 +18,6 @@ Isaiah W. Wilson's *A Geography and History of Digby County*.
 
 #reference
 https://ns-ghost-stories.wixsite.com/folklore-and-legends/post/the-story-of-edith-ghost-story
+
+#proposed-tags
+haunting

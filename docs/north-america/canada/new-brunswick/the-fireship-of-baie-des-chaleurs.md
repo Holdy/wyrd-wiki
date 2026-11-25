@@ -18,3 +18,6 @@ Fonds Catherine-Jolicoeur, Université de Moncton; Bulletin of the Natural Histo
 
 #reference
 https://en.wikipedia.org/wiki/Fireship_of_Baie_des_Chaleurs
+
+#proposed-tags
+haunting

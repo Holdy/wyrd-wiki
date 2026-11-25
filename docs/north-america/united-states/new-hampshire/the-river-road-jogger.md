@@ -18,3 +18,6 @@ River Road runs alongside the Merrimack River in Manchester, New Hampshire.
 
 #reference
 https://dkparanormal.wordpress.com/2015/09/28/haunted-new-england-the-river-road-jogger/
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.nwonewswatch.com/local-news/kenoras-spooky-season-begins-early-7498399
+
+#proposed-tags
+haunting

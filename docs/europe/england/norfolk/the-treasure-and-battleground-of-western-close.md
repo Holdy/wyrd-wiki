@@ -18,3 +18,6 @@ None.
 
 #reference
 http://www.feltwell.net/feltwell2/written/western_close.htm
+
+#proposed-tags
+folklore

@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.nationthailand.com/news/general/40052136
+
+#proposed-tags
+curse

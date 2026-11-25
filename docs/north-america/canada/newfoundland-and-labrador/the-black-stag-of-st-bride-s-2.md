@@ -18,3 +18,6 @@ James McGrath, "The Black Stag -- A Ghost Story", *Newfoundland Quarterly* (1910
 
 #reference
 https://www.productofnewfoundland.ca/articles/black-stag
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.lamacchiavacationrentals.com/haunted-houses-on-cape-cod/
+
+#proposed-tags
+folklore

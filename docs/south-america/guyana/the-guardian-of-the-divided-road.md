@@ -20,3 +20,6 @@ https://www.stabroeknews.com/2016/03/13/features/silk-cotton-tree/
 
 #coordinates
 6.609766429135932, -57.83317449794368
+
+#proposed-tags
+curse

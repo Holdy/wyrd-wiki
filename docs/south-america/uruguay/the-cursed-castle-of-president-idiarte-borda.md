@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.latimes.com/espanol/internacional/articulo/2020-08-03/sabias-que-en-uruguay-existe-un-castillo-maldito-que-pertenecio-al-unico-presidente-asesinado-de-ese-pais
+
+#proposed-tags
+curse

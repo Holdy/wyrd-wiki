@@ -18,3 +18,6 @@ https://www.americanhauntingsink.com/cornstalk
 
 #coordinates
 38.839315704551694, -82.14076722111987
+
+#proposed-tags
+curse

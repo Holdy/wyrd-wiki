@@ -18,3 +18,6 @@ None.
 
 #reference
 https://moonmausoleum.com/the-hitchhiking-woman-in-white-in-palavas-les-flots/
+
+#proposed-tags
+haunted-road

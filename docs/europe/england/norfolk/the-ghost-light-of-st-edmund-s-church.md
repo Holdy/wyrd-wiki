@@ -18,3 +18,6 @@ Weird Norfolk (Eastern Daily Press).
 
 #reference
 https://www.edp24.co.uk/lifestyle/20712215.weird-norfolk-ghost-light-thurne-church/
+
+#proposed-tags
+haunting

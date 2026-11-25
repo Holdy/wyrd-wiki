@@ -19,3 +19,6 @@ None.
 
 #reference
 https://www.ghostsofamerica.com/4/Ohio_Ashville_ghost_sightings6.html
+
+#proposed-tags
+haunting

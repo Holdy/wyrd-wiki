@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.cbc.ca/news/canada/newfoundland-labrador/nl-haunting-of-carbonear-house-1.5763183
+
+#proposed-tags
+haunting

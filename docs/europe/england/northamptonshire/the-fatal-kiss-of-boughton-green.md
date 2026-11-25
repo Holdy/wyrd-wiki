@@ -18,3 +18,6 @@ https://beyondthelychgate.wordpress.com/tag/northamptonshire-folklore/
 
 #coordinates
 52.28363721450921, -0.8802120913879145
+
+#proposed-tags
+haunting

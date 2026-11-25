@@ -10,3 +10,5 @@ A historic house on Archibald Street South in Thunder Bay, Ontario.
 None.
 #reference
 https://northernwilds.com/strange-tales-ghostly-encounters-and-strange-hauntings/
+#proposed-tags
+haunting

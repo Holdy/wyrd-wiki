@@ -18,3 +18,6 @@ https://www.tainmuseum.org.uk/article.php?id=313
 
 #coordinates
 57.67677965603287, -4.02569054731199
+
+#proposed-tags
+haunting

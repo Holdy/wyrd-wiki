@@ -18,3 +18,6 @@ Spooky Stories & Ghostly Accounts from Newmarket and Vicinity by Robert Terence 
 
 #reference
 https://www.newmarkettoday.ca/remember-this/most-of-newmarkets-ghosts-are-friendly-1824132
+
+#proposed-tags
+haunting

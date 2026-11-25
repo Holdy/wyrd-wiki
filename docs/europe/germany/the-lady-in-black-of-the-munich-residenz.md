@@ -18,3 +18,6 @@ Detlef Willand, *Die Schwarze Frau in der Münchner Residenz*.
 
 #reference
 https://moonmausoleum.com/the-lady-in-black-at-the-munich-residenz-and-the-wittelsbach-curse/
+
+#proposed-tags
+curse

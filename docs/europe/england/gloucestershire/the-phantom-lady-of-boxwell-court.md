@@ -18,3 +18,6 @@ Boxwell Court is a historic manor house situated in the secluded village of Boxw
 
 #reference
 http://endless-genealogies.blogspot.com/2011/08/huntleys-of-boxwell-court.html
+
+#proposed-tags
+haunting

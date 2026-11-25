@@ -15,3 +15,6 @@ Haunted Museums & Galleries of Ontario by Andrew Hind.
 
 #reference
 https://www.theparanormalseekers.ca/places-weve-investigated.html
+
+#proposed-tags
+haunting

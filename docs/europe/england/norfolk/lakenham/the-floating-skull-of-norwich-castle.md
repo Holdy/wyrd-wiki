@@ -19,3 +19,6 @@ None.
 
 #reference
 https://www.fakenhamtimes.co.uk/lifestyle/7-haunted-places-in-norfolk-6397318/
+
+#proposed-tags
+haunting

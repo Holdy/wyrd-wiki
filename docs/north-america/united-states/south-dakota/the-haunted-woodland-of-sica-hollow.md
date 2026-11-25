@@ -18,3 +18,6 @@ Written by Wambdi Wicasa (Father Stanislaus Maudlin) from the American Indian Cu
 
 #reference
 https://www.legendsofamerica.com/sd-legendsicahollow/
+
+#proposed-tags
+folklore

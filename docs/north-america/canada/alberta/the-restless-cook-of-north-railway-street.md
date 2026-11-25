@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.westernwheel.ca/entertainment-news/walk-will-uncover-okotoks-haunted-history-1523865
+
+#proposed-tags
+haunting

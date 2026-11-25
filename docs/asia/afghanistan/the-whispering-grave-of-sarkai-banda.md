@@ -18,3 +18,6 @@ https://vocal.media/horror/the-whispering-grave-of-spin-ghar
 
 #tags
 #fiction
+
+#proposed-tags
+folklore

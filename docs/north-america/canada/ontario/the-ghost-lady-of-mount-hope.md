@@ -15,3 +15,6 @@ Fort Frances Times column archive.
 
 #reference
 https://fftimes.com/news/they-say-the-ghost-lady-is-still-there/
+
+#proposed-tags
+haunting

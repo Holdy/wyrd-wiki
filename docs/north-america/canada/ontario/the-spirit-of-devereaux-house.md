@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.theifp.ca/news/local-paranormal-investigators-reveal-allegedly-haunted-places-in-georgetown/article_1a927116-f276-549b-8154-690a79d6d8f2.html
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ Chestnut Hill Cemetery is located off Chestnut Hill Road in Exeter, Rhode Island
 
 #reference
 https://newengland.com/yankee/history/vampire-mercy-brown-rhode-island/
+
+#proposed-tags
+curse

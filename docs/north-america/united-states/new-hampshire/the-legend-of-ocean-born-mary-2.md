@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.nhmagazine.com/the-most-haunted-places-in-new-hampshire/
+
+#proposed-tags
+folklore

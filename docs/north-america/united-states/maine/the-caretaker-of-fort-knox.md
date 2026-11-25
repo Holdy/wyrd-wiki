@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.legendsofamerica.com/fort-knox-maine/
+
+#proposed-tags
+haunting

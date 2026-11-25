@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.yourghoststories.com/real-ghost-story.php?story=16364
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ Parsons' Hill, located just past the church and graveyard in Salmon Cove, Newfou
 
 #reference
 https://www.historic-wabana.com/woman-in-white.html
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://cranbrooktownsman.com/2014/05/30/the-ghosts-of-city-hall/
+
+#proposed-tags
+haunting

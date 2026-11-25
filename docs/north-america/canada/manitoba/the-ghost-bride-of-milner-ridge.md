@@ -18,3 +18,6 @@ None.
 
 #reference
 https://discoverlacdubonnet.wordpress.com/2022/10/31/the-ghost-bride-of-milner-ridge/
+
+#proposed-tags
+haunting

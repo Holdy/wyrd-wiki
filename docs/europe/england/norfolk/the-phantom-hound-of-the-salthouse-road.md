@@ -18,3 +18,6 @@ James Wentworth Day: 'Black Shuck', in East Anglian Magazine, Vol. 21, No. 11 (S
 
 #reference
 https://www.hiddenea.com/shuckland/salthouse.htm
+
+#proposed-tags
+haunting

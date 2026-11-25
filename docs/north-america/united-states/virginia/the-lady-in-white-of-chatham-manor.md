@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.legendsofamerica.com/va-chathammanor/
+
+#proposed-tags
+haunting

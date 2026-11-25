@@ -18,3 +18,6 @@ Recounted in local oral history collections and regional historical accounts.
 
 #reference
 https://alchetron.com/Trepassey
+
+#proposed-tags
+haunting

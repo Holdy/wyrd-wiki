@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.greatyarmouthmercury.co.uk/news/21092377.amazing-photo-ghostly-presence-north-norfolk-church/
+
+#proposed-tags
+haunting

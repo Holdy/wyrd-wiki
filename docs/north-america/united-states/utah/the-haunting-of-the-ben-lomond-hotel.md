@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.visitutah.com/articles/myths-legends-ogden
+
+#proposed-tags
+folklore

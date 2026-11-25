@@ -15,3 +15,6 @@ None.
 
 #reference
 https://moncharlevoix.net/chroniques/secrets-dici-une-maison-hantee-a-baie-saint-paul-6-33
+
+#proposed-tags
+folklore

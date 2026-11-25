@@ -15,3 +15,6 @@ None.
 
 #reference
 https://huetoptours.com/thien-mu-pagoda-love-curse/
+
+#proposed-tags
+curse

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://francoismavilos.com/quand-les-morts-refusent-de-partir-legendes-urbaines-du-gabon-contemporain/
+
+#proposed-tags
+haunted-road

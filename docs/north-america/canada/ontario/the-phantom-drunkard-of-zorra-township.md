@@ -15,3 +15,6 @@ Oxford County Archives blog ("Myths and Legends, and Lore oh my!").
 
 #reference
 https://woodstocknewsgroup.weebly.com/ghost.html
+
+#proposed-tags
+haunting

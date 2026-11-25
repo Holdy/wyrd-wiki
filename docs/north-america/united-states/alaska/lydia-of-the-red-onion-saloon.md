@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.jahernandez.com/posts/lydias-ghost-at-red-onion-saloon
+
+#proposed-tags
+haunting

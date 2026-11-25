@@ -18,3 +18,6 @@ None.
 
 #reference
 https://moonmausoleum.com/the-lady-in-white-haunting-ebersberg-forest/
+
+#proposed-tags
+haunting

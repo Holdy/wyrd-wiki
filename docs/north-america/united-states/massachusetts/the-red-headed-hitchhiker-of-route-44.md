@@ -18,3 +18,6 @@ Thomas D'Agostino, *Haunted Massachusetts*; Joseph Citro, *Weird New England*.
 
 #reference
 https://www.americanfolklore.net/the-hitchhiker/
+
+#proposed-tags
+haunted-road

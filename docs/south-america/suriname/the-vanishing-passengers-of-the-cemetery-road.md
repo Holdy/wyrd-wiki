@@ -18,3 +18,6 @@ Melville J. Herskovits and Frances S. Herskovits, *Suriname Folk-Lore* (1936).
 
 #reference
 https://www.dbnl.org/tekst/hers005suri01_01/hers005suri01_01_0017.php
+
+#proposed-tags
+haunted-road

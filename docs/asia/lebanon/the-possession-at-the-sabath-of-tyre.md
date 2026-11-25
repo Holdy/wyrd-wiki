@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.paranormalarabia.com/en/articles/2025/05/the-archway-of-the-jinn-in-tyre
+
+#proposed-tags
+possession

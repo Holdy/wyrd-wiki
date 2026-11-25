@@ -18,3 +18,6 @@ All Saints Church and the village sign site in Wreningham, Norfolk, UK.
 
 #reference
 https://wreninghamheritage.uk/index.php/reading-room/
+
+#proposed-tags
+witch

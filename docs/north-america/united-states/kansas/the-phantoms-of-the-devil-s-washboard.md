@@ -18,3 +18,6 @@ None.
 
 #reference
 https://terrorhousehaunt.com/2017-haunted-kansas-road-trip/
+
+#proposed-tags
+haunting

@@ -15,3 +15,6 @@ Arvid August Afzelius, *Swenska Folkets Sago-Häfder*, vol. 3 (1845) and *Volkss
 
 #reference
 https://sites.pitt.edu/~dash/type1676.html
+
+#proposed-tags
+haunting

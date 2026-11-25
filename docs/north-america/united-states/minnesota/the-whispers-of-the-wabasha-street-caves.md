@@ -18,3 +18,6 @@ None.
 
 #reference
 https://paranormaltraveler.com/1509/wabasha-street-caves-a-haunting-history-of-gangsters-and-ghosts/
+
+#proposed-tags
+haunting

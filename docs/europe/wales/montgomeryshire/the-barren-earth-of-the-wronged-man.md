@@ -18,3 +18,6 @@ https://www.midwalesmyway.com/robbersgrave
 
 #coordinates
 52.561131 , -3.1468860
+
+#proposed-tags
+curse

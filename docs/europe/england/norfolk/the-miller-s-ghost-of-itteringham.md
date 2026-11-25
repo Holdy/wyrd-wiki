@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.norfolkmills.co.uk/Watermills/itteringham-ghost.html
+
+#proposed-tags
+haunting

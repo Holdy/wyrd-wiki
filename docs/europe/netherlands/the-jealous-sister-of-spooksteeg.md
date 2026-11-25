@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.icysedgwick.com/amsterdam-ghost-stories/
+
+#proposed-tags
+haunting

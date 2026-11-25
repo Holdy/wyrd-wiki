@@ -18,3 +18,6 @@ None.
 
 #reference
 https://ghostcitytours.com/portland-oregon/haunted-portland-oregon/white-eagle-saloon-haunted/
+
+#proposed-tags
+haunting

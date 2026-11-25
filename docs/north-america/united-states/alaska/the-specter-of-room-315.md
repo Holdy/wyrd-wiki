@@ -18,3 +18,6 @@ Bjorn Dihle, Haunted Inside Passage.
 
 #reference
 https://alaskapublic.org/news/2018-10-27/ak-the-haunting-of-alaskan-hotels-room-315
+
+#proposed-tags
+haunting

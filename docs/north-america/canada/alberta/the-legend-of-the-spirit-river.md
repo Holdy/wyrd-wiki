@@ -18,3 +18,6 @@ None.
 
 #reference
 https://townspirit.wordpress.com/2011/10/25/the-legend-of-spirit-river/
+
+#proposed-tags
+folklore

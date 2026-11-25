@@ -18,3 +18,6 @@ https://thefairytaletraveler.com/2014/06/25/perthshire-scotland-killiecrankie-le
 
 #coordinates
 56.74211342418056, -3.7784845422973685
+
+#proposed-tags
+haunting

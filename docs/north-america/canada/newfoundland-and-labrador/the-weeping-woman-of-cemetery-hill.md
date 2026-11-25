@@ -18,3 +18,6 @@ Barbara Rieti, *Making Witches: Newfoundland Traditions of Spells and Counterspe
 
 #reference
 http://www.dalejarvis.ca/2012/04/story-of-witch-bottles-from-colliers.html
+
+#proposed-tags
+haunting

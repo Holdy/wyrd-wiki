@@ -18,3 +18,6 @@ John Weever, *Ancient Funerall Monuments* (1631); *The History of Thomas Hickath
 
 #reference
 https://www.hiddenea.com/quest1.htm
+
+#proposed-tags
+folklore

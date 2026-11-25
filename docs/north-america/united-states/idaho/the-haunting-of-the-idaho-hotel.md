@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.historicsilvercityidaho.com/idahohotel.html
+
+#proposed-tags
+haunting

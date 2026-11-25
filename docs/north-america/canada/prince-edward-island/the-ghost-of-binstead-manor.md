@@ -15,3 +15,6 @@ Backyard History: Rebellious Women In The Maritimes (originally documented in fi
 
 #reference
 https://backyardhistory.ca/articles/the-ghost-of-binstead-manor/
+
+#proposed-tags
+haunting

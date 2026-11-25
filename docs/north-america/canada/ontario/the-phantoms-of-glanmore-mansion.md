@@ -15,3 +15,6 @@ John Robert Colombo's *Mysteries of Ontario*.
 
 #reference
 https://www.mybelleville.net/single-post/2017/09/07/ghosts-and-spirits-of-belleville
+
+#proposed-tags
+haunting

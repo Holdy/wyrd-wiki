@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.saltwire.com/atlantic-canada/haunted-history-take-a-ghost-tour-around-southwestern-nova-scotia-3128
+
+#proposed-tags
+haunting

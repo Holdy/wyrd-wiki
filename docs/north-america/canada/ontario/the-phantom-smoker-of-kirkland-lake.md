@@ -15,3 +15,6 @@ None.
 
 #reference
 https://coldspot.org/2019/01/25/kirkland-lake-ghosts-lights-flickering/
+
+#proposed-tags
+haunting

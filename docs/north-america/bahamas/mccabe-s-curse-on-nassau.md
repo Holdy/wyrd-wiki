@@ -18,3 +18,6 @@ None.
 
 #reference
 https://bahamianology.com/mccabes-curse-on-nassau-1814/
+
+#proposed-tags
+curse

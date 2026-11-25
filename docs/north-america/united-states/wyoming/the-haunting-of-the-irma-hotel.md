@@ -18,3 +18,6 @@ None.
 
 #reference
 https://cowboystatedaily.com/2025/10/27/haunted-wyoming-at-codys-famous-irma-hotel-some-guests-never-really-checked-out/
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ The Ukrainian Cultural Heritage Village, located along Highway 16 in Lamont Coun
 
 #reference
 https://albertashistoricplaces.com/2015/10/28/haunted-heritage/
+
+#proposed-tags
+haunting

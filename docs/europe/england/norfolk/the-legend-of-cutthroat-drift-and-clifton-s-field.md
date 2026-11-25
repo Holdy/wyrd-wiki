@@ -18,3 +18,6 @@ Peter Poulter, *The Journal* (October 15, 1932)
 
 #reference
 https://yaxham.com/yaxhams-ghost-story/
+
+#proposed-tags
+folklore

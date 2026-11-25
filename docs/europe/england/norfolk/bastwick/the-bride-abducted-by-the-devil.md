@@ -14,3 +14,5 @@ Europe/England/Norfolk/Bastwick
 None.
 #reference
 https://watermillsandmarshes.org.uk/ghosts-myths-and-magic-in-the-broads-national-park/
+#proposed-tags
+devil

@@ -14,3 +14,5 @@ Europe/England/Norfolk/Thurlton
 None.
 #reference
 https://www.edp24.co.uk/news/20719471.weird-norfolk-13-fantastic-folklore-tales-norfolk-black-shuck-bloody-mary/
+#proposed-tags
+haunting

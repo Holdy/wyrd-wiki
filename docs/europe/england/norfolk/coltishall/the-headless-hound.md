@@ -14,3 +14,5 @@ Europe/England/Norfolk/Coltishall
 None.
 #reference
 https://thefolkloremap.com/england/norfolk/
+#proposed-tags
+haunting

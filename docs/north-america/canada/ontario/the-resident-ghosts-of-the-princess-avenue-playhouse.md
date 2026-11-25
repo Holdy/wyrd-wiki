@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.elgintheatreguild.ca/the-haunt.html
+
+#proposed-tags
+haunting

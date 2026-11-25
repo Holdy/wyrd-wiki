@@ -18,3 +18,6 @@ Ghost Stories of British Columbia by Jo-Anne Christensen
 
 #reference
 https://crestonmuseum.wordpress.com/the-stone-house/
+
+#proposed-tags
+haunting

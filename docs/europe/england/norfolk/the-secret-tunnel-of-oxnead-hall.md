@@ -18,3 +18,6 @@ Radio Norfolk broadcast (3/1/82), noted in *Lantern* 36, p.5.
 
 #reference
 https://www.hiddenea.com/norfolko.htm
+
+#proposed-tags
+folklore

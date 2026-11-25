@@ -15,3 +15,6 @@ None.
 
 #reference
 https://timesca.com/urban-legends-of-central-asia-the-global-allure-of-supernatural-tales/
+
+#proposed-tags
+haunting

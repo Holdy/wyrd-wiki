@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.southbendtribune.com/story/news/local/2016/10/31/ghosts-and-apparitions-on-spooky-primrose-road/116999322/
+
+#proposed-tags
+haunting

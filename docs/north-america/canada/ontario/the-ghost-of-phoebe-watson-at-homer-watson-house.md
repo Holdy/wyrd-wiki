@@ -15,3 +15,6 @@ None.
 
 #reference
 https://kitchener.citynews.ca/2021/10/29/kitchener-gallery-is-the-site-of-famous-ghost-story-4704643/
+
+#proposed-tags
+haunting

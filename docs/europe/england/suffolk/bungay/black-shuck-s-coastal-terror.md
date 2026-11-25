@@ -14,3 +14,5 @@ Europe/England/Suffolk/Bungay
 None.
 #reference
 https://www.edp24.co.uk/news/20641922.read-dare-nine-norfolks-spookiest-stories/
+#proposed-tags
+folklore

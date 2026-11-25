@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.dalejarvis.ca/2022/07/the-devil-himself-in-locks-cove-hare-bay.html?m=1
+
+#proposed-tags
+devil

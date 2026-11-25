@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.atlasobscura.com/places/mcpike-mansion-alton
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ Albert Hämäläinen (1903 documentation on Pyhäkankaan karsikko).
 
 #reference
 https://www.outinthenature.com/is-pyhakangas-pruned-forest-haunted/
+
+#proposed-tags
+haunting

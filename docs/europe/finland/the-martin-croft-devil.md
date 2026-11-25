@@ -18,3 +18,6 @@ Olevaisen yöpuoli (1993) by Heikki Tikkala.
 
 #reference
 https://forenseek.app/the-martin-croft-devil-a-finnish-poltergeist-tale/
+
+#proposed-tags
+devil

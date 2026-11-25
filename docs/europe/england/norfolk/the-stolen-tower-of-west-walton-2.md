@@ -18,3 +18,6 @@ William Andrews (ed.): 'Antiquities & Curiosities of the Church' (Hull Press, 18
 
 #reference
 https://www.hiddenea.com/norfolkw.htm
+
+#proposed-tags
+folklore

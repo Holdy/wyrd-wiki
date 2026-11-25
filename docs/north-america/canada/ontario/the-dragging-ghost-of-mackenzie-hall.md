@@ -15,3 +15,6 @@ None.
 
 #reference
 https://windsornewsdesk.ca/stories/2026-10-04-the-dragging-ghost-of-mackenzie-hall/
+
+#proposed-tags
+haunting

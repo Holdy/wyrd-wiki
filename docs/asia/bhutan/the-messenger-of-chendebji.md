@@ -18,3 +18,6 @@ https://bestbhutan.com/haunted-bhutan
 
 #coordinates
 27.475051621332767, 90.3500831919142
+
+#proposed-tags
+demon

@@ -18,3 +18,6 @@ Niles Canyon Road is a seven-mile stretch of State Route 84 running alongside Al
 
 #reference
 https://www.sfgate.com/local/article/bay-area-niles-canyon-road-ghost-18684782.php
+
+#proposed-tags
+folklore

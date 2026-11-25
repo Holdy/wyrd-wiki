@@ -18,3 +18,6 @@ https://voicemap.me/tour/wells-somerset/cloisters-cathedrals-and-cheese-walk-wel
 
 #coordinates
 51.185553 , -2.6066079
+
+#proposed-tags
+curse

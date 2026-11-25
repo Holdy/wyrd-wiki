@@ -14,3 +14,5 @@ Europe/England/Norfolk/Thetford
 None.
 #reference
 https://thefolkloremap.com/england/norfolk/
+#proposed-tags
+devil

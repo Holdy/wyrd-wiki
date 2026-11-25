@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.cbc.ca/news/canada/newfoundland-labrador/the-scream-1.3825515
+
+#proposed-tags
+folklore

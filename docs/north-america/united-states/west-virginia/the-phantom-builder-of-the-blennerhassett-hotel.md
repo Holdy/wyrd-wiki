@@ -20,3 +20,6 @@ Cry of the Banshee: History & Hauntings of West Virginia and the Ohio Valley by 
 
 #reference
 https://occult-world.com/blennerhassett-hotel/
+
+#proposed-tags
+haunting

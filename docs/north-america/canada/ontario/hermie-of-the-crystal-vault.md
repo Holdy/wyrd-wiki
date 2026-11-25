@@ -18,3 +18,6 @@ Andrew Hind, Silver and Ghosts: Creepy Cobalt and Region.
 
 #reference
 https://www.sudbury.com/local-news/visiting-a-ghost-in-cobalt-for-a-paranormal-back-roads-experience-4949968
+
+#proposed-tags
+haunting

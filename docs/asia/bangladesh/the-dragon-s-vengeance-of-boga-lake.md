@@ -18,3 +18,6 @@ None.
 
 #reference
 https://huntingworldbeauty.com/boga-lake/
+
+#proposed-tags
+curse

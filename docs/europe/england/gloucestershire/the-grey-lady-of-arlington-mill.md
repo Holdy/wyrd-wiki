@@ -18,3 +18,6 @@ Gloucestershire Folk Tales / Gloucestershire Ghost Tales by Kirsty Hartsiotis an
 
 #reference
 https://www.greatbritishlife.co.uk/magazines/cotswold/22574186.pretty-winter-walk-around-bibury/
+
+#proposed-tags
+haunting

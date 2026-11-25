@@ -18,3 +18,6 @@ Francis E. Abernethy, ed., Tales from the Big Thicket (Austin: University of Tex
 
 #reference
 https://www.tshaonline.org/handbook/entries/big-thicket-light
+
+#proposed-tags
+folklore

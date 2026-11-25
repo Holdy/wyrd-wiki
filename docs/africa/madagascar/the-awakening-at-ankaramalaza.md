@@ -18,3 +18,6 @@ _Ankaramalaza-Germaine Volahavana Nenilava: histoires et témoignages_, publishe
 
 #reference
 https://dacb.org/stories/madagascar/nenilava/
+
+#proposed-tags
+possession

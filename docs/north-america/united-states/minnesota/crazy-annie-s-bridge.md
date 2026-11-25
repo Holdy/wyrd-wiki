@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.minnesotamonthly.com/lifestyle/the-most-haunted-places-in-minnesota/
+
+#proposed-tags
+haunting

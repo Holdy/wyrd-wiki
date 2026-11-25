@@ -18,3 +18,6 @@ None.
 
 #reference
 https://unchartedlancaster.com/witchcraft-and-murder-in-hex-hollow/
+
+#proposed-tags
+curse

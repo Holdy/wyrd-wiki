@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.caracaschronicles.com/2018/10/17/ghoul-nation-part-ii-creatures-of-central-venezuela/
+
+#proposed-tags
+haunted-road

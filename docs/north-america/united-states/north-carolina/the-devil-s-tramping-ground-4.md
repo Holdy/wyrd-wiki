@@ -18,3 +18,6 @@ The Devil's Tramping Ground and Other North Carolina Mystery Stories by John Har
 
 #reference
 https://www.ncpedia.org/devils-tramping-ground
+
+#proposed-tags
+devil

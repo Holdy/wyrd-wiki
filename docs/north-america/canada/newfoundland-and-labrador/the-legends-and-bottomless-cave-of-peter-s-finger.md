@@ -18,3 +18,6 @@ Town of New Perlican Municipal Heritage Site documentation and oral tradition re
 
 #reference
 https://www.historicplaces.ca/en/rep-reg/place-lieu.aspx?id=18907
+
+#proposed-tags
+folklore

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.adn.com/features/article/notoriously-haunted-alaska-places/2012/10/29/
+
+#proposed-tags
+haunting

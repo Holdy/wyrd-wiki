@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.scetv.org/stories/2024/15-ghost-stories-south-carolina
+
+#proposed-tags
+haunting

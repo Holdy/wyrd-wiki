@@ -18,3 +18,6 @@ Lanark County Connections – Memories Among the Maples by Arlene Stafford-Wilso
 
 #reference
 https://arlenestaffordwilson.wordpress.com/2024/10/11/perth-museum-ghosts/
+
+#proposed-tags
+haunting

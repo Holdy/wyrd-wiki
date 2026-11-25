@@ -18,3 +18,6 @@ Wolfgang Von Bober, The Carver Effect: A Paranormal Experience (1979).
 
 #reference
 https://en.wikipedia.org/wiki/Summerwind
+
+#proposed-tags
+haunting

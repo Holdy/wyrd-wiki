@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.standardgorillasafaris.com/blog/buhanga-eco-park-rwanda/
+
+#proposed-tags
+curse

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://roadsandkingdoms.com/2014/the-witches-of-ukerewe/
+
+#proposed-tags
+curse

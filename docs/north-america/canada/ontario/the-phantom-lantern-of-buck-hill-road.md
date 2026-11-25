@@ -18,3 +18,6 @@ None.
 
 #reference
 https://hauntedwalk.com/news/ghost-lights-of-buck-hill-road/
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.cbc.ca/news/canada/ottawa/buck-hill-ghost-stories-ottawa-valley-1.6627955
+
+#proposed-tags
+folklore

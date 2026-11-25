@@ -18,3 +18,6 @@ None.
 
 #reference
 https://albertaparanormal.com/Onoway.html
+
+#proposed-tags
+folklore

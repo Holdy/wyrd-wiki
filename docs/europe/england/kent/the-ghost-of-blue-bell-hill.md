@@ -18,3 +18,6 @@ https://www.kentonline.co.uk/maidstone/news/the-true-story-behind-the-ghost-of-b
 
 #coordinates
 51.33270287320063, 0.5029260113176784
+
+#proposed-tags
+haunting

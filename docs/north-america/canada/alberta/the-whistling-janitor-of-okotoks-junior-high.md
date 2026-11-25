@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.westernwheel.ca/entertainment-news/historians-sharing-ghostly-encounters-1532771
+
+#proposed-tags
+folklore

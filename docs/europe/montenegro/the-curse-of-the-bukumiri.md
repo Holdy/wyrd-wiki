@@ -18,3 +18,6 @@ None.
 
 #reference
 https://en.vijesti.me/lifestyle/113305/Bukumir-lake-on-the-wings-of-legends
+
+#proposed-tags
+curse

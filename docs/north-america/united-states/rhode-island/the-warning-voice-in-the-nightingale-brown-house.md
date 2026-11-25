@@ -13,3 +13,6 @@ The Nightingale-Brown House is located on Benefit Street in Providence, Rhode Is
 Haunted Providence: Strange Tales from the Smallest State by Rory Raven.
 #reference
 http://newenglandfolklore.blogspot.com/2014/06/three-haunted-buildings-in-providence.html
+
+#proposed-tags
+folklore

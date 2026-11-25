@@ -18,3 +18,6 @@ None.
 
 #reference
 https://visitlagrange.com/quirky-stories-and-legends-of-lagrange/
+
+#proposed-tags
+haunting

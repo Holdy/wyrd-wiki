@@ -18,3 +18,6 @@ https://www.randomconnections.com/plantation-ruins-and-a-cursed-tree/
 
 #coordinates
 33.079783496229794, -79.91705158168145
+
+#proposed-tags
+curse

@@ -13,3 +13,6 @@ The Aldrich Mansion is located at 836 Warwick Neck Avenue in Warwick, Rhode Isla
 None.
 #reference
 https://www.liparanormalinvestigators.com/rhode-island/aldrich-mansion
+
+#proposed-tags
+haunting

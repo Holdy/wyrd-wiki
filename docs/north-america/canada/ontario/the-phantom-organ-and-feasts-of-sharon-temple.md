@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.hauntedplaces.org/item/sharon-temple/
+
+#proposed-tags
+haunting

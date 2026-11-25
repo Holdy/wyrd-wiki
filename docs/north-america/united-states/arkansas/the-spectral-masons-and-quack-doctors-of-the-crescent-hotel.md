@@ -18,3 +18,6 @@ None.
 
 #reference
 https://encyclopediaofarkansas.net/entries/ghost-legends-2651/
+
+#proposed-tags
+haunting

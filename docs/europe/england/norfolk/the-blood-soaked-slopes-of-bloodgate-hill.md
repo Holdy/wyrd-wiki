@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.themodernantiquarian.com/site/2001/south-creake
+
+#proposed-tags
+folklore

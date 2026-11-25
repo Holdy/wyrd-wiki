@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.greatbritishlife.co.uk/magazines/norfolk/22610849.13-strange-spooky-norfolk-stories/
+
+#proposed-tags
+haunting

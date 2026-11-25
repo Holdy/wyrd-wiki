@@ -18,3 +18,6 @@ The New England Grimpendium by J.W. Ocker.
 
 #reference
 https://www.atlasobscura.com/places/emilys-bridge
+
+#proposed-tags
+haunting

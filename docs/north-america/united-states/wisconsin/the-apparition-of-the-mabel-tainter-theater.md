@@ -18,3 +18,6 @@ None.
 
 #reference
 https://uwstoutandabout.wordpress.com/2012/10/30/dunn-county-haunts-and-folklore-the-mabel-tainter-theater/
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://mynewbrunswick.ca/folklore/the-phanthom-of-the-baie-des-chaleurs/
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://archive.kamloopsthisweek.com/2023/03/15/plaza-hotel-on-the-market-brings-back-vivid-memories/
+
+#proposed-tags
+haunting

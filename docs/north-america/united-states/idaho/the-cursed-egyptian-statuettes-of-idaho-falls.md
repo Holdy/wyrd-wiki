@@ -18,3 +18,6 @@ https://museumofidaho.org/our-cursed-artifacts/
 
 #coordinates
 43.49043452764458, -112.03818407740062
+
+#proposed-tags
+curse

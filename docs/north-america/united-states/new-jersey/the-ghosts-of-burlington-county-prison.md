@@ -13,3 +13,6 @@ Burlington County Prison Museum, located on High Street in Mount Holly, New Jers
 None.
 #reference
 https://weirdnj.com/stories/garden-state-ghosts/burlington-prison/
+
+#proposed-tags
+haunting

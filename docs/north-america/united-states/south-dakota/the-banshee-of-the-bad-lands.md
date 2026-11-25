@@ -18,3 +18,6 @@ Skinner, Charles M. *Myths and Legends of Our Own Land*. Philadelphia: J.B. Lipp
 
 #reference
 https://www.americanfolklore.net/banshee-of-the-bad-lands/
+
+#proposed-tags
+haunting

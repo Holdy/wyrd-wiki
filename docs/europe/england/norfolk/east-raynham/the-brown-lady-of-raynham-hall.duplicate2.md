@@ -19,3 +19,6 @@ None.
 
 #reference
 https://www.haunted-britain.com/haunted-norfolk.htm
+
+#proposed-tags
+haunting

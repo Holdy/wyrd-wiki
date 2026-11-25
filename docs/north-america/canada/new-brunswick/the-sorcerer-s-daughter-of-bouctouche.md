@@ -18,3 +18,6 @@ Acadian Legends, Folktales & Songs from Prince Edward Island by Georges Arsenaul
 
 #reference
 https://www.cbc.ca/news/canada/prince-edward-island/pei-acadian-legends-halloween-1.6225477
+
+#proposed-tags
+curse

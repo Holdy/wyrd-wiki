@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.yellow.com.mt/news/culture/10-haunting-maltese-ghost-stories/
+
+#proposed-tags
+haunting

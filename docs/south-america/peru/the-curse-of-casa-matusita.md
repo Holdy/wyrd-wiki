@@ -18,3 +18,6 @@ José María Ibáñez, *Enigmas y misterios. 13 lugares malditos* (2009)
 
 #reference
 https://en.wikipedia.org/wiki/Casa_Matusita
+
+#proposed-tags
+curse

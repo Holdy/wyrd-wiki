@@ -18,3 +18,6 @@ None.
 
 #reference
 https://mythlok.com/curses/ancestral-wrath-ranavalona/
+
+#proposed-tags
+curse

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://885thelake.fm/index.php/community-events/88-5-the-lake-community-events/eventdetail/2890/-/jordan-village-haunted-walking-tour?filter_reset=1
+
+#proposed-tags
+folklore

@@ -18,3 +18,6 @@ The Barrelman Radio Broadcast Scripts, Memorial University of Newfoundland (MUN)
 
 #reference
 https://dai.mun.ca/PDFs/barrelman/101132StJohnsScriptsJuly01311949.pdf
+
+#proposed-tags
+folklore

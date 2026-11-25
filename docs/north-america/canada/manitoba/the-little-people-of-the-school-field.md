@@ -18,3 +18,6 @@ None.
 
 #reference
 https://coldspot.org/2012/04/10/true-ghost-story-the-little-people-the-pas-manitoba-canada/
+
+#proposed-tags
+folklore

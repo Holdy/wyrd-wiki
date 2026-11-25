@@ -18,3 +18,6 @@ An Illustrated Guide to Ghosts & Mysterious Occurrences in the Old North State b
 
 #reference
 https://www.ncpedia.org/lydia-ghost-jamestown-bridge
+
+#proposed-tags
+haunting

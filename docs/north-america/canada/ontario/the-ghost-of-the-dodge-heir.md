@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.tvo.org/article/a-missing-heir-a-tragic-death-and-a-haunting-on-manitoulin-island
+
+#proposed-tags
+haunting

@@ -15,3 +15,6 @@ Terry Boyle, "Victoria Hall, Cobourg, Restored: With Tales of Illicit Affairs an
 
 #reference
 https://mysteriesofcanada.com/ontario/legends-of-cobourgs-victoria-hall/
+
+#proposed-tags
+haunting

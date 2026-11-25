@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.intermountainhistories.org/items/show/734
+
+#proposed-tags
+haunting

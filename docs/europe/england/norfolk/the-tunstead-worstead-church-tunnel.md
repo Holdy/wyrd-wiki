@@ -18,3 +18,6 @@ Worstead Parish Council - Worstead Heritage Trails
 
 #reference
 https://www.hiddenea.com/norfolkw.htm
+
+#proposed-tags
+folklore

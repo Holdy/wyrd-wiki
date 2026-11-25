@@ -18,3 +18,6 @@ None.
 
 #reference
 https://hive.blog/hive-133872/@bethyjade/la-maldicion-del-reloj-de-gueiguee-the-curse-of-the-gueiguee-clock
+
+#proposed-tags
+curse

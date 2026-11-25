@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.haltonhillstoday.ca/local-news/paranormal-investigator-exploring-haunted-history-in-georgetowns-cedarvale-park-11101507
+
+#proposed-tags
+haunting

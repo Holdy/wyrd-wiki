@@ -18,3 +18,6 @@ Martin V. Ingram, An Authenticated History of the Famous Bell Witch
 
 #reference
 https://tnmuseum.org/junior-curators/posts/tennessee-legends-the-bell-witch
+
+#proposed-tags
+haunting

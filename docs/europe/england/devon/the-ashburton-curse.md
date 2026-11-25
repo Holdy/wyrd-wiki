@@ -18,3 +18,6 @@ None
 
 #reference
 https://www.legendarydartmoor.co.uk/2016/03/19/ashbuton_curse/
+
+#proposed-tags
+curse

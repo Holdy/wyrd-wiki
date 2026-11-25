@@ -18,3 +18,6 @@ Jarvis, Dale. *Haunted Waters: More True Ghost Stories of Newfoundland and Labra
 
 #reference
 https://www.hiddennewfoundland.ca/main-dam
+
+#proposed-tags
+haunting

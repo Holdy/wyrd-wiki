@@ -20,3 +20,6 @@ https://www.islandecho.co.uk/the-history-and-hauntings-of-knighton-gorges-the-is
 
 #coordinates
 50.68044738972828, -1.2006487879621526
+
+#proposed-tags
+haunting

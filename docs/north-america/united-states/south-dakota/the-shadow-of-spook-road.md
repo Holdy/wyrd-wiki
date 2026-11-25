@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.argusleader.com/story/news/2021/10/31/spook-road-brandon-south-dakota-scared-drivers-haunted-halloween/6191722001/
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ Haunted Canada 9: Scary True Stories by Joel A. Sutherland.
 
 #reference
 https://www.scholastic.ca/our-books/book/haunted-canada-9-scary-true-stories-9781443157117
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ https://en.wikipedia.org/wiki/Drumelzier
 
 #coordinates
 55.596640644965746, -3.375685955317885
+
+#proposed-tags
+curse

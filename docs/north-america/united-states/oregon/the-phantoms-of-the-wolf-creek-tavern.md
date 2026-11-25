@@ -18,3 +18,6 @@ Oregon State Parks: A Complete Recreation Guide by Jan Gumprecht Bannan (The Mou
 
 #reference
 https://offbeatoregon.com/2411a1004a.wolf-creek-tavern-674.068.html
+
+#proposed-tags
+haunting

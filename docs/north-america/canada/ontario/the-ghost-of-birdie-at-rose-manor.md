@@ -15,3 +15,6 @@ None.
 
 #reference
 https://ghostwalks.com/articles/rose-manor-welland
+
+#proposed-tags
+haunting

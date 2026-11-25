@@ -15,3 +15,6 @@ None.
 
 #reference
 https://journalsaint-francois.ca/patrick-sabourin-a-passe-plusieurs-nuits-au-vieux/
+
+#proposed-tags
+haunting

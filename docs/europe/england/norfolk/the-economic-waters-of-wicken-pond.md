@@ -18,3 +18,6 @@ Wicken Pond is located at grid reference TF836314 in the parish of Tattersett, N
 
 #reference
 https://www.hiddenea.com/norfolkt.htm
+
+#proposed-tags
+folklore

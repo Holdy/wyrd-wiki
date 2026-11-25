@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.bbc.com/travel/article/20160418-spains-cursed-village-of-witches
+
+#proposed-tags
+curse

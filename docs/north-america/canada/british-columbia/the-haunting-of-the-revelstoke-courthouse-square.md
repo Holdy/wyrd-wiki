@@ -18,3 +18,6 @@ A Strange Little Place: The Hauntings & Unexplained Events of One Small Town by 
 
 #reference
 https://seerevelstoke.com/stories/the-spookiest-places-in-revelstoke
+
+#proposed-tags
+folklore

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.aldia.co/archivos-x/estos-son-los-fantasmas-que-aterrorizan-en-las-carreteras-del-atlantico
+
+#proposed-tags
+haunting

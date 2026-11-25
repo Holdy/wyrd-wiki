@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.legendsofamerica.com/mt-bannackghost/
+
+#proposed-tags
+haunting

@@ -15,3 +15,6 @@ Wesley M. Alkenbrack, “Murdoff’s Tavern: At the western edge of the Great Ma
 
 #reference
 https://countymuseum.ca/ghost-stories-and-legends-from-the-archives-collection/
+
+#proposed-tags
+haunting

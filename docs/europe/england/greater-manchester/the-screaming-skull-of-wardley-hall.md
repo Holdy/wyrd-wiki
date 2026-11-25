@@ -18,3 +18,6 @@ https://www.manchestereveningnews.co.uk/news/greater-manchester-news/eight-great
 
 #coordinates
 53.51582737584496, -2.36692273176472
+
+#proposed-tags
+curse

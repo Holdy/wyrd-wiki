@@ -18,3 +18,6 @@ None.
 
 #reference
 https://mysticaltimesblog.com/the-ghost-of-winchcombe-gloucestershire/
+
+#proposed-tags
+haunting

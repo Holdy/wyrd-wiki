@@ -15,3 +15,6 @@ Robert Middleton, Huw Thomas, and Monica Whitlock, *Tajikistan and the High Pami
 
 #reference
 https://en.wikipedia.org/wiki/Alichur
+
+#proposed-tags
+curse

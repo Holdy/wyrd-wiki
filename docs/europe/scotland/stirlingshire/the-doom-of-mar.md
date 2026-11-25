@@ -22,3 +22,6 @@ https://ornaverum.org/family/erskine/doom-of-mar.html
 
 #coordinates
 56.1210765231956, -3.944068667553416
+
+#proposed-tags
+curse

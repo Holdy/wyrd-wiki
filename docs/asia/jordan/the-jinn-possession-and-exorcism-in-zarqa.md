@@ -18,3 +18,6 @@ None.
 
 #reference
 https://theworld.org/stories/2017/03/10/how-shoo-jordanian-jinn
+
+#proposed-tags
+possession

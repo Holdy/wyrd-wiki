@@ -18,3 +18,6 @@ Ghosts of Vancouver: 41 Haunted Places by Greg Mansfield.
 
 #reference
 https://www.ghostsofvancouver.com/ghosts-of-new-westminster/
+
+#proposed-tags
+haunting

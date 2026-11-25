@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.communitystories.ca/v1/pm_v2.php?id=story_line_child&fl=0&lg=English&ex=00000648&sl=5253&pos=1
+
+#proposed-tags
+haunting

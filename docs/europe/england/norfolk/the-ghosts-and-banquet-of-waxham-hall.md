@@ -18,3 +18,6 @@ Jennifer Westwood and Jacqueline Simpson, Haunted England: The Penguin Book of G
 
 #reference
 https://occult-world.com/waxham-hall/
+
+#proposed-tags
+folklore

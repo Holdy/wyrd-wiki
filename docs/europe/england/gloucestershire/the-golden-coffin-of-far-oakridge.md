@@ -18,3 +18,6 @@ Rev. R. Jowett Burton, "The Archaeology of Bisley Hundred" (Bristol & Gloucester
 
 #reference
 https://www.megalithic.co.uk/article.php?sid=30584
+
+#proposed-tags
+folklore

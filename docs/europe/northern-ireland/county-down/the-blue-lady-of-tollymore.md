@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.hellorayo.co.uk/downtown/halloween/halloween-fun/belfast-most-haunted-street-uk
+
+#proposed-tags
+haunting

@@ -15,3 +15,6 @@ None.
 
 #reference
 https://visitstratford.ca/events/st-marys-ghost-walk/
+
+#proposed-tags
+folklore

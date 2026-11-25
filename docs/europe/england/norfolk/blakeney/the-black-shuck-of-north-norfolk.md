@@ -19,3 +19,6 @@ Piers Warren, Black Shuck: The Devils Dog
 
 #reference
 https://www.blakeneycottagecompany.co.uk/happy-halloween-holidays-ghost-stories-north-norfolk/
+
+#proposed-tags
+haunting

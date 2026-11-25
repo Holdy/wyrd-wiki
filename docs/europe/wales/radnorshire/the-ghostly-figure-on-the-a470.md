@@ -18,3 +18,6 @@ https://www.brecon-radnor.co.uk/news/ghost-apparitions-on-welsh-roads-82353
 
 #coordinates
 52.032813548662965, -3.266666894867527
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ Joan de Déu Prats, *Llegendes de Barcelona*.
 
 #reference
 https://moonmausoleum.com/the-ghost-girl-on-the-arrabassada-road/
+
+#proposed-tags
+haunting

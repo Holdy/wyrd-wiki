@@ -18,3 +18,6 @@ British Columbia Magazine citing local historical accounts.
 
 #reference
 https://www.bcmag.ca/3-spooky-sites-in-kelowna/
+
+#proposed-tags
+haunting

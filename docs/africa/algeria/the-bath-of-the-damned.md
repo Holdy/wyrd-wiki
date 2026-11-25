@@ -15,3 +15,6 @@ Scheffel, Richard L.; Wernet, Susan J., eds. (1980). *Natural Wonders of the Wor
 
 #reference
 https://en.wikipedia.org/wiki/Hammam_Maskhoutine
+
+#proposed-tags
+curse

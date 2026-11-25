@@ -18,3 +18,6 @@ None.
 
 #reference
 https://rss.com/podcasts/scary-stories-from-kentucky/1905834/
+
+#proposed-tags
+curse

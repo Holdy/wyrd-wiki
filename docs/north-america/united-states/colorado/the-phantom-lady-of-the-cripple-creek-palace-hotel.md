@@ -18,3 +18,6 @@ None.
 
 #reference
 https://janmackellcollins.wordpress.com/2022/10/04/more-ghost-stories-from-cripple-creek-colorado-the-ghost-of-the-palace-hotel/
+
+#proposed-tags
+haunting

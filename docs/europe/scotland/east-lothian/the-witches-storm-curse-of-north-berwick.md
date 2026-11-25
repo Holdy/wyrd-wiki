@@ -18,3 +18,6 @@ https://www.scotsman.com/whats-on/arts-and-entertainment/north-berwick-and-the-b
 
 #coordinates
 56.060738608946984, -2.7177225418308915
+
+#proposed-tags
+curse

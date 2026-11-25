@@ -18,3 +18,6 @@ Barbara Smith, "Ghost Stories of Alberta", "More Ghost Stories of Alberta", and 
 
 #reference
 https://albertashistoricplaces.com/2015/10/28/haunted-heritage/
+
+#proposed-tags
+folklore

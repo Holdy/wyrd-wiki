@@ -18,3 +18,6 @@ None.
 
 #reference
 https://aspergerabroad.wordpress.com/2019/10/09/2017-07-18-day-1-copenhagen-the-ghost-capital/
+
+#proposed-tags
+haunting

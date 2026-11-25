@@ -18,3 +18,6 @@ None.
 
 #reference
 https://pineconediaries.substack.com/p/shadows-of-owen-sound-haunted-history
+
+#proposed-tags
+haunting

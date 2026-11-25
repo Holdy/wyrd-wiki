@@ -18,3 +18,6 @@ None.
 
 #reference
 https://mazewood.com/blog/historic-hauntings-the-real-legends-behind-haunted-niagara/
+
+#proposed-tags
+haunting

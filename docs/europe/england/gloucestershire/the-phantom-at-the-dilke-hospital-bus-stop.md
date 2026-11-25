@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.theforestreview.co.uk/news/the-haunted-bus-stop-202002
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ Cawte, E. C. (1978). *Ritual Animal Disguise: A Historical and Geographical Stud
 
 #reference
 https://en.wikipedia.org/wiki/The_Broad_(folk_custom)
+
+#proposed-tags
+folklore

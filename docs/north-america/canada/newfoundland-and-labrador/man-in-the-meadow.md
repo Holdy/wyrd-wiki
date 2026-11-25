@@ -18,3 +18,6 @@ None.
 
 #reference
 http://www.dalejarvis.ca/2012/05/man-in-meadow-ghost-story-from-fogo.html
+
+#proposed-tags
+haunting

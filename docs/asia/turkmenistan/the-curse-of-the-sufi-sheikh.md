@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.orexca.com/turkmenistan/kunya_urgench/najmeddin_kubra_mausoleum.htm
+
+#proposed-tags
+curse

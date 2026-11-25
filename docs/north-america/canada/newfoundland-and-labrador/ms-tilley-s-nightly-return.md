@@ -18,3 +18,6 @@ Edited by Lisa Wilson, Foreword by Dale Jarvis, *Folk beliefs and legends of Bay
 
 #reference
 https://collections.mun.ca/digital/collection/ich_other/id/34/
+
+#proposed-tags
+haunting

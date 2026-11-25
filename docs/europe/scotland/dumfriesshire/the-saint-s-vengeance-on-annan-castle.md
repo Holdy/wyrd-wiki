@@ -21,3 +21,6 @@ https://brucetrust.co.uk/places-and-events/
 
 #tags
 #site
+
+#proposed-tags
+curse

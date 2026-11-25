@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.railwaycitytourism.com/blog/stories-of-the-old-st-thomas-church
+
+#proposed-tags
+folklore

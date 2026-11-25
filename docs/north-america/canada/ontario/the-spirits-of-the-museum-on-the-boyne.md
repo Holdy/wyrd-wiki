@@ -18,3 +18,6 @@ None.
 
 #reference
 https://shelburnefreepress.ca/the-ghosts-of-simcoe-county/?upm_export=print
+
+#proposed-tags
+haunting

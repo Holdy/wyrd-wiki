@@ -18,3 +18,6 @@ Otto Seger's collection of Liechtenstein legends.
 
 #reference
 https://contentedtraveller.com/l-liechtenstein-legends-2/
+
+#proposed-tags
+haunting

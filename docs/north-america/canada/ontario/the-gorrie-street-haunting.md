@@ -15,3 +15,6 @@ Northern Wilds Magazine
 
 #reference
 https://northernwilds.com/gorrie-street-haunting/
+
+#proposed-tags
+haunting

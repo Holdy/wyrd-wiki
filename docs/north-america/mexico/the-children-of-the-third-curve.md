@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.dangerousroads.org/north-america/mexico/12771-the-most-haunted-roads-of-mexico-top-7.html
+
+#proposed-tags
+haunting

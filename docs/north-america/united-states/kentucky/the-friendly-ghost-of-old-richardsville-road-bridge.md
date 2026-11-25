@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.wbko.com/2024/10/11/hometown-haunting-friendly-ghost-old-richardsville-road-bridge/
+
+#proposed-tags
+haunting

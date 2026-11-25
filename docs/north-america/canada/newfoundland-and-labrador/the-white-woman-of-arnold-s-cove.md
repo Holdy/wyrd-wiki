@@ -18,3 +18,6 @@ Haunted Shores: True Ghost Stories of Newfoundland and Labrador by Dale Jarvis.
 
 #reference
 http://www.dalejarvis.ca/2015/01/the-white-woman-of-arnolds-cove.html
+
+#proposed-tags
+haunting

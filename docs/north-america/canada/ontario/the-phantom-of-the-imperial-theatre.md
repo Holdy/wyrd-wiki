@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.thesarniajournal.ca/top-story/ghost-story-some-say-city-buildings-haunted-by-spirits-7965890
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://austinghosts.com/10-the-haunted-the-driskill-hotel/
+
+#proposed-tags
+haunting

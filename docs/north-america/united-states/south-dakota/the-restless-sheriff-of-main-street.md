@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.legendsofamerica.com/sd-bullockhotel/
+
+#proposed-tags
+haunting

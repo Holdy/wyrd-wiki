@@ -18,3 +18,6 @@ None.
 
 #reference
 https://mynewbrunswick.ca/haunted-locations/
+
+#proposed-tags
+haunting

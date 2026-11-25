@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.cotswoldsguidedtours.co.uk/post/2019/03/30/cotswolds-mystery-tour-of-stanton
+
+#proposed-tags
+haunting

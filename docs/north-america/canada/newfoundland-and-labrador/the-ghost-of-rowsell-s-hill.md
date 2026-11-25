@@ -18,3 +18,6 @@ River Lords by Amy Louise Peyton.
 
 #reference
 https://capelin.library.mun.ca/v/folklore/6069
+
+#proposed-tags
+haunting

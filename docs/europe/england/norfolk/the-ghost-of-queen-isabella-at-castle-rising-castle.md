@@ -18,3 +18,6 @@ None.
 
 #reference
 https://great-castles.com/risingghost.html
+
+#proposed-tags
+haunting

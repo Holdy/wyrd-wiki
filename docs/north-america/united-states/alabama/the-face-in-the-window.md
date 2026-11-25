@@ -18,3 +18,6 @@ The Pickens County Courthouse located in Carrollton, Alabama.
 
 #reference
 https://www.exploresouthernhistory.com/faceinthewindow.html
+
+#proposed-tags
+haunting

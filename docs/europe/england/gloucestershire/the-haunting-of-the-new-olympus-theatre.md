@@ -18,3 +18,6 @@ BBC Gloucestershire.
 
 #reference
 https://www.bbc.co.uk/gloucestershire/content/articles/2005/08/30/ghosts_feature.shtml
+
+#proposed-tags
+haunting

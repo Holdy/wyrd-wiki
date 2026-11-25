@@ -18,3 +18,6 @@ https://fabulousnorth.com/blog/the-dirty-bottles-of-alnwick/
 
 #coordinates
 55.41475012222329, -1.708559066408607
+
+#proposed-tags
+curse

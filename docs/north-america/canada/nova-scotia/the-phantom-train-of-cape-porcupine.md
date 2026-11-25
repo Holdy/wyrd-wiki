@@ -18,3 +18,6 @@ Mary L. Fraser, *Folklore of Nova Scotia* (1931).
 
 #reference
 https://electriccanadian.com/history/novascotia/folklore/chapter05.htm
+
+#proposed-tags
+haunting

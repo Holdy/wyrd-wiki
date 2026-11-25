@@ -18,3 +18,6 @@ https://www.derryjournal.com/news/people/halloween-derry-and-donegals-most-haunt
 
 #coordinates
 55.00077799850155, -7.282613315406623
+
+#proposed-tags
+haunting

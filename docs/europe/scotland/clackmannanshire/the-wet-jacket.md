@@ -21,3 +21,6 @@ https://mapofstories.scot/the-story-of-the-wet-jacket/
 
 #tags
 #approx
+
+#proposed-tags
+haunted-road

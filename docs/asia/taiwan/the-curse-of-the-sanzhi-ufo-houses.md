@@ -15,3 +15,6 @@ None.
 
 #reference
 https://creepykorea.com/en/san-zhi-pod-city
+
+#proposed-tags
+curse

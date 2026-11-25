@@ -18,3 +18,6 @@ https://medium.com/the-mystery-box/the-curse-of-lemp-mansion-e439d5b9db
 
 #coordinates
 38.59319200783669, -90.21577769722933
+
+#proposed-tags
+curse

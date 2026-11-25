@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.cbc.ca/news/canada/north/hay-river-ghost-1.4886055
+
+#proposed-tags
+haunting

@@ -15,3 +15,6 @@ Boyle, Terry. *Haunted Ontario 4: Encounters with Ghostly Shadows*. Dundurn, 201
 
 #reference
 https://keleherco.ca/collingwood-blue-mountains-legends-myths/
+
+#proposed-tags
+haunting

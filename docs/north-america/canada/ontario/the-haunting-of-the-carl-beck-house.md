@@ -18,3 +18,6 @@ None.
 
 #reference
 https://barrie360.com/haunted-simcoe-the-beck-house/
+
+#proposed-tags
+haunting

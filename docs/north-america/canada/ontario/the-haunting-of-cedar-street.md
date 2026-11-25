@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.orangeville.com/news/special-feature-shelburne-paranormal-group-making-a-name-for-itself-hunting-ghosts-in-dufferin-homes/article_f0a1f783-7ece-5cc8-8852-76dc1621814d.html
+
+#proposed-tags
+haunting

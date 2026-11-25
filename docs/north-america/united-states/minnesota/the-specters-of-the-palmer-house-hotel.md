@@ -18,3 +18,6 @@ None.
 
 #reference
 https://paranormaltraveler.com/1505/the-haunted-history-of-palmer-house-hotel/
+
+#proposed-tags
+haunting

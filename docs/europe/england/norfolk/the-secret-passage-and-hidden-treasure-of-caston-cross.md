@@ -18,3 +18,6 @@ John S. Barnes: 'A History of Caston, Norfolk' (private, 1974) and 'The Mystery 
 
 #reference
 https://www.hiddenea.com/norfolkc.htm
+
+#proposed-tags
+folklore

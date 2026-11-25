@@ -18,3 +18,6 @@ None.
 
 #reference
 https://ghostwalks.com/articles/franklin-castle-cleveland-ohio
+
+#proposed-tags
+curse

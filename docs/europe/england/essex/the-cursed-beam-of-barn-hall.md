@@ -18,3 +18,6 @@ https://albionssacredheritage.blogspot.com/2014/05/the-devil-in-essex.html
 
 #coordinates
 51.79023298611557, 0.7926160514405725
+
+#proposed-tags
+curse

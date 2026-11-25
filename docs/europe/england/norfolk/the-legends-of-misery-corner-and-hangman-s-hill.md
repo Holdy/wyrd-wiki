@@ -20,3 +20,6 @@ None.
 
 #reference
 https://www.denton-norfolk.co.uk/history/odds/
+
+#proposed-tags
+folklore

@@ -22,3 +22,6 @@ Archival records, oral histories, and photographs donated by Arnold Jones to the
 
 #reference
 https://www.richmond-news.com/in-the-community/did-you-know-richmond-had-a-haunted-house-7742863
+
+#proposed-tags
+haunting

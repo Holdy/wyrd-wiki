@@ -18,3 +18,6 @@ None.
 
 #reference
 https://moonmausoleum.com/the-mystery-of-the-haunted-vallecas-case-and-the-death-of-estefania-gutierrez-lazaro/
+
+#proposed-tags
+possession

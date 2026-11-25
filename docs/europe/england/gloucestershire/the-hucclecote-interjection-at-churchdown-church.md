@@ -18,3 +18,6 @@ County Folk-lore, Part I.—Gloucestershire, edited by Edwin Sidney Hartland (Pu
 
 #reference
 https://archive.org/details/countyfolklore00folkuoft
+
+#proposed-tags
+folklore

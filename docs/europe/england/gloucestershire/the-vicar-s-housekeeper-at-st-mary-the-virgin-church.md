@@ -18,3 +18,6 @@ Antiquities of Arlingham Parish by John Sayer.
 
 #reference
 https://mysticaltimesblog.com/the-hauntings-of-arlingham-gloucestershire/
+
+#proposed-tags
+haunting

@@ -15,3 +15,6 @@ Collected from Island folklore and published in *Ghost Stories and Legends of Pr
 
 #reference
 https://www.geocaching.com/geocache/GC3MJ29_9-blumpheys-ghost-pei-legends-and-lore-series
+
+#proposed-tags
+haunting

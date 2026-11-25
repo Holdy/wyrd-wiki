@@ -18,3 +18,6 @@ None.
 
 #reference
 https://ihopeitsaghost.substack.com/p/kentvilles-oak-grove-cemetery
+
+#proposed-tags
+folklore

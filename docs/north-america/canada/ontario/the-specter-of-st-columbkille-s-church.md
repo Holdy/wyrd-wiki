@@ -18,3 +18,6 @@ St. Columbkille's Church is located in the hamlet of Uptergrove, just northeast 
 
 #reference
 https://www.orilliamuseum.org/st-columbkilles-church/
+
+#proposed-tags
+folklore

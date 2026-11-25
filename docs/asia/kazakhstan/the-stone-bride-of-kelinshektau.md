@@ -15,3 +15,6 @@ None.
 
 #reference
 https://thehooghlyreview.com/a-stone-bride/
+
+#proposed-tags
+curse

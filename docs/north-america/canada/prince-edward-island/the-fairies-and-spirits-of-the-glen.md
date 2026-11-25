@@ -15,3 +15,6 @@ Frank Harold MacArthur, Legends of Prince Edward Island (1966).
 
 #reference
 https://www.tourismpei.com/what-to-do/attractions-sightseeing/scenic-heritage-roads/glen-road
+
+#proposed-tags
+folklore

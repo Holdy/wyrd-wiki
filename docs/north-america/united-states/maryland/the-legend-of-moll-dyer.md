@@ -18,3 +18,6 @@ Lynn Buonviri, *The Legend of Molly Dyer and Other Witch Tales of Southern Maryl
 
 #reference
 https://www.stmaryshistory.org/content.aspx?page_id=22&club_id=706426&module_id=487754
+
+#proposed-tags
+haunting

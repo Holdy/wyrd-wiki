@@ -18,3 +18,6 @@ None.
 
 #reference
 https://happinessishomemade.net/preston-castle-ione-haunting-history/
+
+#proposed-tags
+haunting

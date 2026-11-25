@@ -19,3 +19,6 @@ None.
 
 #reference
 https://visitsuffolk.com/articles/what-folklore-and-ghosts-are-there-in-suffolk
+
+#proposed-tags
+devil

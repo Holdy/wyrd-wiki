@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.cbc.ca/television/stillstanding/5-of-canada-s-spookiest-small-town-ghoul-hauntings-1.5338688
+
+#proposed-tags
+haunting

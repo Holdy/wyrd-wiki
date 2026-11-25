@@ -18,3 +18,6 @@ The Snow Hill Inn is situated near the intersection of Market Street and Washing
 
 #reference
 https://www.delmarvanow.com/story/news/local/maryland/2022/10/20/haunted-houses-explore-legends-of-three-eastern-shore-of-maryland-homes/69542109007/
+
+#proposed-tags
+haunting

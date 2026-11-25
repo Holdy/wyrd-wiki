@@ -18,3 +18,6 @@ Antony D. Hippisley Coxe, *Haunted Britain*
 
 #reference
 http://www.greatbritishghosttour.co.uk/Pages/England/Norfolk/South%20Walsham.html
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://freakinparanormal.com/2020/10/01/haunted-netherlands/
+
+#proposed-tags
+haunting

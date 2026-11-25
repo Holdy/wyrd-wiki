@@ -18,3 +18,6 @@ _A true and perfect account of the examination, confession, trial, condemnation 
 
 #reference
 https://www.chippingcampdenonline.org/the-campden-wonder/
+
+#proposed-tags
+folklore

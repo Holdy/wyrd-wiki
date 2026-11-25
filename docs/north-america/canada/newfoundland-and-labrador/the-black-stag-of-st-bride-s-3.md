@@ -18,3 +18,6 @@ The Black Stag — A Ghost Story by James McGrath, published in the Newfoundland
 
 #reference
 https://www.productofnewfoundland.ca/articles/black-stag
+
+#proposed-tags
+haunting

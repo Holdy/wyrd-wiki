@@ -18,3 +18,6 @@ High Street, near the historic Wm. Kelson property in the town of Trinity, Newfo
 
 #reference
 https://collections.mun.ca/digital/collection/telegram20/id/27457/rec/21
+
+#proposed-tags
+haunting

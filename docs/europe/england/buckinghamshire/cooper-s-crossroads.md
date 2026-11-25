@@ -18,3 +18,6 @@ None.
 
 #reference
 https://hauntedhosts.com/haunted-places/buckinghamshire/location/7374-coopers-ghostly-highway-haunting
+
+#proposed-tags
+haunting

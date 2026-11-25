@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.atlasobscura.com/places/the-washoe-club-haunted-museum-saloon
+
+#proposed-tags
+haunting

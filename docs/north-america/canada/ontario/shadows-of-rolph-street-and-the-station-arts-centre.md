@@ -15,3 +15,6 @@ Research compiled by the Downtown Tillsonburg BIA and published in the Tillsonbu
 
 #reference
 https://www.granthaven.com/post/a-scary-rundown-of-town-s-halloween-events
+
+#proposed-tags
+haunting

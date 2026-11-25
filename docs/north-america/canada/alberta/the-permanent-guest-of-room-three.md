@@ -18,3 +18,6 @@ None.
 
 #reference
 https://wpinvestigations.wordpress.com/2015/06/16/the-auditorium-hotel/
+
+#proposed-tags
+haunting

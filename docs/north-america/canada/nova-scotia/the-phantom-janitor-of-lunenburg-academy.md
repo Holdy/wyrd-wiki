@@ -18,3 +18,6 @@ None.
 
 #reference
 https://floratheexplorer.com/haunted-lunenburg-walking-tours-nova-scotia/
+
+#proposed-tags
+haunting

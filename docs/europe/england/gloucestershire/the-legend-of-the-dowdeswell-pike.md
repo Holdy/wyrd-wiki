@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.pressreader.com/uk/gloucestershire-echo/20260507/281638196822374
+
+#proposed-tags
+folklore

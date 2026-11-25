@@ -18,3 +18,6 @@ None.
 
 #reference
 https://1037theloon.com/now-is-the-time-to-experience-the-most-haunted-road-in-minnesota/
+
+#proposed-tags
+haunting

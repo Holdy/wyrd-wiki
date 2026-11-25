@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.vermonter.com/norwich-inn-ghosts/
+
+#proposed-tags
+haunting

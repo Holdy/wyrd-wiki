@@ -18,3 +18,6 @@ Ron Brown, *Behind Bars: Inside Ontario’s Heritage Gaols*.
 
 #reference
 https://www.guelphtoday.com/rooted/the-ghosts-of-guelphs-first-jail-and-gallows-14-photos-1779239
+
+#proposed-tags
+haunting

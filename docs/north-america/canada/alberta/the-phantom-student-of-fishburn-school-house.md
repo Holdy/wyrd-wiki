@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.kootenaibrown.ca/haunted-history-stories-events
+
+#proposed-tags
+haunting

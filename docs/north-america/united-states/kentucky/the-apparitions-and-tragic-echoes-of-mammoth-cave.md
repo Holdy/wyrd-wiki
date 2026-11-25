@@ -13,3 +13,6 @@ Mammoth Cave National Park is located in Edmonson County, Kentucky, encompassing
 None.
 #reference
 https://www.cultofweird.com/paranormal/mammoth-cave-ghosts/
+
+#proposed-tags
+haunting

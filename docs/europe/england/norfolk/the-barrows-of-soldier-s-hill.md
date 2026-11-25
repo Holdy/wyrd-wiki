@@ -18,3 +18,6 @@ L.V. Grinsell: 'Folklore of Prehistoric Sites in Britain' (David & Charles, 1976
 
 #reference
 https://www.hiddenea.com/norfolkg.htm
+
+#proposed-tags
+folklore

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.insideasiatours.com/blog/burmese-nat-worship
+
+#proposed-tags
+possession

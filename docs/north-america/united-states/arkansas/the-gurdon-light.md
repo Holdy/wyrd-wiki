@@ -18,3 +18,6 @@ None.
 
 #reference
 https://encyclopediaofarkansas.net/entries/gurdon-light-1198/
+
+#proposed-tags
+haunting

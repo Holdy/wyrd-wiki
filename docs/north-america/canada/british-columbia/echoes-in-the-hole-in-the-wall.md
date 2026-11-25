@@ -18,3 +18,6 @@ None.
 
 #reference
 https://thenorthernview.com/2022/10/31/kitimat-paranormal-group-the-ghost-watchers-at-historic-cannery-near-prince-rupert/
+
+#proposed-tags
+haunting

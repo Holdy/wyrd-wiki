@@ -18,3 +18,6 @@ None.
 
 #reference
 https://today.rtl.lu/luxembourg-insider/history/betrayed-lovers-and-cursed-counts-four-ghost-stories-from-the-grand-duchy-2098994
+
+#proposed-tags
+haunting

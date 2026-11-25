@@ -18,3 +18,6 @@ The State Journal (Frankfort, Kentucky) archives from August 1913, as researched
 
 #reference
 https://www.kentucky.com/news/state/kentucky/article317507576.html
+
+#proposed-tags
+curse

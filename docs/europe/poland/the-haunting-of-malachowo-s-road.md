@@ -18,3 +18,6 @@ None.
 
 #reference
 https://culture.pl/en/article/old-haunts-exploring-polands-spookiest-spots
+
+#proposed-tags
+haunting

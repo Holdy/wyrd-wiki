@@ -18,3 +18,6 @@ None.
 
 #reference
 https://interior-news.com/2019/10/30/restaurant-owner-discusses-supposedly-haunted-smithers-railway-station/
+
+#proposed-tags
+haunting

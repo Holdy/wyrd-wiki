@@ -17,3 +17,6 @@ Notaire Philippe Angers, Le Terroir, 1925 (synthesized by André Garant).
 
 #reference
 https://www.patrimoine-beauceville.ca/la-legende-des-rapides-du-diable
+
+#proposed-tags
+haunting

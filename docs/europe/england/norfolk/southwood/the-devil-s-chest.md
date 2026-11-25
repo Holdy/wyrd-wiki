@@ -14,3 +14,5 @@ Europe/England/Norfolk/Southwood
 None.
 #reference
 https://thefolkloremap.com/england/norfolk/
+#proposed-tags
+devil

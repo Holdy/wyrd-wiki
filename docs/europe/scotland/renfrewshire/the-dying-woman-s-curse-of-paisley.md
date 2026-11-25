@@ -20,3 +20,6 @@ https://www.amusingplanet.com/2022/01/the-witches-of-paisley.html
 
 #coordinates
 55.841928115408386, -4.43945501243086
+
+#proposed-tags
+curse

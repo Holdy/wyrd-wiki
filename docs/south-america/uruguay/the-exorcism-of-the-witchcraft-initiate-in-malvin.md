@@ -18,3 +18,6 @@ The Parroquia de Belén (Bethlehem Parish), located in the Malvín neighborhood 
 
 #reference
 https://www.lr21.com.uy/comunidad/66100-la-vision-del-exorcista
+
+#proposed-tags
+curse

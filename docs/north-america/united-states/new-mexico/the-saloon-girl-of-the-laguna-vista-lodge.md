@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.legendsofamerica.com/nm-lagunaghost/
+
+#proposed-tags
+folklore

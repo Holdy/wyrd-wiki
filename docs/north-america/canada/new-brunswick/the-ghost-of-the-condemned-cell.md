@@ -18,3 +18,6 @@ The Charlotte County Gaol is located on Frederick Street in St. Andrews, New Bru
 
 #reference
 http://sites.rootsweb.com/~nbpennfi/penn8b1ConnorsMurder_TheCaseOfTheHauntedJailCell.htm
+
+#proposed-tags
+haunting

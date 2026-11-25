@@ -18,3 +18,6 @@ None.
 
 #reference
 https://usghostadventures.com/haunted-stories/americas-most-haunted-east/the-i-4-dead-zone-floridas-haunted-highway/
+
+#proposed-tags
+haunting

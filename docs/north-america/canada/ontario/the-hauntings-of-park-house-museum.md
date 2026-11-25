@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.cbc.ca/news/canada/windsor/amherstburg-park-house-museum-ghost-1.5340154
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ Rev. R. W. Huntley, *Chavenage* (1845 poem).
 
 #reference
 https://www.stroudnewsandjournal.co.uk/news/18006760.haunted-locations-gloucestershire/
+
+#proposed-tags
+haunting

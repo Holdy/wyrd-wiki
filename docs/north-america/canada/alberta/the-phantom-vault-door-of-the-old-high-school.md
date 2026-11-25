@@ -18,3 +18,6 @@ Town & Country News (October 26, 2023 article "Ghost tales of Grande Prairie" by
 
 #reference
 https://www.townandcountrynews.ca/ghost-tales-of-grande-prairie/
+
+#proposed-tags
+haunting

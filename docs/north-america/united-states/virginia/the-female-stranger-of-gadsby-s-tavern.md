@@ -18,3 +18,6 @@ None.
 
 #reference
 https://alexandriaghosts.com/gadsbys-tavern-and-the-tomb-of-the-female-stranger/
+
+#proposed-tags
+haunting

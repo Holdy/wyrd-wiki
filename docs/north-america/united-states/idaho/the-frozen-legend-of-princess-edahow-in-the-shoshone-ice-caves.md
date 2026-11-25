@@ -18,3 +18,6 @@ None.
 
 #reference
 https://thelittlehouseofhorrors.com/shoshone-ice-caves/
+
+#proposed-tags
+haunting

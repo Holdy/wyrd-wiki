@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.recorder.ca/news/ghost-hunters-descend-on-fulford-place/
+
+#proposed-tags
+haunting

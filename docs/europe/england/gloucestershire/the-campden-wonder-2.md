@@ -18,3 +18,6 @@ _The Campden Wonder_, edited by Sir George Clark.
 
 #reference
 https://www.greatbritishlife.co.uk/magazines/cotswold/22566253.campden-wonder---abduction-witchcraft-17th-century-cotswolds/
+
+#proposed-tags
+witch

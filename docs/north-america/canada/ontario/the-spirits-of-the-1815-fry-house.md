@@ -18,3 +18,6 @@ None.
 
 #reference
 https://lincolnmuseum.ca/whats-on/event/haunted-walking-tour-jordan-village
+
+#proposed-tags
+folklore

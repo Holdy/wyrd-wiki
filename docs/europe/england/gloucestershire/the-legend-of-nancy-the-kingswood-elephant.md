@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.wessexarch.co.uk/news/hunt-kingswood-elephant-archaeologists-survey-legendary-menagerie-beast
+
+#proposed-tags
+folklore

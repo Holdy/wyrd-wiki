@@ -18,3 +18,6 @@ https://www.castlesofsweden.com/visit/grafsnas-slottsruin
 
 #coordinates
 58.07691593654794, 12.497208023288305
+
+#proposed-tags
+curse

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://hauntedus.com/wyoming/plains-hotel-haunted/
+
+#proposed-tags
+haunting

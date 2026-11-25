@@ -18,3 +18,6 @@ Ruth Roper Wylde, *These Haunted Times Volume Two*
 
 #reference
 https://www.stroudnewsandjournal.co.uk/news/18836437.paranormal-writer-investigating-spirits-gloucestershire-cotswolds/
+
+#proposed-tags
+folklore

@@ -18,3 +18,6 @@ The churchyard of Tilney All Saints Church, near Tilney St Lawrence, Norfolk, UK
 
 #reference
 https://en.wikipedia.org/wiki/Tom_Hickathrift
+
+#proposed-tags
+folklore

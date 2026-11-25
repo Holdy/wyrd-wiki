@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.americanghostwalks.com/articles/minneapolis-ghosts-the-spirits-of-first-avenue
+
+#proposed-tags
+haunting

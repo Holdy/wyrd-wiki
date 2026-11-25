@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.atlasobscura.com/places/church-of-santa-engracia
+
+#proposed-tags
+curse

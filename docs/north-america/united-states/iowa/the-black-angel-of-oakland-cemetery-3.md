@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.iowapbs.org/article/8600/local-legends-around-iowas-haunted-locations
+
+#proposed-tags
+folklore

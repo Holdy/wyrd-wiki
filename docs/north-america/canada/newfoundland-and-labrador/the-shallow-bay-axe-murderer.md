@@ -18,3 +18,6 @@ Early Settlers on the Southwestern Shore of Newfoundland's Northern Peninsula by
 
 #reference
 https://www.productofnewfoundland.ca/articles/the-axe-murders-at-shallow-bay
+
+#proposed-tags
+haunting

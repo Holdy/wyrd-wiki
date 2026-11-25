@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.lestrangeheritage.com/the-ghost-of-hunstanton-hall
+
+#proposed-tags
+haunting

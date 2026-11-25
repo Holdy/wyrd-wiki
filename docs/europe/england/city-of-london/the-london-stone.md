@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.londonworld.com/news/friday-13th-london-superstitions-4846724
+
+#proposed-tags
+curse

@@ -18,3 +18,6 @@ History of the Brandon Mental Health Centre, 1891-1991 by Kurtland Refvik.
 
 #reference
 https://www.mhs.mb.ca/docs/sites/brandonmentalhealthcentre.shtml
+
+#proposed-tags
+haunting

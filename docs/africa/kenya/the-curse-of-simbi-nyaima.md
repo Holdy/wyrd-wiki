@@ -18,3 +18,6 @@ https://vocal.media/history/the-curse-of-simbi-nyaima
 
 #coordinates
 -0.36801143287147176, 34.62986896800369
+
+#proposed-tags
+curse

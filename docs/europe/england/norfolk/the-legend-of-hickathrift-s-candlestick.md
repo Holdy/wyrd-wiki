@@ -18,3 +18,6 @@ The stone cross known as 'Hickathrift's Candlestick' stands just outside the nor
 
 #reference
 https://www.hiddenea.com/quest3.htm
+
+#proposed-tags
+folklore

@@ -18,3 +18,6 @@ Coastal Shadows (written by Chris Slater).
 
 #reference
 https://coastalshadows.ca/2025/01/28/is-gibsons-pioneer-cemetery-haunted/
+
+#proposed-tags
+haunting

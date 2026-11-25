@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.bbc.co.uk/gloucestershire/content/articles/2009/04/22/cotswold_height_3_feature.shtml
+
+#proposed-tags
+folklore

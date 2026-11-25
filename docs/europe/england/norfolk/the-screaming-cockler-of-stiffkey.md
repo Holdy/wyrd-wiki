@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.norfolklive.co.uk/news/norfolk-news/village-haunted-screaming-ghost-saltmarshes-7386844
+
+#proposed-tags
+haunting

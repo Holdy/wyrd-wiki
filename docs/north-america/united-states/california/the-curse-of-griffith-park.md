@@ -18,3 +18,6 @@ https://www.kcrw.com/shows/greater-la/stories/griffith-park-curse?srsltid=AfmBOo
 
 #coordinates
 34.12000164702191, -118.30000011772795
+
+#proposed-tags
+curse

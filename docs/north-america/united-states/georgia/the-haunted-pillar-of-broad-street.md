@@ -18,3 +18,6 @@ Year Book of the City Council of Augusta, Georgia, of 1977.
 
 #reference
 https://www.augustachronicle.com/story/news/2010/08/29/augusta-still-haunted-tale-cursed-pillar/14585451007/
+
+#proposed-tags
+curse

@@ -20,3 +20,6 @@ https://www.tobarandualchais.co.uk/track/31660
 
 #coordinates
 60.607595803500004, -1.1089141229906083
+
+#proposed-tags
+curse

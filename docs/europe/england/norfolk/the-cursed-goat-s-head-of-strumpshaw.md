@@ -22,3 +22,6 @@ None.
 
 #reference
 https://www.norfolkfolkloresociety.co.uk/post/the-cursed-goat-s-head-of-strumpshaw
+
+#proposed-tags
+curse

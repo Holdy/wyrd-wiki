@@ -18,3 +18,6 @@ George Douglas, Scottish Fairy and Folk Tales (1892)
 
 #reference
 https://folklorescotland.com/the-boghall-brownie/
+
+#proposed-tags
+curse

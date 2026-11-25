@@ -18,3 +18,6 @@ None.
 
 #reference
 https://justinpluslauren.com/pickering-museum-village-haunted-ghost-walk/
+
+#proposed-tags
+haunting

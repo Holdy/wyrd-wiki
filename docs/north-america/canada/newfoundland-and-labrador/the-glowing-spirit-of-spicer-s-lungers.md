@@ -18,3 +18,6 @@ Spicer's Lungers, an area on the road between Turk's Cove and New Perlican, Newf
 
 #reference
 http://www.ichblog.ca/2017/07/folklorethursday-great-balls-of-fire.html
+
+#proposed-tags
+folklore

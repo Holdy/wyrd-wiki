@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.nikorilifestyles.com/blog/costa-ricas-mysteries-and-supernatural-allure-a-halloween-tale
+
+#proposed-tags
+haunting

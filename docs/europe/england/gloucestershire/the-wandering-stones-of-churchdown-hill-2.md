@@ -18,3 +18,6 @@ Samuel Rudder, *History of Gloucestershire* (1779); Thomas Firminger Thiselton D
 
 #reference
 https://www.themodernantiquarian.com/site/9756/churchdown-hill
+
+#proposed-tags
+folklore

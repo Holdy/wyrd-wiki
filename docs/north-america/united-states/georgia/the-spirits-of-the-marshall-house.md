@@ -18,3 +18,6 @@ None.
 
 #reference
 https://usghostadventures.com/haunted-stories/the-marshall-house-the-oldest-operating-hotel-in-savannah/
+
+#proposed-tags
+haunting

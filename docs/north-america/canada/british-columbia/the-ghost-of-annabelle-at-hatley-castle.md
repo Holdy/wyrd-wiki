@@ -18,3 +18,6 @@ None.
 
 #reference
 https://vocal.media/horror/the-real-haunted-story-of-hatley-castle
+
+#proposed-tags
+haunting

@@ -14,3 +14,5 @@ Europe/England/Hertfordshire/Wadesmill
 None.
 #reference
 https://www.hauntedplaces.org/rackheath-uk-i/
+#proposed-tags
+haunting

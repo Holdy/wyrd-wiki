@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.kamloopsbcnow.com/watercooler/news/news/Kamloops/Kamloops_site_tops_the_list_of_Canada_s_most_haunted_places/
+
+#proposed-tags
+haunting

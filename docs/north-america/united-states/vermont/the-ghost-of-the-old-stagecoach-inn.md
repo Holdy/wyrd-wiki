@@ -18,3 +18,6 @@ None.
 
 #reference
 https://oldstagecoach.com/the-ghost-story
+
+#proposed-tags
+haunting

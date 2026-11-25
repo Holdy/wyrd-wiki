@@ -18,3 +18,6 @@ At Home With History: The Secrets of Greater Vancouver’s Heritage Homes by Eve
 
 #reference
 https://evelazarus.com/the-north-vancouver-ghost/
+
+#proposed-tags
+haunting

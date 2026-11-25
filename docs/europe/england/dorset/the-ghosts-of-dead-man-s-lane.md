@@ -18,3 +18,6 @@ https://www.bridportnews.co.uk/news/23883924.west-dorsets-darkest-roads-ghosts-s
 
 #coordinates
 50.79370584083762, -2.7150950989239706
+
+#proposed-tags
+haunting

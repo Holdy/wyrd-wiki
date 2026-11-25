@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.edp24.co.uk/news/20824812.weird-norfolk-ghost-baconsthorpe-castle/
+
+#proposed-tags
+haunting

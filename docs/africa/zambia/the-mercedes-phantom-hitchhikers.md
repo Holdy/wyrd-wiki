@@ -18,3 +18,6 @@ None.
 
 #reference
 https://austinghosttours.com/zambia-ghosts-are-like-ghosts-everywhere/
+
+#proposed-tags
+haunting

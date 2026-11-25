@@ -18,3 +18,6 @@ Dale Gilbert Jarvis, Haunted Shores: True Ghost Stories of Newfoundland and Labr
 
 #reference
 http://www.dalejarvis.ca/2013/05/four-favourite-haunted-spots-in.html
+
+#proposed-tags
+haunting

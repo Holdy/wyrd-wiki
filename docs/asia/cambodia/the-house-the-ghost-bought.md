@@ -15,3 +15,6 @@ None.
 
 #reference
 https://phnompenhpost.com/lifestyle/villagers-pray-spirits-ghost-house/
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ W. B. Gerish: *Norfolk Legends* (unpublished notes, c.1914).
 
 #reference
 https://www.hiddenea.com/norfolko.htm
+
+#proposed-tags
+folklore

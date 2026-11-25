@@ -18,3 +18,6 @@ Harle Tinney, *The Ghosts of Belcourt Castle*.
 
 #reference
 https://www.newportri.com/story/news/2017/10/23/ghosts-belcourt-castle/12757001007/
+
+#proposed-tags
+haunting

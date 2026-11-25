@@ -18,3 +18,6 @@ None.
 
 #reference
 https://hauntedwny.com/old-fort-niagara/
+
+#proposed-tags
+haunting

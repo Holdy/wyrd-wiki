@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.gloucestershirelive.co.uk/news/gloucester-news/eerie-pools-water-unfinished-mansions-6076566
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://discover.hubpages.com/religion-philosophy/Haunted-Hatley-Castle
+
+#proposed-tags
+haunting

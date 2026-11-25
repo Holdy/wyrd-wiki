@@ -21,3 +21,6 @@ https://www.fairytalekindagirl.com/trini/2017/4/27/every-monday-is-caura
 
 #tags
 #approx
+
+#proposed-tags
+curse

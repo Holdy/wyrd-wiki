@@ -17,3 +17,6 @@ The Scenic Caves Nature Preserve is located off Molesworth Road in the Town of T
 
 #reference
 https://mysteriesofcanada.com/ontario/ghostly-tales-of-the-scenic-caves-nature-preserve/
+
+#proposed-tags
+folklore

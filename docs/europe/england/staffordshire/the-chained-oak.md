@@ -18,3 +18,6 @@ https://www.bbc.co.uk/stoke/content/articles/2008/07/28/chained_oak_feature.shtm
 
 #coordinates
 52.98654042489956, -1.902389159479209
+
+#proposed-tags
+curse

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.cambridge.org/core/journals/modern-asian-studies/article/religious-entanglements-with-the-politics-of-infrastructure-in-the-maldives/D96DFD9EE1DD1B9FFFCA04DA2DA2BAE4
+
+#proposed-tags
+folklore

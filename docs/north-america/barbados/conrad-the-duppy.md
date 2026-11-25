@@ -18,3 +18,6 @@ None.
 
 #reference
 https://thecoalpotandthepantry.wordpress.com/2016/10/19/duppies/
+
+#proposed-tags
+folklore

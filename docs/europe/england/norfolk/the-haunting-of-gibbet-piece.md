@@ -18,3 +18,6 @@ The Gentleman's Magazine (1797)
 
 #reference
 https://www.edp24.co.uk/news/20761202.weird-norfolk-haunting-secrets-hidden-bacton-wood-ghost-double-murderer/
+
+#proposed-tags
+haunting

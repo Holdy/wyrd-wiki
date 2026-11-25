@@ -18,3 +18,6 @@ Haunted Waters by Dale Jarvis (Flanker Press).
 
 #reference
 http://www.dalejarvis.ca/2017/12/the-snow-white-soldier-of-grand-falls.html
+
+#proposed-tags
+haunting

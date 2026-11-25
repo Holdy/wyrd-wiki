@@ -15,3 +15,6 @@ Maison de Beaurepaire, located at 13 Thompson Point Road in Beaconsfield, Quebec
 
 #reference
 https://hauntedmontreal.com/haunted-montreal-blog-116-the-ghostly-soldiers-of-pointe-a-quenet.html
+
+#proposed-tags
+haunting

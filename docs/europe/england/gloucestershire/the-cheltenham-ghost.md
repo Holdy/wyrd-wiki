@@ -18,3 +18,6 @@ R.C. Morton, *Record of a Haunted House* (Proceedings of the Society for Psychic
 
 #reference
 https://en.wikipedia.org/wiki/The_Cheltenham_Ghost
+
+#proposed-tags
+haunting

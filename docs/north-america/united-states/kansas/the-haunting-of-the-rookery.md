@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.legendsofamerica.com/ks-fortleavenworth/
+
+#proposed-tags
+haunting

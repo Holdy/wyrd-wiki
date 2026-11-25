@@ -18,3 +18,6 @@ None.
 
 #reference
 https://downhomelife.com/a-creepy-tale-from-conception-bay/
+
+#proposed-tags
+haunting

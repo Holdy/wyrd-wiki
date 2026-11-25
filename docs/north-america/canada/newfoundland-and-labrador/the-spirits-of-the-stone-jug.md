@@ -18,3 +18,6 @@ None.
 
 #reference
 https://historicplacesdays.ca/fr/lieux/stone-jug/
+
+#proposed-tags
+haunting

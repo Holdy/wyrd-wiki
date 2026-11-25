@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.visittallinn.ee/eng/visitor/ideas-tips/tips-and-guides/ghost-stories-of-tallinn
+
+#proposed-tags
+haunting

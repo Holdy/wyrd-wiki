@@ -18,3 +18,6 @@ Memorial University of Newfoundland, Dictionary of Newfoundland English Word For
 
 #reference
 https://collections.mun.ca/digital/collection/elrcdne/id/72329/
+
+#proposed-tags
+folklore

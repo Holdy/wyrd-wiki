@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.thoroldtoday.ca/local-news/hauntings-in-thorold-these-are-the-spots-clouded-in-mystery-4700263
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://highwaysoftrinidad.wordpress.com/highway-folklore/the-haunting-of-the-solomon-hochoy-highway/
+
+#proposed-tags
+haunting

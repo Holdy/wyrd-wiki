@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.timesofisrael.com/the-cursed-clal-center-inside-downtown-jerusalems-spooky-concrete-jungle/
+
+#proposed-tags
+curse

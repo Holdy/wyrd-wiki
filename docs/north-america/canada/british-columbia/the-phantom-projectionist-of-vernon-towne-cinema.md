@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.exnews.net/vernon-news/ghost-stories-and-hauntings
+
+#proposed-tags
+haunting

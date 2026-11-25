@@ -20,3 +20,6 @@ None
 
 #reference
 https://www.northumberlandnationalpark.org.uk/spooky-tales-from-northumberland-national-park/
+
+#proposed-tags
+haunting

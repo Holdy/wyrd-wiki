@@ -18,3 +18,6 @@ Lilias Rider Haggard (ed.), *I Walked by Night* (Oxford University Press, 1982).
 
 #reference
 https://www.hiddenea.com/norfolkw.htm
+
+#proposed-tags
+folklore

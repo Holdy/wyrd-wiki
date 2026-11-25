@@ -15,3 +15,6 @@ Kenneth, "True Ghost Story: The Ghost of James (True Smiths Falls Ghost Stories)
 
 #reference
 https://coldspot.org/2006/12/14/true-ghost-story-the-ghost-of-james-smiths-falls-ontario-canada/
+
+#proposed-tags
+haunting

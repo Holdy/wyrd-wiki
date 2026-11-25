@@ -18,3 +18,6 @@ Keith Davis, *The Secret Life and Brutal Death of Mamie Thurman*
 
 #reference
 https://mountaincitizen.com/2023/10/18/does-the-ghost-of-mamie-thurman-still-haunt-22-mine-road/
+
+#proposed-tags
+haunting

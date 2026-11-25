@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.themoonlitroad.com/abels-light-alabama-ghost-story/
+
+#proposed-tags
+haunting

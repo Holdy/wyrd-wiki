@@ -1,7 +1,9 @@
 {
   "scripts": {
     "server": "python3 tools/serve.py",
-    "generate": "bun tools/import-stories.ts --generate",
+    "generate": "bun tools/import-stories.ts --generate --propose",
+    "propose-tags": "bun tools/propose-tags.ts --watch",
+    "publish-firehose": "bun tools/publish-firehose.ts",
     "quill": "tsc -p docs/rsc/quill/tsconfig.json",
     "quill-demo": "tsc -p docs/rsc/quill/tsconfig.json && python3 docs/rsc/quill/demo/serve.py 8001"
   },

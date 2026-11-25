@@ -18,3 +18,6 @@ https://en.wikipedia.org/wiki/Curse_of_the_Boulder_Valley
 
 #coordinates
 40.03070252858483, -105.21165513448356
+
+#proposed-tags
+curse

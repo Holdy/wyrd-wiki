@@ -18,3 +18,6 @@ None.
 
 #reference
 https://z94.com/oklahoma-haunted-road-trip/
+
+#proposed-tags
+haunting

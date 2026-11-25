@@ -15,3 +15,6 @@ None.
 
 #reference
 https://history.mk/stone-dolls-of-kuklica-a-curse-turned-the-wedding-party-to-stone/
+
+#proposed-tags
+curse

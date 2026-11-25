@@ -19,3 +19,6 @@ None.
 
 #reference
 https://visitnorfolk.co.uk/articles/what-folklore-and-ghosts-are-there-in-norfolk
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ Chapter 7 of Gail Weir's 2006 book, *The Miners of Wabana*, citing records from 
 
 #reference
 https://www.historic-wabana.com/gail-weir-ghost--fairy-stories.html
+
+#proposed-tags
+haunting

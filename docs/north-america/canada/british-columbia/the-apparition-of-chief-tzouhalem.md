@@ -18,3 +18,6 @@ None.
 
 #reference
 https://cowichanvalleycitizen.com/2025/10/29/robert-barron-column-cowichan-no-stranger-to-scary-sites/
+
+#proposed-tags
+haunting

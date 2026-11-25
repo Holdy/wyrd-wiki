@@ -18,3 +18,6 @@ None.
 
 #reference
 https://moonmausoleum.com/the-hauntings-of-amy-robsart-in-wychwood-forest/
+
+#proposed-tags
+folklore

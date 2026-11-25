@@ -18,3 +18,6 @@ None.
 
 #reference
 https://binhampriory.org/history-2/articles-documents-registers-burial-memorials/binham-priory-ghost/
+
+#proposed-tags
+haunting

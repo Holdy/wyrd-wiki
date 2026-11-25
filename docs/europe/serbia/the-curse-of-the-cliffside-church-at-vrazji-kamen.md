@@ -15,3 +15,6 @@ None.
 
 #reference
 https://serbia.com/vrazji-kamen-devils-town-forgotten-twin/
+
+#proposed-tags
+curse

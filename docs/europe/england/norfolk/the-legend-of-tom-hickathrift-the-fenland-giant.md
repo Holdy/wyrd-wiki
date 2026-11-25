@@ -22,3 +22,6 @@ John Weever's *Ancient Funerall Monuments* (1631) and traditional chapbooks such
 
 #reference
 https://www.hiddenea.com/quest1.htm
+
+#proposed-tags
+folklore

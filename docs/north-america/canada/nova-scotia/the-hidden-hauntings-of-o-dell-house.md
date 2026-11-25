@@ -18,3 +18,6 @@ None.
 
 #reference
 https://auroranewspaper.com/2026/10/art-and-the-unseen/
+
+#proposed-tags
+haunting

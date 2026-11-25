@@ -18,3 +18,6 @@ Ghost Stories of Nova Scotia by Vernon Oickle (MacIntyre Purcell Publishing).
 
 #reference
 https://atlanticbooks.ca/stories/ghost-stories-of-nova-scotia-creepy-context
+
+#proposed-tags
+haunting

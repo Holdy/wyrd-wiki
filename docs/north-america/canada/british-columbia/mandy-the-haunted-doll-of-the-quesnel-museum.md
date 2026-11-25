@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.curiousarchive.com/mandy-canadas-most-mischievous-haunted-doll/
+
+#proposed-tags
+haunting

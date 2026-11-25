@@ -18,3 +18,6 @@ None.
 
 #reference
 https://havanatimesenespanol.org/diarios/pedro-pablo-morejon/la-casa-misteriosa-en-el-km-78-de-la-carretera-la-habana-pinar-del-rio/
+
+#proposed-tags
+haunting

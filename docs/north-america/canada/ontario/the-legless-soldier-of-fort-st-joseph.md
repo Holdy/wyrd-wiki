@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.saultstar.com/news/algoma-rich-in-uncanny-happenings/
+
+#proposed-tags
+haunting

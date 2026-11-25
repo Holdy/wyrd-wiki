@@ -18,3 +18,6 @@ A residential home in the community of Flatrock, Newfoundland and Labrador.
 
 #reference
 https://www.productofnewfoundland.ca/articles/ghostly-fires-in-flatrock
+
+#proposed-tags
+haunting

@@ -12,3 +12,5 @@ North America/United States
 None.
 #reference
 https://www.markhroe.com/post/unveiling-southern-ohio-s-strangest-legends-of-ghosts-and-cryptids
+#proposed-tags
+folklore-humanoid

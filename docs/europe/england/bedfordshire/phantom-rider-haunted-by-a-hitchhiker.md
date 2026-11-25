@@ -22,3 +22,6 @@ https://thehistorypress.co.uk/article/phantom-rider-haunted-by-a-hitchhiker/
 
 #coordinates
 51.90139576217551, -0.595341252502147
+
+#proposed-tags
+haunting

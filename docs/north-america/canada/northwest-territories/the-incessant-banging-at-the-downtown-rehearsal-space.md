@@ -18,3 +18,6 @@ None.
 
 #reference
 https://edgenorth.ca/article/paranormal-nwt-yks-haunted-music-scene/
+
+#proposed-tags
+haunting

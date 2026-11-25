@@ -18,3 +18,6 @@ RM of Bifrost By-law No. 1-89.
 
 #reference
 https://www.historicplaces.ca/en/rep-reg/place-lieu.aspx?id=6581
+
+#proposed-tags
+haunting

@@ -15,3 +15,6 @@ Turin Cave is situated in the ancient archaeological temple zone of Bagan, Manda
 
 #reference
 https://myanmars.info/history/curse-of-bagan-temples.html
+
+#proposed-tags
+curse

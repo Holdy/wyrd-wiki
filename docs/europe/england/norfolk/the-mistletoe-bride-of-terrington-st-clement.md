@@ -18,3 +18,6 @@ The East Anglian Magazine (1946) and the 1830s poem by Thomas Haynes Bayly.
 
 #reference
 https://norfolkfolkloresociety.substack.com/p/norfolk-folkloresociety-november-afb
+
+#proposed-tags
+haunting

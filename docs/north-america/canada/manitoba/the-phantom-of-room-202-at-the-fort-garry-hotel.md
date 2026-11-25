@@ -18,3 +18,6 @@ Matthew Komus, *Haunted Winnipeg: Ghost Stories from the Heart of the Continent*
 
 #reference
 https://heritagewinnipeg.com/blogs/ways-to-tell-if-your-building-is-haunted-manitoba-edition/
+
+#proposed-tags
+haunting

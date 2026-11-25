@@ -18,3 +18,6 @@ https://www.caribbeanandco.com/historic-sites-in-jamaica/
 
 #coordinates
 18.516382873298422, -77.81923006301128
+
+#proposed-tags
+curse

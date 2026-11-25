@@ -18,3 +18,6 @@ None.
 
 #reference
 https://downhomelife.com/deadly-places/
+
+#proposed-tags
+haunting

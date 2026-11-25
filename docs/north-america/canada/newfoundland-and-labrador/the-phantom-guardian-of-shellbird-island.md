@@ -18,3 +18,6 @@ Frank Galgay and Michael McCarthy, *Buried Treasures of Newfoundland and Labrado
 
 #reference
 http://www.dalejarvis.ca/2016/08/pirate-gold-man-in-mountain-corner.html
+
+#proposed-tags
+haunting

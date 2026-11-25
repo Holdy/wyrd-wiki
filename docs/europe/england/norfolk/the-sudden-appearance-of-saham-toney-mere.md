@@ -18,3 +18,6 @@ Ursula Bourne, East Anglian Village & Town Signs (1986).
 
 #reference
 https://folklorefieldwork.substack.com/p/the-mere-with-no-tales
+
+#proposed-tags
+folklore

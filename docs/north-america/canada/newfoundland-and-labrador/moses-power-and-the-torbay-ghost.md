@@ -18,3 +18,6 @@ Morning Chronicle, August 11, 1877 ("Fearful Doings of a Ghost").
 
 #reference
 https://www.productofnewfoundland.ca/articles/torbay-ghost
+
+#proposed-tags
+haunting

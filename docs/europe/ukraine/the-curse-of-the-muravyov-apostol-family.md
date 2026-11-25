@@ -18,3 +18,6 @@ https://discover.if.ua/en/en/inspiration/zanedbani-palaci-ukraini-j-legendi-aki-
 
 #coordinates
 50.06250810798365, 33.70556048475486
+
+#proposed-tags
+curse

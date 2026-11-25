@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.sudburystar.com/news/emotional-visit-to-a-haunted-site/
+
+#proposed-tags
+haunting

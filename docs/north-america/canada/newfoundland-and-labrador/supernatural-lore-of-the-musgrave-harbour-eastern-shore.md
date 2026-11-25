@@ -18,3 +18,6 @@ Folktales form the eastern shore, Musgrave Habour, Newfoundland collected by Bet
 
 #reference
 https://slib-capelin.library.mun.ca/v/folklore/9259
+
+#proposed-tags
+haunting

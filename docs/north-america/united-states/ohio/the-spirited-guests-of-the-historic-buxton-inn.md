@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.ohiomagazine.com/travel/article/haunted-ohio-historic-buxton-inn
+
+#proposed-tags
+haunting

@@ -15,3 +15,6 @@ Anonymous (13th Century / Translation by Urgunge Onon), *The Secret History of t
 
 #reference
 https://thedarkatlas.com/posts/genghis-khan-tomb-mongolia
+
+#proposed-tags
+curse

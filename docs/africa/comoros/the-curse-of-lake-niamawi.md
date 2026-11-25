@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.atlasobscura.com/places/lac-sale-lac-niamawi-comoros
+
+#proposed-tags
+curse

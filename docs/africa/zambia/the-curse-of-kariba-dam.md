@@ -18,3 +18,6 @@ https://www.bbc.co.uk/nottingham/features/2004/04/our_man_in_zambia_09.shtml
 
 #coordinates
 -16.522009796550595, 28.761520919729954
+
+#proposed-tags
+curse

@@ -18,3 +18,6 @@ Sadnik Pirsultanli, "Legends from Azerbaijan: Stone Bride", published in Azerbai
 
 #reference
 http://www.azer.com/aiweb/categories/magazine/ai131_folder/131_articles/131_legend_stone_bride.html
+
+#proposed-tags
+curse

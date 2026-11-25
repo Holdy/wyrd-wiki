@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.onlyinyourstate.com/trip-ideas/iowa/stony-hollow-road-haunted-ia
+
+#proposed-tags
+haunting

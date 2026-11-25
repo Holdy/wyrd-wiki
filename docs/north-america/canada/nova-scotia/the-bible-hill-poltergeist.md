@@ -18,3 +18,6 @@ Mentioned in *Maclean’s* magazine ("Parade: The Grin and Bare It Section", May
 
 #reference
 https://mysteriesofcanada.com/nova-scotia/more-canadian-poltergeists/
+
+#proposed-tags
+haunting

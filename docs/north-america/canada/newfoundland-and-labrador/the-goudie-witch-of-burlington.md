@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.cbc.ca/news/canada/newfoundland-labrador/halloween-origins-1.4885380
+
+#proposed-tags
+haunting

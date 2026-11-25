@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.chicagohistory.org/resurrection-mary/
+
+#proposed-tags
+haunted-road

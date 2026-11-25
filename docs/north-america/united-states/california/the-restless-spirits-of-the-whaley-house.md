@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.whaleyhousesandiego.com/san-diegos-most-famous-ghosts-in-the-town/
+
+#proposed-tags
+haunting

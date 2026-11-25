@@ -18,3 +18,6 @@ None.
 
 #reference
 https://nightmarks.com/nightmark/taber-hospital-the-abandoned-alberta-hospital-haunted-by-its-past
+
+#proposed-tags
+haunting

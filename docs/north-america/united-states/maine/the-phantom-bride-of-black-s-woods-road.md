@@ -18,3 +18,6 @@ The haunting takes place along Route 182 (Black's Woods Road) between the towns 
 
 #reference
 https://www.bangordailynews.com/2025/10/31/bangor/frightful-drive-maine-route-182-joam40zk0w/
+
+#proposed-tags
+haunting

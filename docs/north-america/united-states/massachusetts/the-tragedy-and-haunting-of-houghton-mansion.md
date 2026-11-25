@@ -18,3 +18,6 @@ None.
 
 #reference
 https://enchantednewengland.com/stories-all/berkshires-haunted-houghton-mansion-history
+
+#proposed-tags
+haunting

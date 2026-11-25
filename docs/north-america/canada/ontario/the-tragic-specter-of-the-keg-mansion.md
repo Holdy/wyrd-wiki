@@ -10,3 +10,5 @@ The Keg Mansion is located at 515 Jarvis Street in Toronto, Ontario.
 None.
 #reference
 https://ghostwalks.com/articles/keg-mansion-toronto-legend
+#proposed-tags
+folklore

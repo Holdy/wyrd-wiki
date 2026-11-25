@@ -18,3 +18,6 @@ https://theguideliverpool.com/the-legend-of-william-mackenzies-tomb-on-rodney-st
 
 #coordinates
 53.40278483211949, -2.9726314212750715
+
+#proposed-tags
+haunting

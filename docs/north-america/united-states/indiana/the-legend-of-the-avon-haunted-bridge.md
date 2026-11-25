@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.visithendrickscounty.com/blog/post/the-legend-of-the-avon-haunted-bridge-6286/
+
+#proposed-tags
+folklore

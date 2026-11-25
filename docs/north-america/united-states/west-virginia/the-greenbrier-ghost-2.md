@@ -20,3 +20,6 @@ None.
 
 #reference
 https://en.wikipedia.org/wiki/Greenbrier_Ghost
+
+#proposed-tags
+haunting

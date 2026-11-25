@@ -15,3 +15,6 @@ None.
 
 #reference
 https://cyprusdiscovery.com/the-curse-of-myrrha-smyrna/
+
+#proposed-tags
+curse

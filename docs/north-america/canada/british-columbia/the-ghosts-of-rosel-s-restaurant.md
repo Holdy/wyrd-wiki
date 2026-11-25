@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.princegeorgecitizen.com/local-news/owners-tell-ghost-tale-of-haunted-prince-george-restaurant-5032130
+
+#proposed-tags
+haunting

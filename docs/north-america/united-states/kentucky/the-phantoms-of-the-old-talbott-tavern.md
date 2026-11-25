@@ -13,3 +13,6 @@ The Old Talbott Tavern is located at 107 West Stephen Foster Avenue in Bardstown
 None.
 #reference
 https://talbotttavern.com/ghost-encounters/
+
+#proposed-tags
+haunting

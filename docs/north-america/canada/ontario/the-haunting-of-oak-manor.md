@@ -18,3 +18,6 @@ John Robert Colombo, *Mysteries of Ontario*; Early Days in Richmond Hill and the
 
 #reference
 https://www.yorkregion.com/news/ghost-busters-invade-richmond-hill/article_3da3c625-3f02-5a69-87e4-a5a0448bc8c2.html
+
+#proposed-tags
+haunting

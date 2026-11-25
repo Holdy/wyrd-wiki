@@ -18,3 +18,6 @@ None.
 
 #reference
 https://dalyhousemuseum.ca/history-retrospect-the-origins-of-the-haunted-house/
+
+#proposed-tags
+haunting

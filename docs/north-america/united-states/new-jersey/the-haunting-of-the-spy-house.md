@@ -18,3 +18,6 @@ None.
 
 #reference
 https://weirdnj.com/stories/garden-state-ghosts/spy-house/
+
+#proposed-tags
+haunting

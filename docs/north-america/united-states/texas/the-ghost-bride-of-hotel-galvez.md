@@ -18,3 +18,6 @@ Kathleen Maca, A History of the Hotel Galvez (2021) and Ghosts of Galveston (201
 
 #reference
 https://www.chron.com/gulf-coast/article/galveston-haunted-hotel-galvez-18430851.php
+
+#proposed-tags
+haunting

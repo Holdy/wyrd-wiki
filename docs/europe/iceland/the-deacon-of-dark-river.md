@@ -18,3 +18,6 @@ Jón Árnason, Þjóðsögur Jóns Árnasonar
 
 #reference
 https://guidetoiceland.is/connect-with-locals/regina/the-deacon-of-dark-river---a-ghost-story
+
+#proposed-tags
+haunting

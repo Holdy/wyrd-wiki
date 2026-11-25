@@ -18,3 +18,6 @@ None.
 
 #reference
 https://coastalshadows.ca/2025/03/08/apparition-on-campbell-river-pier/
+
+#proposed-tags
+haunting

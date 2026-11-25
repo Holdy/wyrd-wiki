@@ -18,3 +18,6 @@ None.
 
 #reference
 https://traveloregon.com/things-to-do/trip-ideas/favorite-trips/haunted-tales-wolf-creek-inn/
+
+#proposed-tags
+haunting

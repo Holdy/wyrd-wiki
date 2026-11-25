@@ -18,3 +18,6 @@ Ian G. Baird, "Where Do the Ravenous Spirits (Phi Pop) Go? Nakasang Village in S
 
 #reference
 https://englishkyoto-seas.org/2024/04/vol-13-no-1-ian-g-baird/
+
+#proposed-tags
+folklore

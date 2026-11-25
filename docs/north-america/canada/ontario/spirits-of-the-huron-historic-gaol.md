@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.huroncountymuseum.ca/is-the-huron-historic-gaol-haunted/
+
+#proposed-tags
+haunting

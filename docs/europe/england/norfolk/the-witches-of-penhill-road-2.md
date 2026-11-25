@@ -18,3 +18,6 @@ Lebbell, W.R. & Fay, S., A Little History of Great Ellingham.
 
 #reference
 https://greatellingham.org/places/penhill-road/the-witches-of-penhill-road-dragons-blood-at-downham-market/
+
+#proposed-tags
+folklore

@@ -14,3 +14,5 @@ Europe/England/Norfolk/Norwich
 None.
 #reference
 https://norfolk-tours.co.uk/ghost-stories-of-norfolk/
+#proposed-tags
+haunting

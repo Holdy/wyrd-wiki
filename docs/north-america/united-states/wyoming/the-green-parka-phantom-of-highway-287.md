@@ -18,3 +18,6 @@ Fremont Haunts by a class of Riverton High School sophomores (2017).
 
 #reference
 https://windriver.org/blog/spookiest-places-wyoming/
+
+#proposed-tags
+haunting

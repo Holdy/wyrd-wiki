@@ -18,3 +18,6 @@ None.
 
 #reference
 https://northernontario.travel/northeastern-ontario/weekenders-guide-haunted-cobalt
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://greatnews.life/article/three-horrifying-haunts-from-around-the-region-a-catalog-of-northwest-indianas-ghosts/
+
+#proposed-tags
+haunted-road

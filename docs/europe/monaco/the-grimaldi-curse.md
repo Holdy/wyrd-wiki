@@ -18,3 +18,6 @@ None.
 
 #reference
 https://royalcentral.co.uk/europe/monaco/the-curse-of-the-princely-family-of-monaco-2-194202/
+
+#proposed-tags
+curse

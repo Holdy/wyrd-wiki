@@ -18,3 +18,6 @@ None.
 
 #reference
 https://canalriverhub.co.uk/ghost-stories-uk-canal-system/
+
+#proposed-tags
+haunting

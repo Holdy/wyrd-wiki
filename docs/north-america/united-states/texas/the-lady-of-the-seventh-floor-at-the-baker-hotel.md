@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.texasescapes.com/TexasPanhandleTowns/MineralWellsTexas/BakerHotelGhosts.htm
+
+#proposed-tags
+haunting

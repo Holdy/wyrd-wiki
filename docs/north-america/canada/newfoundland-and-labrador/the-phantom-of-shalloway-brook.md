@@ -18,3 +18,6 @@ The Legend of Old Man Shalloway: A Recorded Coastal Folklore Account from Musgra
 
 #reference
 https://slib-capelin.library.mun.ca/v/folklore/14700
+
+#proposed-tags
+haunting

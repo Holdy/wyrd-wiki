@@ -18,3 +18,6 @@ None.
 
 #reference
 https://cursedvoices.com/miramare-castle-habsburg-curse/
+
+#proposed-tags
+curse

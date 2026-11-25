@@ -18,3 +18,6 @@ None.
 
 #reference
 https://seerevelstoke.com/stories/the-spookiest-places-in-revelstoke
+
+#proposed-tags
+haunting

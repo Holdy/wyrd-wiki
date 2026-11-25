@@ -18,3 +18,6 @@ Jarvis, Dale. *Haunted Shores: True Ghost Stories of Newfoundland and Labrador*.
 
 #reference
 https://www.saltwire.com/newfoundland-labrador/a-ghost-that-walks-the-train-tracks-135094
+
+#proposed-tags
+haunting

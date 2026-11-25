@@ -18,3 +18,6 @@ None.
 
 #reference
 https://moonmausoleum.com/the-mayan-ruins-of-xunantunich-in-belize-and-the-stone-maiden-haunting-it/
+
+#proposed-tags
+curse

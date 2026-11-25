@@ -18,3 +18,6 @@ None.
 
 #reference
 https://langleyadvancetimes.com/2015/09/23/fort-langleys-ghostly-past/
+
+#proposed-tags
+haunting

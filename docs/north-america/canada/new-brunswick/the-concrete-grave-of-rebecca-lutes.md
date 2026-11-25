@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.cbc.ca/news/canada/new-brunswick/rebecca-s-grave-moncton-debunked-1.4886049
+
+#proposed-tags
+folklore

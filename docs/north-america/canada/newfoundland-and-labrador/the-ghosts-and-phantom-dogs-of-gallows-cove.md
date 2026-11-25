@@ -18,3 +18,6 @@ Robin McGrath, A Heritage Guide to Torbay; Dictionary of Newfoundland English.
 
 #reference
 http://www.dalejarvis.ca/2016/06/phantom-dogs-and-gallows-cove-ghosts-of.html
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.themoonlitroad.com/ghost-alice-flagg-pawleys-island-south-carolina/
+
+#proposed-tags
+haunting

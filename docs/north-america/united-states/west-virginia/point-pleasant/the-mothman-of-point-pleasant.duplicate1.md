@@ -14,3 +14,5 @@ North America/United States/West Virginia/Point Pleasant
 None.
 #reference
 https://ohio.org/travel-inspiration/articles/folklore-cryptid-cryptozoology-legends-myth
+#proposed-tags
+demon

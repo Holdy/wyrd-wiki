@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.uncomfortablydark.com/post/12-13-2025-haunted-locations-emily-s-bridge-in-stowe-vermont
+
+#proposed-tags
+haunting

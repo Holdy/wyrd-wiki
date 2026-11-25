@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.wisconsinhauntedhouses.com/real-haunt/buffalo-ridge-road.html
+
+#proposed-tags
+folklore

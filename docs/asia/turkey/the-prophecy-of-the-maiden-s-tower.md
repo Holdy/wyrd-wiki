@@ -18,3 +18,6 @@ None.
 
 #reference
 https://istanbul.com/blog/famous-building-in-istanbul
+
+#proposed-tags
+curse

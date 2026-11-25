@@ -18,3 +18,6 @@ Alexis Marie Chute, Prairie Spirits: Ghost Stories & Hauntings at the Red Brick 
 
 #reference
 https://www.stonyplainreporter.com/news/local-news/ghost-tours-a-tale-of-spooks-spirits-and-spectres-2
+
+#proposed-tags
+haunting

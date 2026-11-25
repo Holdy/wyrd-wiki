@@ -13,3 +13,6 @@ The Emlen Physick Estate, located at 1048 Washington Street in Cape May, New Jer
 None.
 #reference
 https://ghostcitytours.com/cape-may/haunted-cape-may/ghosts-emlen-physick-estate/
+
+#proposed-tags
+haunting

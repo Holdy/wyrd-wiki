@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.stroudiecentral.co.uk/the-history-of-nailsworth-in-gloucestershire/
+
+#proposed-tags
+haunting

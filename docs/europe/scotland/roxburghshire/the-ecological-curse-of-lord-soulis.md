@@ -18,3 +18,6 @@ https://en.wikipedia.org/wiki/Ninestane_Rig
 
 #coordinates
 55.267572246447365, -2.7608923731476334
+
+#proposed-tags
+curse

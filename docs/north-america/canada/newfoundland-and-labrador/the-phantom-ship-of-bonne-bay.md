@@ -18,3 +18,6 @@ Robert Russell's *Folklore History of Newfoundland* (as featured in John Lacy's 
 
 #reference
 https://mysteriesofcanada.com/newfoundland/ghost-ships-of-the-north-atlantic/
+
+#proposed-tags
+haunting

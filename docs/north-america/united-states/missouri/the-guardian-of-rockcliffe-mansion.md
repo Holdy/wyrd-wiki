@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.gothichorrorstories.com/gothic-travel/595/
+
+#proposed-tags
+haunting

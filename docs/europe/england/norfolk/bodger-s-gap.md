@@ -18,3 +18,6 @@ Maurice Morson: 'Norfolk Mayhem & Murder: Classic Cases Revisited' (Pen & Sword 
 
 #reference
 https://www.hiddenea.com/norfolke.htm
+
+#proposed-tags
+folklore

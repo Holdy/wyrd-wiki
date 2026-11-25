@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.wellingtonadvertiser.com/paranormal-investigators-present-findings-at-ghosts-of-minto-past/
+
+#proposed-tags
+folklore

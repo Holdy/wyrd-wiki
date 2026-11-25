@@ -18,3 +18,6 @@ None.
 
 #reference
 https://hauntedhosts.com/haunted-places/kent/location/12005-kentish-longtails-curse
+
+#proposed-tags
+curse

@@ -18,3 +18,6 @@ The Castillo de Saguazú is located in the Saguazú district of Yaguarón, appro
 
 #reference
 https://paraguayologia.com/micaela-yahari-la-increible-leyenda-de-la-bruja-de-yaguaron/
+
+#proposed-tags
+curse

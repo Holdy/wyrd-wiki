@@ -18,3 +18,6 @@ None.
 
 #reference
 https://macleans.ca/economy/realestateeconomy/lunenburg-inn-haunted/
+
+#proposed-tags
+haunting

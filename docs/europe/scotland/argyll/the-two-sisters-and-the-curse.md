@@ -23,3 +23,6 @@ https://folklorescotland.com/the-two-sisters-and-the-curse/
 
 #tags
 #approx
+
+#proposed-tags
+curse

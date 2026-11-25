@@ -18,3 +18,6 @@ Wetaskiwin's Lost and Forgotten by Kevin Saucier.
 
 #reference
 https://www.wetaskiwintimes.com/news/sharing-the-stories-of-wetaskiwins-lost-and-forgotten
+
+#proposed-tags
+haunting

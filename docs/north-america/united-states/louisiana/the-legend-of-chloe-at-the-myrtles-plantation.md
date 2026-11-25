@@ -18,3 +18,6 @@ Adapted from Folklore by Craig Dominey.
 
 #reference
 https://www.themoonlitroad.com/chloe-slave-ghost-myrtles-plantation-louisiana/
+
+#proposed-tags
+folklore

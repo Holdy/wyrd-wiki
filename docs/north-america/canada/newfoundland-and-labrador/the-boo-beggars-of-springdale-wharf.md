@@ -18,3 +18,6 @@ None.
 
 #reference
 http://www.dalejarvis.ca/2022/05/beware-boo-beggars-of-springdale-halls.html
+
+#proposed-tags
+folklore

@@ -14,3 +14,5 @@ North America/United States/Ohio/Mansfield
 None.
 #reference
 https://ohio.org/travel-inspiration/articles/folklore-cryptid-cryptozoology-legends-myth
+#proposed-tags
+ufo

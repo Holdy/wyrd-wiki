@@ -18,3 +18,6 @@ Saamis: The Medicine Hat, 1967, Senator F.W. Gershaw.
 
 #reference
 https://mysteriesofcanada.com/alberta/the-phantom-train-of-medicine-hat/
+
+#proposed-tags
+haunting

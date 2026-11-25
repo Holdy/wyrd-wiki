@@ -14,3 +14,5 @@ Europe/England/Cambridgeshire
 Peterborough Chronicle
 #reference
 https://hangar1publishing.com/blogs/cryptids/the-black-shuck-of-east-anglia?srsltid=AYCX9vK6kMZCHjZ_-MgvjwsaPnghvPOw2VO86xx5VM5GAry272s5j8xB
+#proposed-tags
+ufo

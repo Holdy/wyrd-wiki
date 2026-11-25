@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.newyorkalmanack.com/2025/07/the-vanishing-hitchhiker-of-the-glens-falls-lake-george-road/
+
+#proposed-tags
+haunting

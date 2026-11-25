@@ -15,3 +15,6 @@ None.
 
 #reference
 http://alilorraine.blogspot.com/2011/06/salvadoran-folklore.html
+
+#proposed-tags
+curse

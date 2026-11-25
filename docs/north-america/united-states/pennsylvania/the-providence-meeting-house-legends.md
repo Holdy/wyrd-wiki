@@ -18,3 +18,6 @@ None.
 
 #reference
 https://pabucketlist.com/exploring-the-haunted-quaker-church-in-fayette-county/
+
+#proposed-tags
+haunting

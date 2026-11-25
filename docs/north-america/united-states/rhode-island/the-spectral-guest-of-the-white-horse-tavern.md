@@ -13,3 +13,6 @@ The White Horse Tavern is located at the corner of Farewell and Marlborough Stre
 None.
 #reference
 https://www.ghostsofnewengland.com/the-white-horse-tavern/
+
+#proposed-tags
+haunting

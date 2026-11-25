@@ -18,3 +18,6 @@ None.
 
 #reference
 https://stlghosts.com/the-haunted-university-of-missouri/
+
+#proposed-tags
+folklore

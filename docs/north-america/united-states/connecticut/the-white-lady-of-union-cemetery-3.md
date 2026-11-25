@@ -18,3 +18,6 @@ Union Cemetery is situated at the intersection of Routes 59 and 136 in Easton, C
 
 #reference
 https://www.ctinsider.com/listings/article/ct-white-lady-union-cemetery-urban-legend-17533746.php
+
+#proposed-tags
+haunting

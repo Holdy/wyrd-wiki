@@ -18,3 +18,6 @@ The Huron Signal (1859); The Sarnia Observer; John Colombo's The Monster Book of
 
 #reference
 https://lfpress.com/goderich/the-devil-on-old-morleys-farm-2/
+
+#proposed-tags
+haunting

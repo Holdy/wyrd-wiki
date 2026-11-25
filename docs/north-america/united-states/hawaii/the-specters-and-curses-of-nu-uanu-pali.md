@@ -13,3 +13,6 @@ The Nuʻuanu Pali State Wayside along the Pali Highway on the island of Oahu, Ha
 Glen Grant's Chicken Skin Tales
 #reference
 https://www.honolulumagazine.com/friday-night-frights-chilling-ghost-stories-from-nuuanu-pali-lookout/
+
+#proposed-tags
+curse

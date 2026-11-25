@@ -18,3 +18,6 @@ Terry Boyle, Haunted Places in Mississauga
 
 #reference
 https://www.insauga.com/the-5-most-haunted-houses-in-mississauga/
+
+#proposed-tags
+haunting

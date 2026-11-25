@@ -15,3 +15,6 @@ None.
 
 #reference
 https://codygroup.ca/spooky-properties-haunted-houses-legends-in-waterloo-region/
+
+#proposed-tags
+haunting

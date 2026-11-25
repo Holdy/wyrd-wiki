@@ -18,3 +18,6 @@ Harland, John and Wilkinson, T.T., Lancashire Legends, Traditions, Pageants, Spo
 
 #reference
 https://en.wikisource.org/wiki/Lancashire_Legends,_Traditions,_Pageants,_Sports,_%26c./Part_1/Barcroft_Hall_and_the_Idiot%27s_Curse
+
+#proposed-tags
+curse

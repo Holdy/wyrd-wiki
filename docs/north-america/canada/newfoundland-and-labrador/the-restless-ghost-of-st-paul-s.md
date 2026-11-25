@@ -20,3 +20,6 @@ A Restless Ghost by H.W. LeMessurier, C.M.G., published in Holly Leaves Christma
 
 #reference
 https://collections.mun.ca/digital/collection/xmasannuals/id/765/rec/3
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ Ridwan Saidi, *Ketoprak Betawi* (2001).
 
 #reference
 https://www.thejakartapost.com/news/2019/10/30/jakarta-urban-legend-sweet-maiden-ghost-ancol-bridge
+
+#proposed-tags
+haunting

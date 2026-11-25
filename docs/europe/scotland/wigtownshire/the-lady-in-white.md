@@ -13,3 +13,6 @@ https://www.scottish-paranormal.co.uk/post/the-haunting-of-a75-scotland-s-ghost-
 
 #coordinates
 55.00817156860946, -3.3343802226793176
+
+#proposed-tags
+haunting

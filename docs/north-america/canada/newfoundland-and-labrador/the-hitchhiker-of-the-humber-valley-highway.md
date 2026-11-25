@@ -18,3 +18,6 @@ Dale Jarvis, *Wonderful Strange: Ghosts, Fairies, and Fabulous Beasties* (2005).
 
 #reference
 https://skepticalinquirer.org/newsletter/otherwordly-mysteries-of-newfoundland-and-labrador/
+
+#proposed-tags
+haunted-road

@@ -18,3 +18,6 @@ Robert B. Alexander, Ghosts & Legends Along the Chickasawhay River
 
 #reference
 https://countryroadsmagazine.com/travel/overnight-escapes/stuckeys-bridge/
+
+#proposed-tags
+haunting

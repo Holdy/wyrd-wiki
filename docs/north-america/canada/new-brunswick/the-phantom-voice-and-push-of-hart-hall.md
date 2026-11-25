@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.since1872.ca/arts-culture/the-haunting-of-sackville/
+
+#proposed-tags
+haunting

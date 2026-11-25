@@ -18,3 +18,6 @@ The Almonte Gazette (December 1886).
 
 #reference
 https://lindaseccaspina.wordpress.com/2015/09/21/who-was-the-almonte-ghost-of-1886/
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ William White, "Ghosts and Phantom Lights," *Evening Telegram* (December 24, 192
 
 #reference
 https://www.productofnewfoundland.ca/articles/the-trinity-ghost-light
+
+#proposed-tags
+haunting

@@ -15,3 +15,6 @@ Linda Seccaspina, "The Bascule Bridge of Smiths Falls — A Ghost Story".
 
 #reference
 https://lindaseccaspina.wordpress.com/2016/09/21/the-bascule-bridge-of-smiths-falls-a-ghost-story/
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ Oxford Journal News (November 10, 1954).
 
 #reference
 https://caretakersparanormalinvestigations.blogspot.com/2016/10/the-ghost-of-westchester-mountain-ns.html
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://okmag.com/blog/a-history-of-hauntings/
+
+#proposed-tags
+folklore

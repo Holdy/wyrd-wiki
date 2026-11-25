@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.cubaplusmagazine.com/en/news/baracoa-the-curse-pelu.html
+
+#proposed-tags
+curse

@@ -12,3 +12,6 @@ Craggy, Woodfin, Buncombe County
 
 #reference
 https://abandonedsoutheast.com/2024/08/09/old-craggy-state-prison/
+
+#proposed-tags
+haunting

@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.cbc.ca/news/canada/windsor/gordon-house-haunting-1.6635520
+
+#proposed-tags
+haunting

@@ -15,3 +15,6 @@ None.
 
 #reference
 https://moonmausoleum.com/the-haunted-legends-of-the-rose-city-petra-in-jordan/
+
+#proposed-tags
+curse

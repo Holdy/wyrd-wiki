@@ -19,3 +19,6 @@ None.
 
 #reference
 https://hauntedhocking.com/Haunted_Ohio_Pickaway_County.htm
+
+#proposed-tags
+haunting

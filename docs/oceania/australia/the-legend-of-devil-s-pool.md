@@ -18,3 +18,6 @@ https://www.mamamia.com.au/devils-pool-haunted/
 
 #coordinates
 -17.343692388402225, 145.87172643055328
+
+#proposed-tags
+curse

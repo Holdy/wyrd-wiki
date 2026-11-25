@@ -18,3 +18,6 @@ W. B. Gerish: 'Norfolk Folklore Notes' (unpublished, 1890-93), p.88.
 
 #reference
 https://hiddenea.com/norfolkh.htm
+
+#proposed-tags
+folklore

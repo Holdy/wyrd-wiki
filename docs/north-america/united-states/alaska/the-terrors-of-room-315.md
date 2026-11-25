@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.ktoo.org/2018/10/29/a-sailor-requested-a-haunted-room-at-the-alaskan-hotel-he-barely-survived/
+
+#proposed-tags
+haunting

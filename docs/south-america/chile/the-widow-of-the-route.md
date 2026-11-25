@@ -15,3 +15,6 @@ None.
 
 #reference
 https://ruta5norte.cl/leyendas-y-mitos-del-norte-en-ruta
+
+#proposed-tags
+haunting

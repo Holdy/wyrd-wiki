@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.saltwire.com/atlantic-canada/a-foreboding-death-a-ghostly-image-and-a-phantom-ship-a-trio-of-yarmouth-ghost-stories-3117
+
+#proposed-tags
+haunting

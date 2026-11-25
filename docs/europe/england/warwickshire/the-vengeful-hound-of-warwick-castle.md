@@ -18,3 +18,6 @@ https://www.ourwarwickshire.org.uk/content/article/the-folklore-of-warwick-castl
 
 #coordinates
 52.27972681741195, -1.5841461927264726
+
+#proposed-tags
+curse

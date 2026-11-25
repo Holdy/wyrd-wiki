@@ -18,3 +18,6 @@ None.
 
 #reference
 https://ridenewfoundland.wordpress.com/2013/09/29/cape-pine-riding-with-ghosts/
+
+#proposed-tags
+haunting

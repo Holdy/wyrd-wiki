@@ -18,3 +18,6 @@ Memorial University's folklore department survey card archives (featured via CBC
 
 #reference
 https://www.cbc.ca/news/canada/newfoundland-labrador/ghost-ships-map-mun-1.5543555
+
+#proposed-tags
+haunting

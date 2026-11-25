@@ -18,3 +18,6 @@ None.
 
 #reference
 https://discoverlacdubonnet.wordpress.com/2019/10/19/the-antique-store-ghost/
+
+#proposed-tags
+haunting

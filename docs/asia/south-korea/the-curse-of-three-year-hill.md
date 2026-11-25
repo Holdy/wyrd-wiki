@@ -15,3 +15,6 @@ Three-Year Hill (Samnyeon-gogae) is located in Boeun County, North Chungcheong P
 
 #reference
 https://www.sejongculturalsociety.org/writing/current/tales/threeyearhill.php
+
+#proposed-tags
+curse

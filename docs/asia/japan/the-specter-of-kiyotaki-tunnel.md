@@ -18,3 +18,6 @@ None.
 
 #reference
 https://vocal.media/horror/the-spirits-of-kiyotaki-tunnel-a-journey-into-kyoto-s-most-haunted-road
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.northnorfolknews.co.uk/news/22815837.weird-norfolk-shrieking-pits-aylmerton-northrepps/
+
+#proposed-tags
+haunting

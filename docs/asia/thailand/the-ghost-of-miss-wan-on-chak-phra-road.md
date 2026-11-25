@@ -15,3 +15,6 @@ Wityada Thongdaeng and Saran Thongpan, Taling Chan Junction old neighbourhood [b
 
 #reference
 https://en.wikipedia.org/wiki/List_of_reportedly_haunted_highways
+
+#proposed-tags
+haunting

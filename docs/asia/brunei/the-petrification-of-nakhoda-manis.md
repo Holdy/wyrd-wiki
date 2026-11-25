@@ -18,3 +18,6 @@ None.
 
 #reference
 https://en.wikipedia.org/wiki/Jong_Batu
+
+#proposed-tags
+curse

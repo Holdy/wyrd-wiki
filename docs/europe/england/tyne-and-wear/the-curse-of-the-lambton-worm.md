@@ -18,3 +18,6 @@ None.
 
 #reference
 https://englandsnortheast.co.uk/penshaw-monument-worm-hill/
+
+#proposed-tags
+curse

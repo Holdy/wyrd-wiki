@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.crazywisdomjournal.com/thecrazywisdomjournalonline/2025/8/15/five-tales-of-ann-arbors-haunted-history
+
+#proposed-tags
+haunting

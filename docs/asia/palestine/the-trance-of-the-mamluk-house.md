@@ -15,3 +15,6 @@ Uns al-Khafi: Paranormals from the Old City of Jerusalem by Ahmad Nabil.
 
 #reference
 https://www.middleeasteye.net/discover/palestine-jinn-ghoul-ghost-islam-legend-heritage
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.essexfreepress.com/post/ctmhv-shares-tales-of-alleged-hauntings-with-first-ghost-tour
+
+#proposed-tags
+haunting

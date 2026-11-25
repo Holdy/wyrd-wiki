@@ -18,3 +18,6 @@ None.
 
 #reference
 https://northernontario.travel/best/northern-ontario-haunted-places-paranormal-hotspots
+
+#proposed-tags
+haunting

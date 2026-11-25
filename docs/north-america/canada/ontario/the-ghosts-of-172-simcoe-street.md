@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.trentarthur.ca/news/the-poltergeists-of-peterborough
+
+#proposed-tags
+haunting

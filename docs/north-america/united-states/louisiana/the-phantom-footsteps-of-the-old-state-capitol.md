@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.wafb.com/story/19946690/haunting-experiences-at-la-old-state-capitol/
+
+#proposed-tags
+haunting

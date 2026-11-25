@@ -18,3 +18,6 @@ The Northern Light (January 14, 1981) and archival documentation on the Baie des
 
 #reference
 https://epe.lac-bac.gc.ca/100/205/301/ic/cdc/vaisseaufantome/presse/presse11.html?nodisclaimer=1
+
+#proposed-tags
+haunting

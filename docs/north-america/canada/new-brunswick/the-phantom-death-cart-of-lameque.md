@@ -18,3 +18,6 @@ Port Acadie, numéro 13-14-15 (2008), article "Une charrette qui a traversé l�
 
 #reference
 https://www.erudit.org/fr/revues/pa/2008-n13-14-15-pa3491/038434ar/
+
+#proposed-tags
+haunting

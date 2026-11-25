@@ -18,3 +18,6 @@ https://www.beautifulbadlandsnd.com/rock-faces-in-the-badlands/
 
 #coordinates
 46.98868897100242, -103.4876730194045
+
+#proposed-tags
+curse

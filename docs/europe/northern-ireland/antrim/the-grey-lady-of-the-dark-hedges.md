@@ -18,3 +18,6 @@ https://www.atlasobscura.com/places/the-dark-hedges-county-antrim-northern-irela
 
 #coordinates
 55.13464551432328, -6.381060187401073
+
+#proposed-tags
+haunting

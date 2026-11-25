@@ -15,3 +15,6 @@ Roland H. Sherwood, The Phantom Ship of Northumberland Strait: And Other Mysteri
 
 #reference
 https://en.wikipedia.org/wiki/Ghost_Ship_of_Northumberland_Strait
+
+#proposed-tags
+haunting

@@ -14,3 +14,5 @@ Europe/England/Norfolk/Potter Heigham
 None.
 #reference
 https://thefolkloremap.com/england/norfolk/
+#proposed-tags
+witch

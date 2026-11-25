@@ -18,3 +18,6 @@ https://www.forres-gazette.co.uk/news/a-moray-horror-story-215921/
 
 #coordinates
 57.613980226311774, -3.097810926000437
+
+#proposed-tags
+haunting

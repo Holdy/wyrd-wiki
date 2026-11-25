@@ -18,3 +18,6 @@ None.
 
 #reference
 http://www.dalejarvis.ca/2024/02/the-case-of-matterface-legendary-ghost.html
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.berkeleyhistory.org.uk/topics/social-leisure/the-saluation-inn-ham-berkeley
+
+#proposed-tags
+folklore

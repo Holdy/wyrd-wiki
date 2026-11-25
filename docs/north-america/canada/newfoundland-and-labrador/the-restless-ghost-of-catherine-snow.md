@@ -18,3 +18,6 @@ None.
 
 #reference
 https://discover.hubpages.com/religion-philosophy/Not-Banquos-Ghost-True-Supernatural-Tales-of-the-Theatre
+
+#proposed-tags
+haunting

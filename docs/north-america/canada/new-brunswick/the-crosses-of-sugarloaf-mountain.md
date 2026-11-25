@@ -18,3 +18,6 @@ None.
 
 #reference
 https://backyardhistory.ca/articles/f/the-story-behind-the-crosses-on-sugarloaf-mountain-in-campbellton
+
+#proposed-tags
+folklore

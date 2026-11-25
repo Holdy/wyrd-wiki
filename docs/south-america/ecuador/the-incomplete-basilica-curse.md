@@ -18,3 +18,6 @@ None.
 
 #reference
 https://basilicaquito.com/quitoblog/the-myths-and-legends-surrounding-basilica-del-voto-nacional/
+
+#proposed-tags
+curse

@@ -18,3 +18,6 @@ Charles M. Skinner, *Myths and Legends of Our Own Land* (1896); Jason Offutt, *C
 
 #reference
 https://southdakotamagazine.com/2024/09/23/a-spirited-place/
+
+#proposed-tags
+curse

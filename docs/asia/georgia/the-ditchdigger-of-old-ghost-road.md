@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.onlyinyourstate.com/experiences/georgia/ga-most-haunted-street
+
+#proposed-tags
+haunting

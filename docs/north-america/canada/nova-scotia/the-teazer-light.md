@@ -18,3 +18,6 @@ Helen Creighton, *Bluenose Ghosts*, and M.B. DesBrisay, *History of The County o
 
 #reference
 https://en.wikipedia.org/wiki/Capture_of_the_Young_Teazer
+
+#proposed-tags
+haunting

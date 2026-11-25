@@ -18,3 +18,6 @@ None.
 
 #reference
 https://ghostwalks.com/articles/legend-of-emily-cambridges-post-office
+
+#proposed-tags
+folklore

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://oldspirituals.com/2024/03/14/alberta-hospital-for-the-insane/
+
+#proposed-tags
+haunting

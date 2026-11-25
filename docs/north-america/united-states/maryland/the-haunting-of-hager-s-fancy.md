@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.hagerstownmd.org/309/Jonathan-Hager-House-Museum
+
+#proposed-tags
+haunting

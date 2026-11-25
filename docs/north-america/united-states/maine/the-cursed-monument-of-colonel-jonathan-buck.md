@@ -18,3 +18,6 @@ None.
 
 #reference
 https://enchantednewengland.com/stories-all/johnathan-buck-monument-cursed-by-witch
+
+#proposed-tags
+curse

@@ -18,3 +18,6 @@ W.R. Lebbell & S. Fay, *A Little History of Great Ellingham*; Francis Blomefield
 
 #reference
 https://greatellingham.org/people/cromwell-the-destruction-of-st-andrews-rocklands/
+
+#proposed-tags
+folklore

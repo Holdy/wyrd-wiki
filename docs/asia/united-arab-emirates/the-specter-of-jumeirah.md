@@ -15,3 +15,6 @@ None.
 
 #reference
 https://gulfnews.com/uae/haunted-house-of-jumeirah-scares-its-occupants-1.846779
+
+#proposed-tags
+folklore

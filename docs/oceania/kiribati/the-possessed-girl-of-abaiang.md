@@ -18,3 +18,6 @@ Father Ernest Sabatier, *Astride the Equator: An Account of the Gilbert Islands*
 
 #reference
 https://micsem.org/article/distribution-of-spirit-possession-and-trance-in-micronesia/
+
+#proposed-tags
+possession

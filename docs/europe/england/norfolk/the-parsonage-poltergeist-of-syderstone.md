@@ -20,3 +20,6 @@ Bury and Norwich Post and Norfolk Chronicle (1833 newspaper archives).
 
 #reference
 https://www.edp24.co.uk/lifestyle/20783217.weird-norfolk-unsettling-tale-parsonage-poltergeist-something-terrifying-bedroom/
+
+#proposed-tags
+haunting

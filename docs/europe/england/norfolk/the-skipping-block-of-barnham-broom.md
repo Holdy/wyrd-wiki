@@ -18,3 +18,6 @@ W. A. Dutt, *The Ancient Mark-Stones of East Anglia* (Flood & Sons, 1926), pp. 2
 
 #reference
 https://www.hiddenea.com/significantstones.htm
+
+#proposed-tags
+folklore

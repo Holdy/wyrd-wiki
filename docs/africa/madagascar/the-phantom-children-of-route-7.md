@@ -15,3 +15,6 @@ None.
 
 #reference
 https://pulitzercenter.org/stories/madagascar-cursed-land
+
+#proposed-tags
+haunting

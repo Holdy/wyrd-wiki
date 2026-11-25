@@ -18,3 +18,6 @@ https://www.thecrags.net/the-undead/
 
 #coordinates
 53.49027496673133, -1.2177578782784915
+
+#proposed-tags
+curse

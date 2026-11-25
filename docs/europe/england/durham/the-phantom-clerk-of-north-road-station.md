@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.thenorthernecho.co.uk/news/7131338.chilling-tale-haunted-past/
+
+#proposed-tags
+haunting

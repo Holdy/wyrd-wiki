@@ -18,3 +18,6 @@ https://www.chocorualake.org/news/the-legend-of-chief-chocorua
 
 #coordinates
 43.95323465412265, -71.27271123213195
+
+#proposed-tags
+curse

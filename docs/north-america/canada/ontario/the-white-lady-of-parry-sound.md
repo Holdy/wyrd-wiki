@@ -18,3 +18,6 @@ Frederick Stonehouse, *Haunted Lakes: Great Lakes Ghost Stories, Superstitions a
 
 #reference
 https://mysteriesofcanada.com/bc/the-lady-in-white-a-canadian-ghost-story/
+
+#proposed-tags
+haunting

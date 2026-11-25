@@ -18,3 +18,6 @@ None.
 
 #reference
 https://uncomfortablydark.com/post/01-10-2026-haunted-location-the-tallman-haunted-bunk-beds-in-horicon-wisconsin
+
+#proposed-tags
+haunting

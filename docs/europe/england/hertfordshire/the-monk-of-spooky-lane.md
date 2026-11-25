@@ -18,3 +18,6 @@ https://stephenliddell.co.uk/2022/10/31/the-devils-bridge-in-spooky-lane-hertfor
 
 #coordinates
 51.78283675360412, -0.5245953883028571
+
+#proposed-tags
+devil

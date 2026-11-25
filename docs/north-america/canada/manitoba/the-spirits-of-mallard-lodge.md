@@ -18,3 +18,6 @@ None.
 
 #reference
 https://globalnews.ca/news/10053798/canada-haunted-places-ghost-stories/
+
+#proposed-tags
+haunting

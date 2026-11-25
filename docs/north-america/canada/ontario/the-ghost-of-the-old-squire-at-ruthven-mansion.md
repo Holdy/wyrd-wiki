@@ -18,3 +18,6 @@ None.
 
 #reference
 https://ghostwalks.com/articles/old-squires-ghost-ruthven-cayuga
+
+#proposed-tags
+haunting

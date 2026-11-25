@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.rofi.lk/blog/rediscovering-sri-lankas-enigmatic-haunted-places-a-thrilling-road-trip-guide/
+
+#proposed-tags
+haunting

@@ -14,3 +14,5 @@ Europe/England/Norfolk/Burgh St Peter
 None.
 #reference
 https://forum.norfolkbroadsnetwork.com/topic/6632-ghost-of-the-broads/
+#proposed-tags
+haunting

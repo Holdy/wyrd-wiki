@@ -18,3 +18,6 @@ Beautiful Stranger: The Ghost of Kate Morgan and the Hotel del Coronado
 
 #reference
 https://www.hoteldel.com/press/haunted-hotel-del-coronado/
+
+#proposed-tags
+haunting

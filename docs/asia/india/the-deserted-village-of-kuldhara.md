@@ -18,3 +18,6 @@ https://en.wikipedia.org/wiki/Kuldhara
 
 #coordinates
 26.87006517178268, 70.78624981601959
+
+#proposed-tags
+curse

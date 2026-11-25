@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.smithsonianmag.com/travel/hegra-ancient-city-saudi-arabia-untouched-for-millennia-makes-its-public-debut-180976361/
+
+#proposed-tags
+curse

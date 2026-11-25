@@ -18,3 +18,6 @@ Marianne L. Kelly for Vermont Living Magazine.
 
 #reference
 https://vtliving.com/legends/ghosts/
+
+#proposed-tags
+haunting

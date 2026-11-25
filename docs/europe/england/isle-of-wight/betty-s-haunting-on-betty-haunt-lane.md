@@ -18,3 +18,6 @@ https://www.selectcarleasing.co.uk/news/article/uk-spookiest-roads
 
 #coordinates
 50.69804914271393, -1.3463810344856102
+
+#proposed-tags
+haunting

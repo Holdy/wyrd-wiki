@@ -18,3 +18,6 @@ https://www.darkoxfordshire.co.uk/explore/road-ghosts-of-west-hendred/
 
 #coordinates
 51.59929139807308, -1.3546219371015924
+
+#proposed-tags
+haunting

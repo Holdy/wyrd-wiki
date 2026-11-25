@@ -18,3 +18,6 @@ None.
 
 #reference
 https://tricitiesdispatch.com/ghost-hunters-minnekhada-lodge-history/
+
+#proposed-tags
+haunting

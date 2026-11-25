@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.13abc.com/2021/03/03/new-life-for-old-stagecoach-stop-in-waterville/
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ _Amina. Portrait of a Woman Inhabited by Ancestral Spirits_ by Angelo Miramonti.
 
 #reference
 https://figuremergenti.it/en/the-world-and-the-gestalt/drums-in-the-night-spirit-possession-in-senegal-and-its-therapeutic-aspects/
+
+#proposed-tags
+possession

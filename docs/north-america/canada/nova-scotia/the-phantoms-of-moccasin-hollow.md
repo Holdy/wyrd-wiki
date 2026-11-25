@@ -18,3 +18,6 @@ Eaton’s History of Kings County, Murdock’s History of Nova Scotia, and W.C. 
 
 #reference
 https://edwingcoleman.com/1997/04/04/old-ghosts-in-old-places-april-497/
+
+#proposed-tags
+haunting

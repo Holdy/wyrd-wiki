@@ -19,3 +19,6 @@ None.
 
 #reference
 https://www.northnorfolknews.co.uk/news/26683741.three-norfolk-sites-named-among-uk-s-spookiest-places/
+
+#proposed-tags
+haunting

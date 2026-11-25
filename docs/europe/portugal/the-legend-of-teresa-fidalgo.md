@@ -18,3 +18,6 @@ None.
 
 #reference
 https://casadovalle.com/the-most-haunted-places-in-sintra/
+
+#proposed-tags
+haunted-road

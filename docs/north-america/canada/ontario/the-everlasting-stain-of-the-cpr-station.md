@@ -18,3 +18,6 @@ None.
 
 #reference
 https://northernontario.travel/northeastern-ontario/downtown-north-bay-haunted-find-out-if-you-dare
+
+#proposed-tags
+haunting

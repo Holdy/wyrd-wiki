@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.gloucestershire.gov.uk/archives/learning-for-all/online-exhibitions/ghastly-ghosts-ghoulish-goings-on-all-hallows-eve-in-gloucestershire/ghastly-ghosts-ghoulish-goings-on-all-hallows-eve-in-gloucestershire-display/display-3-of-8/
+
+#proposed-tags
+devil

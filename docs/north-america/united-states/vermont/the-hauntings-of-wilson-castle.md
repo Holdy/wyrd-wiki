@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.vermonter.com/secrets-of-wilson-castle/
+
+#proposed-tags
+haunting

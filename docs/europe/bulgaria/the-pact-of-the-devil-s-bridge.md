@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.worldatlas.com/articles/devil-s-bridge-bulgaria-architectural-wonders-of-europe.html
+
+#proposed-tags
+curse

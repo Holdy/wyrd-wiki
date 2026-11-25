@@ -21,3 +21,6 @@ https://folklorescotland.com/the-vengeful-mermaid/
 
 #tags
 #private
+
+#proposed-tags
+curse

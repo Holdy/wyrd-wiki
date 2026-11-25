@@ -18,3 +18,6 @@ Huronia Museum local history and legend archives.
 
 #reference
 https://epe.lac-bac.gc.ca/100/205/301/ic/cdc/huronia/GHOST/KITCHI.HTM?nodisclaimer=1
+
+#proposed-tags
+folklore

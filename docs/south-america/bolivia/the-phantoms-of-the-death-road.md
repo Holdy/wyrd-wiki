@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.bolivia.com/tecnologia/paranormal/leyendas-de-la-ruta-de-la-muerte-los-yungas-370096
+
+#proposed-tags
+haunting

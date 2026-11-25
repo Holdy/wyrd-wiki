@@ -18,3 +18,6 @@ Collected by Bobby Fillier in *The Black Heart Book in Englee, White Bay, Newfou
 
 #reference
 https://capelin.library.mun.ca/v/folklore/4702
+
+#proposed-tags
+folklore

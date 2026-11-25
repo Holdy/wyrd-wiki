@@ -18,3 +18,6 @@ M. V. Ingram - An Authenticated History of the Famous Bell Witch: The Wonder of 
 
 #reference
 https://sharetngov.tnsosfiles.com/tsla/exhibits/myth/bellwitch.htm
+
+#proposed-tags
+curse

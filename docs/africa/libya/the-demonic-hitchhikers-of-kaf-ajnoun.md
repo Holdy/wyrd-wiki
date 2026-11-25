@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.theamericanconservative.com/climbing-libya-ghost-mountain/
+
+#proposed-tags
+haunted-road

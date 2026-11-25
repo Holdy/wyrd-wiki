@@ -18,3 +18,6 @@ Norfolk Heritage Explorer (Norfolk Historic Environment Record MNF3648).
 
 #reference
 https://www.hiddenea.com/norfolkh.htm
+
+#proposed-tags
+folklore

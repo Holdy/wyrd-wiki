@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.edp24.co.uk/news/20813666.weird-norfolk-farmer-ghost-beeston-regis/
+
+#proposed-tags
+haunting

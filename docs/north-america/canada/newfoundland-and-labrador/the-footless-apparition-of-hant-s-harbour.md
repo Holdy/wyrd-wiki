@@ -18,3 +18,6 @@ Ghosts of Baccalieu, edited by Charis Cotter.
 
 #reference
 https://excursionaroundthebay.wordpress.com/2016/11/02/hants-harbour/
+
+#proposed-tags
+folklore

@@ -18,3 +18,6 @@ Historic Jacksonville Inc. and articles by Terrie Claflin in The Mail Tribune an
 
 #reference
 https://www.ijpr.org/show/as-it-was/2018-10-30/as-it-was-jacksonville-house-provides-material-for-ghost-stories
+
+#proposed-tags
+haunting

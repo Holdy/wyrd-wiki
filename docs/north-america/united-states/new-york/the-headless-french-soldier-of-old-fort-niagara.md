@@ -18,3 +18,6 @@ None.
 
 #reference
 https://niagarafallsupclose.com/headless-french-soldier-of-old-fort-niagara/
+
+#proposed-tags
+haunting

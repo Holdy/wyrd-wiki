@@ -18,3 +18,6 @@ Mari Sandoz (*Old Jules*); Federal Writers' Project (1938).
 
 #reference
 https://folkbestiary.com/nebraska/
+
+#proposed-tags
+folklore

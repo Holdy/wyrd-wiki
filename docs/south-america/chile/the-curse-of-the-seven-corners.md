@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.instagram.com/reel/DKs8RhcMqol/
+
+#proposed-tags
+curse

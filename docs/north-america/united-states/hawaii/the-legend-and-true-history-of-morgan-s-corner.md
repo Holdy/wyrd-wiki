@@ -18,3 +18,6 @@ None.
 
 #reference
 https://imagesofoldhawaii.com/morgans-corner/
+
+#proposed-tags
+folklore

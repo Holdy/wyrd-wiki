@@ -18,3 +18,6 @@ None.
 
 #reference
 https://nellesmanor.ca/event/ghost-tours/
+
+#proposed-tags
+haunting

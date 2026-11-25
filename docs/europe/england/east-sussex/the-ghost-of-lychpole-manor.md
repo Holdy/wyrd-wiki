@@ -23,3 +23,6 @@ https://www.somptingestate.com/local-ghost-story
 
 #tags
 #approx
+
+#proposed-tags
+haunting

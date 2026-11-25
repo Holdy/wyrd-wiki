@@ -18,3 +18,6 @@ Eliza Ruhamah Scidmore’s *Alaska: Its Southern Coast and the Sitkan Archipelag
 
 #reference
 https://skepticalinquirer.org/2020/06/alaskas-lady-in-blue-how-baranof-castle-became-haunted/
+
+#proposed-tags
+haunting

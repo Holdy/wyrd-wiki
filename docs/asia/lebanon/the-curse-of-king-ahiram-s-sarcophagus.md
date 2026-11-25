@@ -18,3 +18,6 @@ https://www.ancient-origins.net/artifacts-ancient-writings/inscribed-curse-sarco
 
 #coordinates
 34.11979876988247, 35.64507976049369
+
+#proposed-tags
+curse

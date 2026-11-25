@@ -18,3 +18,6 @@ None.
 
 #reference
 https://reddeeradvocate.com/2010/10/29/city-homes-and-businesses-have-a-ghostly-history/
+
+#proposed-tags
+haunting

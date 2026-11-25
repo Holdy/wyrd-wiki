@@ -21,3 +21,6 @@ http://angusfolklore.blogspot.com/2017/08/some-ghosts-to-keep-you-going.html
 
 #tags
 #approx
+
+#proposed-tags
+haunting

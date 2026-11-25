@@ -18,3 +18,6 @@ None.
 
 #reference
 https://acadianahistorical.org/items/show/59
+
+#proposed-tags
+curse

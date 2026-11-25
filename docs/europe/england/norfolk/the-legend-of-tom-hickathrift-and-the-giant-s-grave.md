@@ -18,3 +18,6 @@ Basil Cozens-Hardy, 'Norfolk Crosses' in *Norfolk Archaeology* (Vol. 25); Miller
 
 #reference
 https://www.hiddenea.com/norfolkm.htm
+
+#proposed-tags
+folklore

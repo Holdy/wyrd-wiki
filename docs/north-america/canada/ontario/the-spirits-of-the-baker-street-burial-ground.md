@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.guelphtoday.com/local-news/local-mini-documentary-takes-a-look-at-the-possibly-haunted-baker-street-parking-lot-1767769
+
+#proposed-tags
+haunting

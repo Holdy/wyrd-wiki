@@ -18,3 +18,6 @@ Haunted History: Atlanta and North Georgia by Corinna Underwood.
 
 #reference
 https://readv3.com/2019/10/here-lies-leddy-haunted-tales-from-euharlee/
+
+#proposed-tags
+curse

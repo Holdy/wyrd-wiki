@@ -15,3 +15,6 @@ Linda Seccaspina, "The Smith’s Falls Ghost Story of 1927".
 
 #reference
 https://lindaseccaspina.wordpress.com/2017/10/11/the-smiths-falls-ghost-story-of-1927/
+
+#proposed-tags
+haunting

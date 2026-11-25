@@ -18,3 +18,6 @@ None.
 
 #reference
 http://www.dalejarvis.ca/2016/07/the-headless-ghosts-of-st-johns.html
+
+#proposed-tags
+haunting

@@ -15,3 +15,6 @@ None.
 
 #reference
 https://exhibits.library.brocku.ca/s/historic-houses-in-niagara/page/oak-hill-st-catharines
+
+#proposed-tags
+haunting

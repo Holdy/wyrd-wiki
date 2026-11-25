@@ -18,3 +18,6 @@ None.
 
 #reference
 https://cowboystatedaily.com/2022/09/26/ghosts-of-fort-laramie-haunt-wyoming-historic-site/
+
+#proposed-tags
+haunting

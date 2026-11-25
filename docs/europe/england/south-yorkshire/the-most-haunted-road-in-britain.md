@@ -22,3 +22,6 @@ https://www.sheffieldtribune.co.uk/the-most-haunted-road-in-britain/
 
 #coordinates
 53.486122789435385, -1.5921304843264341
+
+#proposed-tags
+haunting

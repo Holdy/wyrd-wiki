@@ -18,3 +18,6 @@ None.
 
 #reference
 https://horrorobsessive.com/2021/09/21/what-lurks-on-cuba-road-a-firsthand-look-at-one-of-illinoiss-haunted-highways/
+
+#proposed-tags
+haunting

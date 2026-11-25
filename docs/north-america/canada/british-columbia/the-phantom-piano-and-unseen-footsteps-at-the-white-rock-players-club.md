@@ -18,3 +18,6 @@ None.
 
 #reference
 https://langleyadvancetimes.com/2023/10/26/paranormal-peninsula-plenty-of-haunted-happenings-in-white-rock-south-surrey/
+
+#proposed-tags
+haunting

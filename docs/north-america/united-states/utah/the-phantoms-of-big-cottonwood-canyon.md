@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.onlyinyourstate.com/experiences/utah/haunted-big-cottonwood-canyon-rd-ut
+
+#proposed-tags
+haunted-road

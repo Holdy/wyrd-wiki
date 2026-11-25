@@ -15,3 +15,6 @@ None.
 
 #reference
 https://traveltoarmenia.am/destination/mount-aragats/
+
+#proposed-tags
+curse

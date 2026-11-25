@@ -18,3 +18,6 @@ Atlanta History Center historical records.
 
 #reference
 https://www.atlantahistorycenter.com/blog/haunted-history-stories-from-a-city-of-spirits/
+
+#proposed-tags
+haunting

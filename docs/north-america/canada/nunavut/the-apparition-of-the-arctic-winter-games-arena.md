@@ -18,3 +18,6 @@ None.
 
 #reference
 https://occult-world.com/arctic-winter-games-arena-iqaluit/
+
+#proposed-tags
+haunting

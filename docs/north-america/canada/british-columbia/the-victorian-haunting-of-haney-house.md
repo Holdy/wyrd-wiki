@@ -18,3 +18,6 @@ None.
 
 #reference
 https://mapleridgenews.com/2026/09/21/paranormal-investigations-coming-to-maple-ridges-haney-house/
+
+#proposed-tags
+haunting

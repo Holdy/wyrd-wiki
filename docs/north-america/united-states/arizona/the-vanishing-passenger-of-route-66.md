@@ -18,3 +18,6 @@ None.
 
 #reference
 https://urbanlegendsmysteryandmyth.com/2026/04/the-phantom-hitchhiker-of-route-66.html
+
+#proposed-tags
+haunted-road

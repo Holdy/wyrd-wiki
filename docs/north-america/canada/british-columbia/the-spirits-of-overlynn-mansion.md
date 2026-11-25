@@ -18,3 +18,6 @@ None.
 
 #reference
 https://evelazarus.com/overlynn-burnabys-most-haunted-mansion/
+
+#proposed-tags
+haunting

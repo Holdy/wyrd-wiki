@@ -14,3 +14,5 @@ Europe/England/Norfolk/Old Catton
 None.
 #reference
 https://tracymonger.wordpress.com/2012/10/15/ghosts-of-norwich/
+#proposed-tags
+haunting

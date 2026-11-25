@@ -18,3 +18,6 @@ None.
 
 #reference
 https://northomahahistory.com/2015/10/31/a-history-of-the-ghosts-of-fort-omaha/
+
+#proposed-tags
+haunting

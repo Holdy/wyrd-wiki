@@ -18,3 +18,6 @@ Hart & Nelson, Owyhee Outpost (1995); Wells, Gold Camps and Silver Cities (1964)
 
 #reference
 https://ghosttownarchive.com/silver-city-idaho/
+
+#proposed-tags
+haunting

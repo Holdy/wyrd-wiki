@@ -15,3 +15,6 @@ Fort Frances Times archives / article by Julie Byzewski.
 
 #reference
 https://fftimes.com/news/local-news/they-still-tell-of-ghosts-at-old-st-marys-school/
+
+#proposed-tags
+haunting

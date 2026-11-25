@@ -18,3 +18,6 @@ https://insearchofholywellsandhealingsprings.wordpress.com/2013/01/19/perhaps-no
 
 #coordinates
 53.10627759699406, -1.151929975680293
+
+#proposed-tags
+curse

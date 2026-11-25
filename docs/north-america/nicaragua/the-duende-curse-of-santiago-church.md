@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.lonelyplanet.com/points-of-interest/ruinas-iglesia-santiago/1037153
+
+#proposed-tags
+curse

@@ -17,3 +17,6 @@ None.
 
 #reference
 https://vir.com.vn/love-conquers-all-young-couple-break-300-year-chinese-village-curse-49053.html
+
+#proposed-tags
+curse

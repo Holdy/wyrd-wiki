@@ -18,3 +18,6 @@ C. D. Hollingsworth, Sr., A Worthy House.
 
 #reference
 https://www.themoonlitroad.com/lorenzo-dows-georgia-curse/
+
+#proposed-tags
+curse

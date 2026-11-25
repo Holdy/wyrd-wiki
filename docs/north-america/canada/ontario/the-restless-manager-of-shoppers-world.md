@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.insauga.com/5-urban-legends-of-brampton-to-make-your-skin-crawl/
+
+#proposed-tags
+haunting

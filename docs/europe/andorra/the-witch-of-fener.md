@@ -18,3 +18,6 @@ Valls, À., & Carol, R. Llegendes d’Andorra.
 
 #reference
 https://markedhistory.com/witch-of-fener/
+
+#proposed-tags
+folklore

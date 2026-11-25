@@ -15,3 +15,6 @@ Mentioned in local archives and historical accounts, including the Carleton Saga
 
 #reference
 https://lindaseccaspina.wordpress.com/2017/10/20/the-jinxed-house-of-crown-point/
+
+#proposed-tags
+curse

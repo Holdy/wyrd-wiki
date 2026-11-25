@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.westernwheel.ca/entertainment-news/tour-uncovers-high-rivers-sordid-and-haunted-past-1525304
+
+#proposed-tags
+haunting

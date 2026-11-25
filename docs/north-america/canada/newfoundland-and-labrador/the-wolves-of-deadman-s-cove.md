@@ -18,3 +18,6 @@ Dale Jarvis, *Haunted Waters* (Flanker Press).
 
 #reference
 http://www.dalejarvis.ca/2018/03/the-wolves-of-deadmans-cove.html
+
+#proposed-tags
+haunting

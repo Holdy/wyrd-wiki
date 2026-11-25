@@ -3,6 +3,10 @@
 //   bun tools/import-stories.ts [--source ~/projects/local-llm-agent] [--dry-run]
 //   bun tools/import-stories.ts --generate [--dry-run]
 //
+// Either way, --propose also writes export/<tag>.wwfirehose.csv (at the top of the project, made again each run): a line per
+// story page with #coordinates and #tags, or with only #proposed-coordinates and #proposed-tags (tagged "firehose"
+// too), in the file for its first tag. See exportLine.
+//
 // --generate reads no research data: it rebuilds every page from the story .md files already in docs (see
 // addDocsStories), leaving the .md files as they are. Neither way ever deletes a .md file: an import also keeps
 // (and makes pages for) the stories in docs that the research data didn't produce, and lists them.
@@ -21,12 +25,14 @@ import path from "node:path";
 const args = process.argv.slice(2);
 const dryRun = args.includes("--dry-run");
 const generateOnly = args.includes("--generate");
+const propose = args.includes("--propose");
 const sourceArg = args.indexOf("--source");
 const sourceRoot =
   sourceArg >= 0 ? args[sourceArg + 1] : path.join(homedir(), "projects", "local-llm-agent");
 const siteRoot = path.join(import.meta.dir, "..", "docs");
 const outRoot = siteRoot;
 const SITE = "https://wyrd.wiki";
+const exportRoot = path.join(import.meta.dir, "..", "export");
 const STORIES_URL = "/";
 // On the home page: the old addresses were /index.html?/<path> (and search engines still have some), so they go to /<path>.
 const OLD_ADDRESS_REDIRECT = `if ((location.pathname === "/" || location.pathname === "/index.html") && location.search.charAt(1) === "/")
@@ -285,8 +291,38 @@ ${o.view}
 `;
 }
 
+// --propose: the line for each story page in its first tag's export file (see exportLine), by the page's address.
+const exportLines = new Map<string, { tag: string; line: string }>();
+
+// A story's line for the export files: "lat, long title url summary #tag #tag", where url is the story's #reference
+// link (or its wyrd.wiki page if #reference isn't a link). It needs #coordinates and #tags, or
+// failing both, #proposed-coordinates and #proposed-tags (and is then also tagged "firehose"). Anything else has none.
+function exportLine(title: string, url: string, sections: Record<string, string>): { tag: string; line: string } | undefined {
+  const tagsOf = (name: string) => (sections[name] ?? "").split(/[,\n]/).map((t) => t.trim().toLowerCase()).filter(Boolean);
+  let coords = sections["coordinates"]?.trim(), tags = tagsOf("tags");
+  if (!coords && !tags.length) {
+    coords = sections["proposed-coordinates"]?.trim();
+    tags = tagsOf("proposed-tags");
+    if (coords && tags.length) tags.push("firehose");
+  }
+  if (!coords || !tags.length) return undefined;
+  const m = coords.match(/^\s*(-?\d+(?:\.\d+)?)\s*,\s*(-?\d+(?:\.\d+)?)/);
+  if (!m) {
+    warn(`"${title}" (${url}) has coordinates that aren't "lat, long": ${coords.split("\n")[0]}`);
+    return undefined;
+  }
+  const summary = (sections["summary"] ?? "").replace(/\s+/g, " ").trim();
+  const reference = (sections["reference"] ?? "").trim().split(/\s+/)[0];
+  const link = /^https?:\/\//.test(reference) ? reference : SITE + url;
+  return { tag: tags[0], line: `${m[1]}, ${m[2]} ${title} ${link} ${summary} ${tags.map((t) => `#${t}`).join(" ")}` };
+}
+
 function storyPage(s: Story, url: string, crumbs: Link[], menu: Link[]): string {
   const sections = storySections(s.text), own = storyParagraphs(s.text);
+  if (propose) {
+    const line = exportLine(s.title, url, sections);
+    if (line) exportLines.set(url, line);
+  }
   const block = (name: string, heading: string) =>
     sections[name]?.trim() ? [`        <div class="${name}">`, `          <h2>${heading}</h2>`, ...paragraphs(sections[name]).map((p) => `          <p>${inline(p)}</p>`), "        </div>"].join("\n") : "";
   return page({
@@ -459,6 +495,7 @@ else {
   for (const { story, dir, names } of hiddenStories) files.set(path.join(dir, `${storyName(story.title, names, dir)}.md`), story.text + "\n");
   const produced = new Set([...files.keys()].filter((f) => f.endsWith(".md")));
   files.clear();
+  exportLines.clear();
   hiddenStories.length = 0;
   Object.assign(stats, { storiesFiled: 0, visible: 0, hidden: 0, numbered: 0, places: 0 });
   kept = await addDocsStories((f) => !produced.has(f));
@@ -524,4 +561,35 @@ console.log(`${stats.visible} story pages, ${stats.hidden} hidden stories with n
 console.log(`${stats.places} place pages`);
 console.log(`${files.size} files generated, ${changed} ${dryRun ? "would change" : "written"}`);
 if (orphans.length) console.log(`${orphans.length} old files ${dryRun ? "would be removed" : "removed"}`);
+// Stories that could be proposed: with #proposed-coordinates and #proposed-tags, but no #coordinates or #tags of
+// their own yet. Read as they are now (or, on a dry run, as they would be written).
+let couldPropose = 0;
+const storyMds = (await Promise.all((await readdir(siteRoot, { withFileTypes: true }))
+  .filter((e) => e.isDirectory() && e.name !== "rsc").map((e) => walk(path.join(siteRoot, e.name))))).flat();
+for (const file of storyMds) {
+  const text = files.get(file) ?? (await readFile(file, "utf8"));
+  const sections: Record<string, string> = {};
+  let current = "";
+  for (const line of text.split("\n")) {
+    const m = line.match(/^#+\s*([a-z-]+)\s*$/i);
+    if (m) sections[(current = m[1].toLowerCase())] = "";
+    else if (current) sections[current] += line;
+  }
+  const has = (name: string) => !!sections[name]?.trim();
+  if (has("title") && has("proposed-coordinates") && has("proposed-tags") && !has("coordinates") && !has("tags")) couldPropose++;
+}
+console.log(`could-propose: ${couldPropose}`);
+
+// --propose: export/<tag>.wwfirehose.csv for each first tag, its stories' lines sorted. The folder is made again each time.
+if (propose) {
+  const byTag = new Map<string, string[]>();
+  for (const { tag, line } of exportLines.values()) byTag.set(tag, [...(byTag.get(tag) ?? []), line]);
+  if (!dryRun) {
+    await rm(exportRoot, { recursive: true, force: true });
+    await mkdir(exportRoot, { recursive: true });
+    for (const [tag, lines] of byTag) await writeFile(path.join(exportRoot, `${tag}.wwfirehose.csv`), lines.sort().join("\n") + "\n");
+  }
+  const firehose = [...exportLines.values()].filter((e) => e.line.endsWith(" #firehose")).length;
+  console.log(`${exportLines.size} stories ${dryRun ? "would be exported" : "exported"} to ${byTag.size} files in ${path.relative(process.cwd(), exportRoot) || exportRoot}/ (${firehose} with firehose)`);
+}
 if (warnings.length) console.log(`warnings:\n  ${warnings.join("\n  ")}`);

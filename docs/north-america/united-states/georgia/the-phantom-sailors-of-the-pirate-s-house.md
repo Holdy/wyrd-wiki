@@ -18,3 +18,6 @@ None.
 
 #reference
 https://ghostcitytours.com/savannah/haunted-savannah/haunted-restaurants/pirates-house/
+
+#proposed-tags
+haunting

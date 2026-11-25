@@ -18,3 +18,6 @@ None
 
 #reference
 http://www.aboutorkney.com/2019/10/31/ghost-stories-and-halloween/
+
+#proposed-tags
+haunting

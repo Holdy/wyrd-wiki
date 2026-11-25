@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.samoaobserver.ws/category/samoa/65495
+
+#proposed-tags
+curse

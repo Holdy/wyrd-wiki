@@ -20,3 +20,6 @@ J.P. Turner's The North-West Mounted Police (1950), T.W. Paterson's Outlaws of W
 
 #reference
 https://mysteriesofcanada.com/alberta/wendigo-encounters-in-canada-episode-3-swift-runner/
+
+#proposed-tags
+folklore

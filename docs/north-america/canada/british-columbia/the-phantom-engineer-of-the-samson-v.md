@@ -18,3 +18,6 @@ Ghosts of Vancouver: 41 Haunted Places by Greg Mansfield.
 
 #reference
 https://www.ghostsofvancouver.com/on-the-haunted-samson-v-stern-wheeler/
+
+#proposed-tags
+haunting

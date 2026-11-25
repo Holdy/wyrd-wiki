@@ -18,3 +18,6 @@ None.
 
 #reference
 https://kickercna.ca/2018/10/31/site-1930s-tragedy-remains-haunted-freshly-painted/
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.nowbali.co.id/the-bali-break-up-curse/
+
+#proposed-tags
+curse

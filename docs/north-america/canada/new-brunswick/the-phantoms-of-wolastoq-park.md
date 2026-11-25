@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.ferries.ca/stories/haunts-by-the-sea-and-ghostly-maritime-tales
+
+#proposed-tags
+haunting

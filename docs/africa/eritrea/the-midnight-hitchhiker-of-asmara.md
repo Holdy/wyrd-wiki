@@ -15,3 +15,6 @@ None.
 
 #reference
 https://shabait.com/2020/10/31/eritrea-and-halloween/
+
+#proposed-tags
+haunting

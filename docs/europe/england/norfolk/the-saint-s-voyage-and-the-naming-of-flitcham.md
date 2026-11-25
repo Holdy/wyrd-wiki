@@ -18,3 +18,6 @@ None.
 
 #reference
 http://www.norfolkchurches.co.uk/flitcham/flitcham.htm
+
+#proposed-tags
+folklore

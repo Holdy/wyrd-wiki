@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.ijpr.org/show/as-it-was/2017-09-11/as-it-was-current-mccully-house-owner-awaits-ghost
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.newvision.co.ug/news/1314151/jinx-mysteries-karuma-bridge
+
+#proposed-tags
+haunting

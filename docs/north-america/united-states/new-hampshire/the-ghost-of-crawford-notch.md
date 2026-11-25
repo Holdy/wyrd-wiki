@@ -18,3 +18,6 @@ None.
 
 #reference
 https://americanghoststories.com/nancy-bartons-ghost-of-crawford-notch-harts-location-nh/
+
+#proposed-tags
+haunting

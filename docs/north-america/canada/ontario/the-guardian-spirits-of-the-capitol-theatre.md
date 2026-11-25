@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.visitwindsoressex.com/blog/5-ghost-stories/
+
+#proposed-tags
+haunting

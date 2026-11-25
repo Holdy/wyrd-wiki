@@ -18,3 +18,6 @@ Johann Weikhard von Valvasor, *The Glory of the Duchy of Carniola* (1689).
 
 #reference
 https://en.wikipedia.org/wiki/Jure_Grando
+
+#proposed-tags
+folklore

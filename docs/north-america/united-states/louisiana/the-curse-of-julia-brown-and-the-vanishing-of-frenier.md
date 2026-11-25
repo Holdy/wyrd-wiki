@@ -18,3 +18,6 @@ https://myfamilytravels.com/the-louisiana-village-locals-say-a-voodoo-curse-drag
 
 #coordinates
 30.093130475116915, -90.43278344440216
+
+#proposed-tags
+curse

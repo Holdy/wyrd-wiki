@@ -18,3 +18,6 @@ None.
 
 #reference
 https://local-news.ca/2022/10/25/the-ghost-of-joseph-brant/
+
+#proposed-tags
+haunting

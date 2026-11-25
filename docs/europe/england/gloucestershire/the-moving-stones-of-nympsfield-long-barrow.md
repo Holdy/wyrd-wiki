@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.mysteriesofmercia.com/post/uley-long-barrow-nympsfield-long-barrow
+
+#proposed-tags
+folklore

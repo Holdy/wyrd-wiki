@@ -18,3 +18,6 @@ Shanon Sinn, *The Haunting of Vancouver Island: Supernatural Encounters with the
 
 #reference
 https://cowichanvalleycitizen.com/2017/10/27/does-headless-woman-haunt-mt-sicker/
+
+#proposed-tags
+haunting

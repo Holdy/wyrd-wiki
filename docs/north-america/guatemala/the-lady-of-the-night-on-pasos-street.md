@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.caminorealantigua.com.gt/en/what-legends-live-in-the-streets-of-antigua-guatemala/
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.princegeorgecitizen.com/local-news/the-haunting-of-corless-house-in-downtown-prince-george-9272933
+
+#proposed-tags
+haunting

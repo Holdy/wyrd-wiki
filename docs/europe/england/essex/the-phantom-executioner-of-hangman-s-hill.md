@@ -18,3 +18,6 @@ https://www.atlasobscura.com/places/hangmans-hill-essex
 
 #coordinates
 51.66607442792587, 0.025628534084066894
+
+#proposed-tags
+haunting

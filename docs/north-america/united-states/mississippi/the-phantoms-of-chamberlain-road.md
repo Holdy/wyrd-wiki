@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.atlasobscura.com/itineraries/ghosts-from-mississippi
+
+#proposed-tags
+haunting

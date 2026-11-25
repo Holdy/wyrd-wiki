@@ -18,3 +18,6 @@ None.
 
 #reference
 https://lindaseccaspina.wordpress.com/2015/05/28/the-ghost-lovers-of-springside-hall-a-true-love-story/
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.al.com/living/2015/06/readers_share_more_spooky_alab.html
+
+#proposed-tags
+curse

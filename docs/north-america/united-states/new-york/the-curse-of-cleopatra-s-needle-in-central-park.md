@@ -18,3 +18,6 @@ https://www.davidcastleton.net/cleopatras-needle-london-new-york-city-central-pa
 
 #coordinates
 40.77963647759699, -73.96540270364727
+
+#proposed-tags
+curse

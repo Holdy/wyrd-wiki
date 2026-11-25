@@ -18,3 +18,6 @@ None.
 
 #reference
 https://hauntedhistorybc.com/research-%26-locations
+
+#proposed-tags
+haunting

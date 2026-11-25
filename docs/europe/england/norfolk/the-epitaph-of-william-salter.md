@@ -18,3 +18,6 @@ Charles G. Harper, Stage-coach and Mail in Days of Yore, Volume 2.
 
 #reference
 https://www.gutenberg.org/files/58668/58668-h/58668-h.htm
+
+#proposed-tags
+folklore

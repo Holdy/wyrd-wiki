@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.diariouno.com.ar/sociedad/el-fantasma-la-ruta-11-cual-es-la-historia-detras-esta-leyenda-argentina-n1476816
+
+#proposed-tags
+haunted-road

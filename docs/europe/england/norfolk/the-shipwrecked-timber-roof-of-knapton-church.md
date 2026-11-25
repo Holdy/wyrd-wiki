@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.achurchnearyou.com/church/5414/about-us/
+
+#proposed-tags
+folklore

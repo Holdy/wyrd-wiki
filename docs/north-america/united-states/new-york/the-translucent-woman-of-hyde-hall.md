@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.allotsego.com/hyde-hall-ghost-tours-relive-history-in-spooky-setting/
+
+#proposed-tags
+haunting

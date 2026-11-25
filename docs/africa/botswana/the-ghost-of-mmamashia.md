@@ -18,3 +18,6 @@ https://titansblogtoo.wordpress.com/2023/04/18/the-ghost-of-mmamashia/
 
 #coordinates
 -24.53390457381034, 25.99260333620296
+
+#proposed-tags
+haunting

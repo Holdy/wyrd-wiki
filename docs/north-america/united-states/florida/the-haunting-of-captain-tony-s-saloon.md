@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.atlasobscura.com/places/captain-tony-s-saloon
+
+#proposed-tags
+haunting

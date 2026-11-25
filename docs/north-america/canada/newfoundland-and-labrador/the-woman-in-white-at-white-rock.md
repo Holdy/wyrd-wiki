@@ -18,3 +18,6 @@ Edited by Lisa Wilson, Foreword by Dale Jarvis, *Folk Belief & Legends of Bay Ro
 
 #reference
 https://collections.mun.ca/digital/collection/ich_other/id/34/
+
+#proposed-tags
+folklore

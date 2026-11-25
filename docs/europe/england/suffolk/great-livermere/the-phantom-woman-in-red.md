@@ -19,3 +19,6 @@ Beryl Dyson, A Parish With Ghosts
 
 #reference
 https://www.eveningnews24.co.uk/lifestyle/22339067.explore-norfolk-suffolk-locations-inspired-terrifying-ghost-stories/
+
+#proposed-tags
+haunting

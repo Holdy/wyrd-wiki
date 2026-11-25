@@ -18,3 +18,6 @@ Jan Bryant Bartell, Spindrift: Spray from a Psychic Sea.
 
 #reference
 https://boroughsofthedead.com/the-most-haunted-house-in-greenwich-village/
+
+#proposed-tags
+haunting

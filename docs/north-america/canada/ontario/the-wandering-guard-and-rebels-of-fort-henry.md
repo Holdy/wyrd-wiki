@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.visitkingston.ca/stories/gruesome-executions-and-terrifying-ghost-stories-of-kingstons-19th-century-military-fort/
+
+#proposed-tags
+haunting

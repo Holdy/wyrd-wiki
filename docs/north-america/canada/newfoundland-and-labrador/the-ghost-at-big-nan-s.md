@@ -18,3 +18,6 @@ None.
 
 #reference
 https://nfldherald.com/krystyn-decker-the-ghost-at-big-nans/
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ Memorial University of Newfoundland Folklore & Language Archive (MUNFLA, Ms., 72
 
 #reference
 https://www.historic-wabana.com/gail-weir-ghost--fairy-stories.html
+
+#proposed-tags
+haunting

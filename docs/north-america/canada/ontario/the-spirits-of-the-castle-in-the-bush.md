@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.theparanormalseekers.ca/st-marys-museum---st-marys.html
+
+#proposed-tags
+haunting

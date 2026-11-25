@@ -28,3 +28,6 @@ https://www.stirlingcityheritagetrust.org/blog/ghost-tales-from-stirling
 
 #coordinates
 56.117191404477765, -3.9367743413219354
+
+#proposed-tags
+haunting

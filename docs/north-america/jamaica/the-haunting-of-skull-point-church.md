@@ -18,3 +18,6 @@ None.
 
 #reference
 https://jamaicanmysteries.wordpress.com/tag/duppy-stories/
+
+#proposed-tags
+haunting

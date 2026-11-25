@@ -18,3 +18,6 @@ None.
 
 #reference
 https://random-times.com/2021/01/13/the-curse-of-the-wooden-man-of-egeskov-castle/
+
+#proposed-tags
+curse

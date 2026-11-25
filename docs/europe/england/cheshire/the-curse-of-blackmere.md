@@ -22,3 +22,6 @@ https://www.deadlive.co.uk/blackmere-brereton-cheshires-haunted-lake-and-hallsid
 
 #coordinates
 53.23523767754316, -2.6726923494630905
+
+#proposed-tags
+curse

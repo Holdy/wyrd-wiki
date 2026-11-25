@@ -18,3 +18,6 @@ Traits and Stories of the Irish Peasantry by William Carleton.
 
 #reference
 https://cotyrone.com/~inthenews/legend-of-knockmany/
+
+#proposed-tags
+curse

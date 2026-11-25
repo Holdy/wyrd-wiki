@@ -18,3 +18,6 @@ None.
 
 #reference
 https://dominicanewsonline.com/news/homepage/news/human-interest/old-woman-haunts-layou-road/
+
+#proposed-tags
+haunting

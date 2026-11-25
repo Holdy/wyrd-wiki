@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.theobserver.ca/news/paranormal-fans-to-investigate-reported-spirit/
+
+#proposed-tags
+haunting

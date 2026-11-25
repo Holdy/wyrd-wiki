@@ -18,3 +18,6 @@ Thomas, Gerald. *The Two Traditions: The Art of Storytelling Acculturation Among
 
 #reference
 http://www.dalejarvis.ca/2016/06/the-horse-who-saw-ghost-black-duck.html
+
+#proposed-tags
+haunting

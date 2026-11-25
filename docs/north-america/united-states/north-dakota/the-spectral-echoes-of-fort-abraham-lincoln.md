@@ -18,3 +18,6 @@ None.
 
 #reference
 https://paranormaltraveler.com/1646/fort-abraham-lincoln-a-haunted-military-legacy/
+
+#proposed-tags
+haunting

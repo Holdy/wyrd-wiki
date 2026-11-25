@@ -18,3 +18,6 @@ Aubrey Dorrington’s “History of Stellarton” and general accounts in the Ge
 
 #reference
 https://notyourgrandfathersmining.ca/stellartons-storr-pits
+
+#proposed-tags
+haunting

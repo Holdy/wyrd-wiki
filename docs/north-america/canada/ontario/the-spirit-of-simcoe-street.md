@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.barrietoday.com/local-entertainment/spooky-season-brings-back-collingwoods-haunted-tour-9679735
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://mysticaltimesblog.com/ghostly-goings-on-in-the-cotswolds-gloucestershire/
+
+#proposed-tags
+haunting

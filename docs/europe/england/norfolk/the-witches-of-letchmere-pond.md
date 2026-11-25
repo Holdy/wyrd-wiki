@@ -18,3 +18,6 @@ DFHG Wonders of Lopham project
 
 #reference
 https://www.tharston-past.info/DFHG/Projects/LophamProject/Wonders/WondersOfLopham.php
+
+#proposed-tags
+folklore

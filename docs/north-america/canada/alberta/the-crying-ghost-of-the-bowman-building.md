@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.albertamamas.com/haunted-places-alberta/
+
+#proposed-tags
+haunting

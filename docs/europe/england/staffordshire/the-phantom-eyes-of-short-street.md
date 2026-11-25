@@ -20,3 +20,6 @@ https://www.stokesentinel.co.uk/news/stoke-on-trent-news/stoke-trent-ghost-stree
 
 #coordinates
 52.98470778513318, -2.1282091595383132
+
+#proposed-tags
+haunting

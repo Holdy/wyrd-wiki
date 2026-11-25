@@ -18,3 +18,6 @@ Chadwick, Owen. *Victorian Miniature*, Cambridge University Press (1960).
 
 #reference
 https://www.literarynorfolk.co.uk/ketteringham.htm
+
+#proposed-tags
+folklore

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.nekropola.ba/en/narodne-predaje
+
+#proposed-tags
+curse

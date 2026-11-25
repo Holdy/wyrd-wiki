@@ -15,3 +15,6 @@ The newspaper *Peloponnisos* (October 16, 1949 issue, article titled "The Healin
 
 #reference
 https://www.johnsanidopoulos.com/2009/10/st-gerasimos-of-kefallonia-and-demon.html
+
+#proposed-tags
+demon

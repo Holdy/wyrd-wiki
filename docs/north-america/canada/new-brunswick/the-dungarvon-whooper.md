@@ -18,3 +18,6 @@ Platts, Todd K. (2016). *American Myths, Legends, and Tall Tales: An Encyclopedi
 
 #reference
 https://en.wikipedia.org/wiki/Dungarvon_Whooper
+
+#proposed-tags
+haunting

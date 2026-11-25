@@ -18,3 +18,6 @@ https://www.hulldailymail.co.uk/news/hull-east-yorkshire-news/ghost-appears-you-
 
 #coordinates
 53.81468543819812, -0.18981402090504707
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://honoluluhaunts.com/pali-highway/
+
+#proposed-tags
+folklore

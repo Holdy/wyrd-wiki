@@ -18,3 +18,6 @@ Museum of Dufferin / York Durham Headwaters
 
 #reference
 https://yorkdurhamheadwaters.ca/spine-tingling-trail/
+
+#proposed-tags
+haunting

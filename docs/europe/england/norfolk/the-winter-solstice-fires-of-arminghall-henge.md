@@ -18,3 +18,6 @@ None.
 
 #reference
 https://norfolkfolkloresociety.substack.com/p/norfolk-folklore-society-december
+
+#proposed-tags
+folklore

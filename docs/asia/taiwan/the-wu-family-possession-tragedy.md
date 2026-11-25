@@ -15,3 +15,6 @@ None.
 
 #reference
 https://rogue-universe.fandom.com/wiki/2005_Kaohsiung_Incident
+
+#proposed-tags
+folklore

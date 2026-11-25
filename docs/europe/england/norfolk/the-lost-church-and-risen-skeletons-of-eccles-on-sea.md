@@ -18,3 +18,6 @@ Norfolk Life by Lilias Rider Haggard.
 
 #reference
 https://www.edp24.co.uk/news/20753608.weird-norfolk-lost-village-eccles-sometimes-appears-storms-graveyard-dead-cannot-rest/
+
+#proposed-tags
+folklore

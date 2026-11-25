@@ -18,3 +18,6 @@ Leslie Grinsell, 'Barrow Treasure in Fact, Tradition & Legislation' in *Folklore
 
 #reference
 https://www.hiddenea.com/norfolkb.htm
+
+#proposed-tags
+folklore

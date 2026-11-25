@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.timminstoday.com/then-and-now/a-trio-of-ghost-stories-from-timmins-past-7744498
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.cbc.ca/news/canada/newfoundland-labrador/nl-haunting-of-ol-smoker-1.5763129
+
+#proposed-tags
+haunting

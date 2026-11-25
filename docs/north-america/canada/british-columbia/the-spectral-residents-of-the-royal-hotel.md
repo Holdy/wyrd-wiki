@@ -18,3 +18,6 @@ None.
 
 #reference
 https://elkvalleyculture.com/stories/ghost-stories-of-fernie-
+
+#proposed-tags
+haunting

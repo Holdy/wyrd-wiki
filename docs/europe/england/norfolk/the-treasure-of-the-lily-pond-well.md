@@ -18,3 +18,6 @@ None.
 
 #reference
 http://www.heritage.norfolk.gov.uk/record-details?MNF14243-Possible-undated-buildings-exact-location-uncertain&Index=32&RecordCount=92&SessionID=0d5b2beb-2e77-490f-becf-ed077b9ca877
+
+#proposed-tags
+folklore

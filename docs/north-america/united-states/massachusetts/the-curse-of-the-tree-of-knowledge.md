@@ -18,3 +18,6 @@ https://historicaldigression.com/2015/07/10/curse-of-the-tree-of-knowledge-duxbu
 
 #coordinates
 42.02827377065725, -70.73203591318715
+
+#proposed-tags
+curse

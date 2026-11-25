@@ -18,3 +18,6 @@ The Fox and Hounds pub, located in the village of Coaley, Gloucestershire.
 
 #reference
 https://www.stroudnewsandjournal.co.uk/news/17185061.z-haunted-places-ghostly-sightings-near/
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://comenius.langevin-la-seyne.fr/sl_redcloister.php
+
+#proposed-tags
+curse

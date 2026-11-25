@@ -18,3 +18,6 @@ None.
 
 #reference
 https://visitoakville.com/2017/10/otherworldly-oakville-5-possibly-haunted-spots-to-visit-in-town/
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ Simcoe Reformer (article by Monte Sonnenberg, originally published October 30, 2
 
 #reference
 https://www.simcoereformer.ca/news/from-our-archives-spooky-hollows-lurid-past/
+
+#proposed-tags
+haunting

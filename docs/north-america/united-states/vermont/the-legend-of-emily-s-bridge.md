@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.vermonter.com/emilys-bridge-vermonts-most-haunting-ghost-story/
+
+#proposed-tags
+folklore

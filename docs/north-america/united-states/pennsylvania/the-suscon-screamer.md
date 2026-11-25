@@ -18,3 +18,6 @@ None.
 
 #reference
 https://unchartedhistory.com/2025/07/17/the-suscon-screamer/
+
+#proposed-tags
+haunting

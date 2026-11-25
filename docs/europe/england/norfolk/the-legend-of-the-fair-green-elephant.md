@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.bbc.co.uk/news/uk-england-norfolk-50250739
+
+#proposed-tags
+folklore

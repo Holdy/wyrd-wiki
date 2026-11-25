@@ -18,3 +18,6 @@ None
 
 ## Reference
 https://www.erdingtonlocal.com/tag/they-walk-among-us-unexplained-tales-of-ghosts-and-spirits-of-the-midlands/
+
+#proposed-tags
+folklore

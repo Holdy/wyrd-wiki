@@ -18,3 +18,6 @@ None.
 
 #reference
 http://www.dalejarvis.ca/2016/11/meet-webber-newfoundlands-creepiest.html
+
+#proposed-tags
+folklore

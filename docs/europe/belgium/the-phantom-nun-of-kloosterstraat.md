@@ -18,3 +18,6 @@ https://yoo.rs/5-urban-legends-from-belgium-and-the-netherlands
 
 #coordinates
 51.217016035885436, 4.395430508237434
+
+#proposed-tags
+haunting

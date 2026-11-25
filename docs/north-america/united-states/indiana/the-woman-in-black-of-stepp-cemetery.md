@@ -18,3 +18,6 @@ Indiana Folklore, Volume 5.
 
 #reference
 https://www.ipm.org/2018-10-26/stepp-a-small-rural-cemetery-that-looms-large-in-hoosier-lore
+
+#proposed-tags
+curse

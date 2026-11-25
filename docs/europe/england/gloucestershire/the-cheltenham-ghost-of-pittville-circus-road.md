@@ -18,3 +18,6 @@ R.C. Morton, "Record of a Haunted House" in *Proceedings of the Society for Psyc
 
 #reference
 https://psi-encyclopedia.spr.ac.uk/articles/cheltenham-ghost/
+
+#proposed-tags
+haunting

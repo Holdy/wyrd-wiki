@@ -19,3 +19,6 @@ None.
 
 #reference
 https://wildeye.co.uk/black-shuck/hauntednorfolk.html
+
+#proposed-tags
+haunting

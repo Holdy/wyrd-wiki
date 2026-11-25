@@ -18,3 +18,6 @@ None.
 
 #reference
 https://vocal.media/horror/unveiling-the-unknown
+
+#proposed-tags
+haunting

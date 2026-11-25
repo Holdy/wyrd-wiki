@@ -15,3 +15,6 @@ None.
 
 #reference
 https://andyinoman.wordpress.com/2008/06/23/the-curse-of-the-bahla-jinn/
+
+#proposed-tags
+curse

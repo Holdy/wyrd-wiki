@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.torontoghosts.org/index.php/the-province-of-ontario/south-central/238-keswick-saxs-friendly-ghost-
+
+#proposed-tags
+haunting

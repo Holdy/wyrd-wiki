@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.gw2ru.com/lifestyle/2558-scary-legends-st-petersburg
+
+#proposed-tags
+haunting

@@ -20,3 +20,6 @@ https://roxieand.me.uk/mother-iveys-curse-a-cornish-legend-of-wrath-wrecks-witch
 
 #coordinates
 50.547017913549986, -5.017189242024907
+
+#proposed-tags
+curse

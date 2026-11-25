@@ -20,3 +20,6 @@ https://www.brecon-radnor.co.uk/news/devil-in-a-snuffbox-radnorshire-ghost-tale-
 
 #coordinates
 52.215011578228705, -3.414376891216851
+
+#proposed-tags
+haunting

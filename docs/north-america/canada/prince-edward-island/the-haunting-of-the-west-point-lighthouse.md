@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.westpointlighthouse.ca/folklore-legends
+
+#proposed-tags
+haunting

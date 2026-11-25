@@ -18,3 +18,6 @@ None.
 
 #reference
 https://hauntedhosts.com/haunted-places/gloucestershire/location/725-phantom-coach-haunting
+
+#proposed-tags
+haunting

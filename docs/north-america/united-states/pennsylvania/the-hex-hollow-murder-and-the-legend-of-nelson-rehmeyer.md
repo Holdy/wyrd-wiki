@@ -22,3 +22,6 @@ Nelson Rehmeyer's farmhouse in Rehmeyer's Hollow near Winterstown, York County, 
 
 #reference
 https://unchartedlancaster.com/witchcraft-and-murder-in-hex-hollow/
+
+#proposed-tags
+curse

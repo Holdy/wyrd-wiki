@@ -18,3 +18,6 @@ Barrie 360.
 
 #reference
 https://barrie360.com/self-guided-haunted-walking-tour/
+
+#proposed-tags
+haunting

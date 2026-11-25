@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.saltwire.com/atlantic-canada/tales-rooted-in-history-jerome-the-gravekeeper-tells-stories-of-wolfvilles-old-burying-ground-ghosts-3122
+
+#proposed-tags
+haunting

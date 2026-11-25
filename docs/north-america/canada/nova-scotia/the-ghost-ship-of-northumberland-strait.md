@@ -18,3 +18,6 @@ None.
 
 #reference
 https://experiencepictou.com/Tales-Folklore/article-details.aspx?&articleID=1
+
+#proposed-tags
+haunting

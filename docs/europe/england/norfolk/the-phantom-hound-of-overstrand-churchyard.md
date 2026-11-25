@@ -18,3 +18,6 @@ James Hooper: 'Demon Dogs of Norfolk & Suffolk' (Eastern Daily Press, 1894); Rev
 
 #reference
 https://www.hiddenea.com/shuckland/overstrandandthecoast.htm
+
+#proposed-tags
+haunting

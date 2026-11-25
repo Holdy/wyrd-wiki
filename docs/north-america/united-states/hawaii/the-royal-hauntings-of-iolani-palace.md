@@ -13,3 +13,6 @@ As the former royal residence of the Hawaiian monarchy, ʻIolani Palace holds de
 None.
 #reference
 https://www.honolulumagazine.com/friday-night-frights-the-ghosts-who-haunt-hawaiis-historic-iolani-palace/
+
+#proposed-tags
+haunting

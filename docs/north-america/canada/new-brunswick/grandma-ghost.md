@@ -18,3 +18,6 @@ None.
 
 #reference
 https://mynewbrunswick.ca/grandma-ghost/
+
+#proposed-tags
+haunting

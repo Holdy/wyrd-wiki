@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.heraldonline.co.zw/female-ghost-hitch-hiker-terrorises-motorists/
+
+#proposed-tags
+haunted-road

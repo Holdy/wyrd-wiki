@@ -19,3 +19,6 @@ None.
 
 #reference
 https://www.bbc.co.uk/norfolk/features/halloween_stories.shtml
+
+#proposed-tags
+haunting

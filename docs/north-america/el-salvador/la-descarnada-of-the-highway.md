@@ -18,3 +18,6 @@ None.
 
 #reference
 https://moonmausoleum.com/la-descarnada-of-the-highway/
+
+#proposed-tags
+haunted-road

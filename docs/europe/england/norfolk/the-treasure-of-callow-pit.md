@@ -20,3 +20,6 @@ Notes and Queries (1 S. xii. 487), as featured in Robert Charles Hope's *Legenda
 
 #reference
 http://www.feorag.com/wells/hope/norfolk.html
+
+#proposed-tags
+folklore

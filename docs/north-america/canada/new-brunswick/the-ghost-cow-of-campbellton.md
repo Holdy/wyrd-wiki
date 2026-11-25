@@ -18,3 +18,6 @@ None.
 
 #reference
 https://backyardhistory.ca/articles/the-great-campbellton-cowbell-controversy/
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ https://www.lancs.live/news/lancashire-news/haunted-old-lancashire-road-drivers-
 
 #coordinates
 53.54160632136748, -2.5024836893136673
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://nl.ruralroutes.com/21649.html
+
+#proposed-tags
+curse

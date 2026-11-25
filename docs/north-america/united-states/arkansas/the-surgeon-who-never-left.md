@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.arkansasheritage.com/blog/dah/2022/10/04/arkansas-legends
+
+#proposed-tags
+haunting

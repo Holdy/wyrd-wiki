@@ -18,3 +18,6 @@ Paul Lee: 'The Ghosts of King's Lynn and West Norfolk' (2nd ed, 2023) and the We
 
 #reference
 https://www.hiddenea.com/norfolkw.htm
+
+#proposed-tags
+haunting

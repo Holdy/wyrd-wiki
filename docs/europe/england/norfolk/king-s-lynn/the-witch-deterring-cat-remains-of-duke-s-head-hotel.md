@@ -14,3 +14,5 @@ Europe/England/Norfolk/King's Lynn
 None.
 #reference
 https://www.visitwestnorfolk.com/news/13-haunted-locations-in-and-around-kings-lynn/
+#proposed-tags
+folklore

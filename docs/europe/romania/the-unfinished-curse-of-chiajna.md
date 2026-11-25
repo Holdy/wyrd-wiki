@@ -15,3 +15,6 @@ None.
 
 #reference
 https://en.wikipedia.org/wiki/Chiajna_Monastery
+
+#proposed-tags
+curse

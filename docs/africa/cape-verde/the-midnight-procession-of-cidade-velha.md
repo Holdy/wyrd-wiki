@@ -18,3 +18,6 @@ Elsie Clews Parsons, Folk-lore from the Cape Verde Islands (1923); Manuel Bonapa
 
 #reference
 https://cabo-verde.cv/shadows-of-cabo-verde-legends-myths-of-the-islands/
+
+#proposed-tags
+folklore

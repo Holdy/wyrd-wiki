@@ -18,3 +18,6 @@ None.
 
 #reference
 https://everythingaberystwyth.co.uk/ghosts-of-aberystwyth/
+
+#proposed-tags
+haunting

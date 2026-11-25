@@ -18,3 +18,6 @@ None.
 
 #reference
 https://basementofthebizarre.com/2021/03/02/roadside-rhode-island-devils-foot-rock-north-kingstown-rhode-island/
+
+#proposed-tags
+devil

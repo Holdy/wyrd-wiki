@@ -15,3 +15,6 @@ None.
 
 #reference
 https://magicbohemia.com/the-ghost-bride-at-the-nine-crosses-exit/
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ Cheryl Nicol - Sir Berney Brograve: A Very Anxious Man
 
 #reference
 https://www.abandonedspaces.com/public/brograve-mill-in-england.html
+
+#proposed-tags
+folklore

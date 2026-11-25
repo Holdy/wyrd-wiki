@@ -18,3 +18,6 @@ Randall Sullivan, *The Curse of Oak Island* / Joy A. Steele and Gordon Fader, *O
 
 #reference
 https://thecurseofoakisland.com/island/oak-island-ghost-island
+
+#proposed-tags
+haunting

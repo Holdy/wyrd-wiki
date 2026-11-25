@@ -18,3 +18,6 @@ https://esmeraldamac.wordpress.com/2011/02/09/corpse-roads-faerie-and-ghostly-go
 
 #coordinates
 54.39157314783762, -3.270795161420069
+
+#proposed-tags
+haunting

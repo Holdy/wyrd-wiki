@@ -18,3 +18,6 @@ None.
 
 #reference
 https://denverterrors.com/the-oxford-hotel-hauntings/
+
+#proposed-tags
+haunting

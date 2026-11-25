@@ -14,3 +14,5 @@ North America/United States/Ohio/Columbus
 None.
 #reference
 https://www.ghostquest.net/haunted-places-ohio-usa.html
+#proposed-tags
+curse

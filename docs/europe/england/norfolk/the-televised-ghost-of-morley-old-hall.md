@@ -18,3 +18,6 @@ Tony Cornell and Alastair Gauld, "A 'Ghost' on Television", Journal of the Socie
 
 #reference
 https://www.norfolkfolkloresociety.co.uk/post/a-ghost-caught-on-camera-at-morley-old-hall
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ Neil Holmes, *The Lawless Coast* (Larks Press, 2008).
 
 #reference
 https://en.wikipedia.org/wiki/The_Lifeboat_Inn,_Thornham
+
+#proposed-tags
+folklore

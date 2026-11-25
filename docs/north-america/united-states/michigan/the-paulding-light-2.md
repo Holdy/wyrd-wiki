@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.bbc.com/travel/article/20231025-the-paulding-light-a-us-mystery-you-can-see-but-not-touch
+
+#proposed-tags
+haunting

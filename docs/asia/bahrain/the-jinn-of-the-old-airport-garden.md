@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.reddit.com/r/Bahrain/comments/theytg/haunted_areas/
+
+#proposed-tags
+possession

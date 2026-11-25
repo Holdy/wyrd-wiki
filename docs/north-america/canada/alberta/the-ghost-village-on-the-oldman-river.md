@@ -18,3 +18,6 @@ The Oldman River, approximately 15 miles upstream from Fort Macleod, Alberta.
 
 #reference
 https://mysteriesofcanada.com/alberta/the-ghost-village-of-fort-macleod/
+
+#proposed-tags
+haunting

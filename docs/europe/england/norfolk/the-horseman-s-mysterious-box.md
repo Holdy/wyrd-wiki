@@ -18,3 +18,6 @@ E. G. Bales, "Folklore from West Norfolk", *Folk-Lore*, Vol. 50, No. 1 (1939).
 
 #reference
 https://www.jstor.org/stable/1257092
+
+#proposed-tags
+folklore

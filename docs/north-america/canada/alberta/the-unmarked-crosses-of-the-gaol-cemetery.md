@@ -18,3 +18,6 @@ None.
 
 #reference
 https://explorestrathconacounty.com/arts-culture/our-favourite-haunts/
+
+#proposed-tags
+folklore

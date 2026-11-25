@@ -18,3 +18,6 @@ Intangible Cultural Heritage Inventory - Avalon, Memorial University of Newfound
 
 #reference
 https://dai.mun.ca/digital/ich_avalon
+
+#proposed-tags
+folklore

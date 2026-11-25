@@ -20,3 +20,6 @@ None
 
 #reference
 https://emeraldisle.ie/mallaithe-the-cursed-places-of-ireland
+
+#proposed-tags
+curse

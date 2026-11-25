@@ -20,3 +20,6 @@ None.
 
 #reference
 https://cowboystatedaily.com/2023/09/16/at-wyomings-historic-occidental-hotel-the-ghost-get-into-bed-with-you/
+
+#proposed-tags
+haunting

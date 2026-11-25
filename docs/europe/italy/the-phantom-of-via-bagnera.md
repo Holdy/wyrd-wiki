@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.visititaly.eu/places-and-tours/ghost-tourism-5-haunted-tours-in-italy
+
+#proposed-tags
+haunting

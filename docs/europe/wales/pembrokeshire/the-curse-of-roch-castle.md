@@ -18,3 +18,6 @@ https://www.pembrokeshirecoast.wales/about-the-national-park/culture-and-heritag
 
 #coordinates
 51.84917952015698, -5.079047636746346
+
+#proposed-tags
+curse

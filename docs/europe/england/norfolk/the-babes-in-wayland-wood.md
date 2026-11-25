@@ -18,3 +18,6 @@ Thomas Millington, *The Norfolk gent his will and Testament* (1595).
 
 #reference
 https://benorfolk.co.uk/activities/the-legend-of-babes-in-wayland-wood/
+
+#proposed-tags
+folklore

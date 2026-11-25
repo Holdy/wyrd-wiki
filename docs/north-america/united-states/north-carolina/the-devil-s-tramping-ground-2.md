@@ -18,3 +18,6 @@ John Harden, The Devil's Tramping Ground and Other North Carolina Mystery Storie
 
 #reference
 https://www.ncpedia.org/devils-tramping-ground
+
+#proposed-tags
+folklore

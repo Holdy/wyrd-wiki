@@ -18,3 +18,6 @@ Jamieson, Charles. “The Ghostly Light Off Come-By-Chance Point.” *The Newfou
 
 #reference
 http://www.dalejarvis.ca/2018/04/out-of-depths-of-sea-what-are-mystery.html
+
+#proposed-tags
+haunting

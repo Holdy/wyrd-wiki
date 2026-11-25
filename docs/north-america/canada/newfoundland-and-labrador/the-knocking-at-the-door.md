@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.dalejarvis.ca/2013/06/a-ghostly-knocking-at-door.html
+
+#proposed-tags
+folklore

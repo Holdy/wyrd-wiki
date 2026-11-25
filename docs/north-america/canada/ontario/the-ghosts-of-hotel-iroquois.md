@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.mycochranenow.com/28336/news/was-the-hotel-iroquois-haunted-kim-price-grew-up-there-and-says-it-sure-was/
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.theparanormalseekers.ca/academy-theatre---lindsay.html
+
+#proposed-tags
+haunting

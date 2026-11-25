@@ -18,3 +18,6 @@ Our Lives (Senior's Resource Centre, 2000) by Wilson Hayward.
 
 #reference
 https://www.productofnewfoundland.ca/articles/mockbeggar
+
+#proposed-tags
+haunting

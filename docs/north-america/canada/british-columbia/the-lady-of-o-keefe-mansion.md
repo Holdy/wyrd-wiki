@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.castanet.net/news/Vernon/349142/Paranormal-investigation-group-going-ghost-hunting-at-Historic-O-Keefe-Ranch
+
+#proposed-tags
+haunting

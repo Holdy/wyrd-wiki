@@ -18,3 +18,6 @@ None.
 
 #reference
 https://caretakersparanormalinvestigations.blogspot.com/2017/09/forerunner-of-westchester-mountain-true-ghost-story.html
+
+#proposed-tags
+folklore

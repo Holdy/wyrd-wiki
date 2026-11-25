@@ -18,3 +18,6 @@ https://anthonyadolph.co.uk/macleods-of-assynt/
 
 #coordinates
 58.152094077204524, -4.976532520597757
+
+#proposed-tags
+haunting

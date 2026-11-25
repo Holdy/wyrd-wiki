@@ -18,3 +18,6 @@ None.
 
 #reference
 https://rivercityghosts.com/the-haunted-menger-hotel/
+
+#proposed-tags
+haunting

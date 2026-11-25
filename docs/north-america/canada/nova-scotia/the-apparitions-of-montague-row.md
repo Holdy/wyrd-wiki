@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.saltwire.com/nova-scotia/we-really-dont-have-an-explanation-for-that-either-ghost-stories-from-the-admiral-digby-museum-255205
+
+#proposed-tags
+haunting

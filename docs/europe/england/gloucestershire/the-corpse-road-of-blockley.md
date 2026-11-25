@@ -18,3 +18,6 @@ None.
 
 #reference
 https://paulwestart.co.uk/blog/walking-the-aston-magna-corpse-road/
+
+#proposed-tags
+folklore

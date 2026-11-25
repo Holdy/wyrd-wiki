@@ -18,3 +18,6 @@ St Mary's Church in the town of Berkeley, Gloucestershire, is the historic site 
 
 #reference
 https://en.wikipedia.org/wiki/Witch_of_Berkeley
+
+#proposed-tags
+demon

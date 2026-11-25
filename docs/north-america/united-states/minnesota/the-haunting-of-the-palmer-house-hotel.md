@@ -18,3 +18,6 @@ None.
 
 #reference
 https://northstarstorymap.org/the-palmer-house-hotel/
+
+#proposed-tags
+haunting

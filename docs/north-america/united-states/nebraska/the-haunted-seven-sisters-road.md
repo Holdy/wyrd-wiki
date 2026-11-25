@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.legendsofamerica.com/seven-sisters-road/
+
+#proposed-tags
+folklore

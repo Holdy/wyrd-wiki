@@ -18,3 +18,6 @@ https://www.atlasobscura.com/places/cursed-memorial-colonel-buck
 
 #coordinates
 44.57104802110635, -68.78465021708095
+
+#proposed-tags
+curse

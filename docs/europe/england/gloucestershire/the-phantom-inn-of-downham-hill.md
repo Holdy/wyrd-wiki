@@ -18,3 +18,6 @@ None.
 
 #reference
 https://britishfolklore.com/dursley-fairy-inn/
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.idahohauntedhouses.com/real-haunt/idanha-hotel.html
+
+#proposed-tags
+haunting

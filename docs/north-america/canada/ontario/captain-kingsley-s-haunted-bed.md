@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.niagaraparks.com/events/event/ghost-tours
+
+#proposed-tags
+haunting

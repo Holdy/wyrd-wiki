@@ -18,3 +18,6 @@ Rev. Thomas Quarles: The History & Antiquities of Foulsham (Joseph Cundall, 1842
 
 #reference
 https://www.hiddenea.com/norfolkf.htm
+
+#proposed-tags
+haunting

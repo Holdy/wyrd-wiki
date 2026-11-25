@@ -18,3 +18,6 @@ Watershed Magazine
 
 #reference
 https://watershedmagazine.com/features/haunted-happenings/
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.nytimes.com/2026/03/25/world/africa/gambia-migrants-cursed-island.html
+
+#proposed-tags
+curse

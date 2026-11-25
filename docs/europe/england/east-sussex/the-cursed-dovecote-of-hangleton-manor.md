@@ -18,3 +18,6 @@ https://www.sussexlive.co.uk/news/history/places-people-cursed-sussex-stories-46
 
 #coordinates
 50.84771018818231, -0.20494010873703342
+
+#proposed-tags
+haunting

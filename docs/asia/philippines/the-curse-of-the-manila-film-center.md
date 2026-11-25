@@ -18,3 +18,6 @@ None.
 
 #reference
 https://theghostinmymachine.com/2023/08/21/haunted-globetrotting-the-manila-film-centers-horrifying-history-philippines/
+
+#proposed-tags
+curse

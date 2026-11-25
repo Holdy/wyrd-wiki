@@ -18,3 +18,6 @@ https://blackbeastsandboogeymen.com/2023/01/26/the-curse-of-portlock-an-alaskan-
 
 #coordinates
 59.214160235627695, -151.7528194713397
+
+#proposed-tags
+curse

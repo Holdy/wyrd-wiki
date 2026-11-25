@@ -20,3 +20,6 @@ https://www.mackayshotel.co.uk/blog/haunted-places-in-caithness/
 
 #coordinates
 58.64708, -3.22479
+
+#proposed-tags
+haunting

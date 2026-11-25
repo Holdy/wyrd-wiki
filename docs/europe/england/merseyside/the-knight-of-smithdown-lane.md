@@ -18,3 +18,6 @@ https://www.liverpoolecho.co.uk/news/liverpool-news/ancient-liverpool-road-peopl
 
 #coordinates
 53.40099111039269, -2.9564854483050484
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://sites.rootsweb.com/~mostfran/tales_legends/haunted_blackwell.htm
+
+#proposed-tags
+haunting

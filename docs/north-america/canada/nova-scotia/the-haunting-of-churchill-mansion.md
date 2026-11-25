@@ -15,3 +15,6 @@ None.
 
 #reference
 http://view902.com/the-haunted-mansion-of-yarmouth/
+
+#proposed-tags
+haunting

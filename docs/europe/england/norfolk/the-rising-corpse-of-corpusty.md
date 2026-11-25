@@ -18,3 +18,6 @@ Enid Porter, *The Folklore of East Anglia* (1974).
 
 #reference
 https://www.eveningnews24.co.uk/lifestyle/20664801.weird-norfolk-day-dead-rose-corpusty/
+
+#proposed-tags
+haunting

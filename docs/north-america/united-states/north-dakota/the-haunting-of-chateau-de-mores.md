@@ -18,3 +18,6 @@ None.
 
 #reference
 https://davemillersadventures.com/2022/11/19/haunted-chateau-de-mores-medora-north-dakota/
+
+#proposed-tags
+haunting

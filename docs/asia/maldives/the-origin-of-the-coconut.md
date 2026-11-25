@@ -15,3 +15,6 @@ Hasan Ahmed Manik, Maldivian Myths.
 
 #reference
 https://maldivianmadnessblog.wordpress.com/2016/08/14/myths-ii/
+
+#proposed-tags
+curse

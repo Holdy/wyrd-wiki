@@ -20,3 +20,6 @@ None.
 
 #reference
 https://hauntedpalaceblog.com/2013/04/17/the-ghosts-of-felbrigg-hall/
+
+#proposed-tags
+haunting

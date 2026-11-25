@@ -18,3 +18,6 @@ Betty Puttick's Norfolk Stories of the Supernatural (2000).
 
 #reference
 https://www.edp24.co.uk/lifestyle/20779702.weird-norfolk-picture-chair-retain-haunting-memory-past/
+
+#proposed-tags
+haunting

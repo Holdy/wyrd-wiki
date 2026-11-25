@@ -18,3 +18,6 @@ Arthur Longe, *The Old Night-Watchman - The Ghost of Spixworth Hall: A Norfolk G
 
 #reference
 https://joemasonspage.wordpress.com/2019/02/14/the-night-watchman-the-ghost-of-spixworth-hall/
+
+#proposed-tags
+haunting

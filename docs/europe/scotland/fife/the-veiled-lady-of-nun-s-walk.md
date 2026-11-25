@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.scottish-paranormal.co.uk/post/the-pends-where-spectral-priests-and-devilish-coaches-roam-at-night
+
+#proposed-tags
+haunting

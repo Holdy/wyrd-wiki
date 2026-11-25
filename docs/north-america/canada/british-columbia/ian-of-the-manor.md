@@ -18,3 +18,6 @@ None.
 
 #reference
 https://thecollectivemags.ca/hello-ghost/
+
+#proposed-tags
+haunting

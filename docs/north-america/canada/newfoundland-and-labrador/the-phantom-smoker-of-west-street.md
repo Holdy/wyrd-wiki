@@ -18,3 +18,6 @@ Local oral tradition and regional folklore journalism.
 
 #reference
 https://www.cbc.ca/news/canada/newfoundland-labrador/ghost-walk-corner-brook-theatre-spooky-1.3717284
+
+#proposed-tags
+haunting

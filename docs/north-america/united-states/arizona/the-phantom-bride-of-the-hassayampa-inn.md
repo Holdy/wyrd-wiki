@@ -18,3 +18,6 @@ Haunted Prescott by Parker Anderson and Darlene Wilson.
 
 #reference
 https://archives.sharlothallmuseum.org/articles/days-past-articles/1/haunted-prescott
+
+#proposed-tags
+haunting

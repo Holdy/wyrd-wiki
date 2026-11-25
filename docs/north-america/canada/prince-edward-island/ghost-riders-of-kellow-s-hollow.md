@@ -15,3 +15,6 @@ Gleanings from Island folklore books and historical accounts compiled in the PEI
 
 #reference
 https://www.geocaching.com/geocache/GC3N20Y
+
+#proposed-tags
+haunting

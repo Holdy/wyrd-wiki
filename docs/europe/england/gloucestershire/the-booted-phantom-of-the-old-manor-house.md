@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.worcesterpeopleandplaces.org.uk/news/612/146/Cropthorne-and-Hinton-Ghosts.html
+
+#proposed-tags
+haunting

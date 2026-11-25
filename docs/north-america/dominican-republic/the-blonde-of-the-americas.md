@@ -18,3 +18,6 @@ None.
 
 #reference
 https://elnacional.com.do/fama-y-vida/la-rubia-de-las-americas-y-otras-historias-sobre-fantasmas-en-rd_476498.html
+
+#proposed-tags
+haunting

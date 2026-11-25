@@ -18,3 +18,6 @@ https://www.hertsmemories.org.uk/content/herts-history/towns-and-villages/brent_
 
 #coordinates
 51.9572248675813, 0.0849053067734923
+
+#proposed-tags
+curse

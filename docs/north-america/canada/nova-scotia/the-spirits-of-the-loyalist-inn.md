@@ -18,3 +18,6 @@ Originally reported by Amy Woolvett in The Coast Guard / SaltWire ("Spooky Shelb
 
 #reference
 https://stqry.app/projects/9740/tour/28402/preview
+
+#proposed-tags
+haunting

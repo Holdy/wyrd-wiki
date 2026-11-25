@@ -18,3 +18,6 @@ Poplar Hill Mansion is located at 117 Elizabeth Street in Salisbury, Maryland.
 
 #reference
 https://www.delmarvanow.com/story/news/local/maryland/2022/10/20/haunted-houses-explore-legends-of-three-eastern-shore-of-maryland-homes/69542109007/
+
+#proposed-tags
+haunting

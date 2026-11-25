@@ -18,3 +18,6 @@ Rye, W., ed. (1877). *The Norfolk Antiquarian Miscellany*. Vol. 2. Norwich: Samu
 
 #reference
 https://pantheon.org/articles/g/ghost_of_caister_castle.html
+
+#proposed-tags
+haunting

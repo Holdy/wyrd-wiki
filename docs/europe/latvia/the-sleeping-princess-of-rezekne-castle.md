@@ -18,3 +18,6 @@ https://atklajlatviju.wordpress.com/2018/04/10/rezeknes-pilskalns-un-legenda-par
 
 #coordinates
 56.50240268750436, 27.334234389864427
+
+#proposed-tags
+curse

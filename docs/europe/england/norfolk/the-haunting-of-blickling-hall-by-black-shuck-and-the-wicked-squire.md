@@ -18,3 +18,6 @@ F. J. Meyrick, *Round About Norfolk and Suffolk* (1926).
 
 #reference
 https://spiritedlucy.co.uk/2023/07/30/black-shuck-the-hell-hound-that-terrorises-blickling-hall/
+
+#proposed-tags
+haunting

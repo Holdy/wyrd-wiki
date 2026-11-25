@@ -18,3 +18,6 @@ The Picton Gazette
 
 #reference
 https://pictongazette.ca/post/the-ghost-of-queen-street
+
+#proposed-tags
+haunting

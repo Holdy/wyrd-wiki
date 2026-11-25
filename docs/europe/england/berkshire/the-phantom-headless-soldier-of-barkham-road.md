@@ -21,3 +21,6 @@ https://www.berkshirehistory.gowerweb.co.uk/legends/ghosts_b.html
 
 #tags
 #approx
+
+#proposed-tags
+haunting

@@ -20,3 +20,6 @@ https://drumlinwalks.co.uk/2024/08/19/spotlight-on-buckholm-tower/
 
 #coordinates
 55.63195458021351, -2.8230406207076797
+
+#proposed-tags
+curse

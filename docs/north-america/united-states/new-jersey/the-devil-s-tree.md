@@ -20,3 +20,6 @@ https://en.wikipedia.org/wiki/The_Devil%27s_Tree
 
 #coordinates
 40.63016720014387, -74.58321280139728
+
+#proposed-tags
+curse

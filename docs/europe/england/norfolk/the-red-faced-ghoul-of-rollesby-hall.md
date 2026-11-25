@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.greatbritishlife.co.uk/magazines/norfolk/22609520.ten-spine-tingling-norfolk-ghost-stories/
+
+#proposed-tags
+haunting

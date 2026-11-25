@@ -18,3 +18,6 @@ _The Phantom Atlas: The Greatest Myths, Lies and Blunders on Maps_ by Edward Bro
 
 #reference
 https://www.atlasobscura.com/articles/phantom-island-isle-of-demons-quirpon-island-newfoundland
+
+#proposed-tags
+haunting

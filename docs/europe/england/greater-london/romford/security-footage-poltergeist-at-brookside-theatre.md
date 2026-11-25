@@ -14,3 +14,5 @@ Europe/England/Greater London/Romford
 None.
 #reference
 https://www.hauntedplaces.org/rackheath-uk-i/
+#proposed-tags
+haunting

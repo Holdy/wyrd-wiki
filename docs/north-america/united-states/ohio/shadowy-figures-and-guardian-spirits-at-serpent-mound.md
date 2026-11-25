@@ -14,3 +14,5 @@ North America/United States/Ohio
 None.
 #reference
 https://www.markhroe.com/post/unveiling-southern-ohio-s-haunting-mysteries-exploring-mounds-spirits-and-strange-creatures
+#proposed-tags
+folklore

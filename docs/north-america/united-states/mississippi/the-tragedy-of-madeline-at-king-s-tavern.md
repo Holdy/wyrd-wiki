@@ -18,3 +18,6 @@ None.
 
 #reference
 https://libguides.hindscc.edu/paranormalms/kings_tavern
+
+#proposed-tags
+folklore

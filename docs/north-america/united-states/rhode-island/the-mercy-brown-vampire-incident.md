@@ -18,3 +18,6 @@ Michael E. Bell, *Food for the Dead - On the Trail of New England's Vampires*.
 
 #reference
 https://en.wikipedia.org/wiki/Mercy_Brown_vampire_incident
+
+#proposed-tags
+curse

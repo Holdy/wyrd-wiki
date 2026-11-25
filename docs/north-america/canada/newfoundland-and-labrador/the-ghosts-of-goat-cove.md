@@ -18,3 +18,6 @@ None.
 
 #reference
 http://www.ichblog.ca/2017/06/there-were-ghosts-around-goat-cove.html
+
+#proposed-tags
+haunting

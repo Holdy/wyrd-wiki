@@ -18,3 +18,6 @@ None.
 
 #reference
 https://mossbeachdistillery.com/history-ghost/
+
+#proposed-tags
+haunting

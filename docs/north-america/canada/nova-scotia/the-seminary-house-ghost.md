@@ -18,3 +18,6 @@ None.
 
 #reference
 https://caretakersparanormalinvestigations.blogspot.com/2018/05/the-seminary-house-ghostly-resident-acadia.html
+
+#proposed-tags
+haunting

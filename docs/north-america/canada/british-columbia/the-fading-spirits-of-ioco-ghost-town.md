@@ -18,3 +18,6 @@ None.
 
 #reference
 https://604now.com/port-moody-ioco-ghost-town/
+
+#proposed-tags
+haunting

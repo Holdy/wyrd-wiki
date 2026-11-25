@@ -18,3 +18,6 @@ W.B. Gerish, Norfolk Folklore Notes, 1892; Mary Manning, Taking the Waters in No
 
 #reference
 https://www.thenorthernantiquarian.org/2016/11/17/silver-well-shouldham/
+
+#proposed-tags
+devil

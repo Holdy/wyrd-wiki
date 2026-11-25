@@ -15,3 +15,6 @@ None.
 
 #reference
 https://katabatik.ca/fr/histoire-du-charlevoix-maritime
+
+#proposed-tags
+folklore

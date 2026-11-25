@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.vermilionohio.com/gore-orphanage/
+
+#proposed-tags
+folklore

@@ -18,3 +18,6 @@ Bruce Township: Tales and Trails
 
 #reference
 https://saugeentimes.com/archive-awareness-the-devils-elbow-and-its-people/
+
+#proposed-tags
+folklore

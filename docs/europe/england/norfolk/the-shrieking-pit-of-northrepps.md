@@ -18,3 +18,6 @@ None.
 
 #reference
 https://eastofelveden.com/2020/07/07/the-shrieking-pits/
+
+#proposed-tags
+haunting

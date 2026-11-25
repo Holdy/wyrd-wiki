@@ -18,3 +18,6 @@ https://northernearth.co.uk/1683-2/
 
 #coordinates
 57.277012301786776, -2.4455728247932598
+
+#proposed-tags
+haunting

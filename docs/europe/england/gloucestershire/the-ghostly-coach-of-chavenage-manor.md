@@ -18,3 +18,6 @@ Rev. R. W. Huntley, *Chavenage* (1845)
 
 #reference
 https://www.chavenage.com/history.html
+
+#proposed-tags
+haunting

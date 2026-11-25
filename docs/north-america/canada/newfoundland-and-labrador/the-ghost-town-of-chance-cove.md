@@ -18,3 +18,6 @@ Haunted Canada 9 by Joel A. Sutherland (Scholastic Canada).
 
 #reference
 https://bookreadfree.com/118776/2942848
+
+#proposed-tags
+haunting

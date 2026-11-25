@@ -18,3 +18,6 @@ None.
 
 #reference
 https://medium.com/@truenorthunknown/the-haunted-halls-of-mount-allison-university-academia-meets-the-afterlife-c55a1a130658
+
+#proposed-tags
+haunting

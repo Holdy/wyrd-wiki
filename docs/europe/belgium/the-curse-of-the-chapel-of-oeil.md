@@ -18,3 +18,6 @@ Walloon folklore, collected as part of the legends circuit of the Anlier Forest,
 
 #reference
 https://heimweer.be/verhalen/be/verhaal-les-sortileges-de-la-chapelle-doeil.php?lang=en
+
+#proposed-tags
+curse

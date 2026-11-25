@@ -18,3 +18,6 @@ None.
 
 #reference
 http://www.dalejarvis.ca/2017/07/the-moving-mop-and-mystery-lady-of.html
+
+#proposed-tags
+folklore

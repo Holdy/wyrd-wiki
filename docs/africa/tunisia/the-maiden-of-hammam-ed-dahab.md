@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.aljazeera.com/features/2023/10/31/spirittales-tunisias-hammam-maiden
+
+#proposed-tags
+folklore

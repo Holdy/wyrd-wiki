@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.reviewjournal.com/local/local-nevada/the-legend-of-lady-in-red-lives-on-at-tonopahs-mizpah-hotel-1883112/
+
+#proposed-tags
+haunting

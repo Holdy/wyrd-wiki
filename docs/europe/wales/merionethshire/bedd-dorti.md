@@ -18,3 +18,6 @@ https://folklorefinder.uk/legends/bedd-dorti-the-witch-s-grave
 
 #coordinates
 52.923611193558926, -4.028870912190724
+
+#proposed-tags
+curse

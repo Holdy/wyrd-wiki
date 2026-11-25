@@ -13,3 +13,6 @@ Liberty Hall Historic Site is located at 215 Wilkinson Street in Frankfort, Kent
 None.
 #reference
 https://libertyhall.org/more/haunted-history
+
+#proposed-tags
+haunting

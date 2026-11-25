@@ -18,3 +18,6 @@ The sighting occurred on Malindi Street in Stone Town, Zanzibar, Tanzania.
 
 #reference
 https://jessfaraday.com/2018/09/16/ghosts-of-zanzibar/
+
+#proposed-tags
+haunting

@@ -17,3 +17,6 @@ None.
 
 #reference
 https://cincinnatighosts.com/ohio-river-ghost-stories/
+
+#proposed-tags
+haunting

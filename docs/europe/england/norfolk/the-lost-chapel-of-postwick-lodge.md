@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.heritage.norfolk.gov.uk/record-details?MNF17401-Postwick-Lodge&Index=35&RecordCount=205&SessionID=27f18e15-9ee6-477b-9b42-55a7e088cc1b
+
+#proposed-tags
+folklore

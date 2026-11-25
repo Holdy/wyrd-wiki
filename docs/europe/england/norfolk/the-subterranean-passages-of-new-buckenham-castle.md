@@ -18,3 +18,6 @@ Pamela Brooks: 'Norfolk Ghosts & Legends' (Halsgrove, 2008), p.90.
 
 #reference
 https://www.hiddenea.com/norfolkn.htm
+
+#proposed-tags
+folklore

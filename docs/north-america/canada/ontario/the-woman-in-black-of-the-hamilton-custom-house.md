@@ -18,3 +18,6 @@ None.
 
 #reference
 https://ignitenews.mohawkcollege.ca/haunted-hamilton-the-spirits-that-roam-our-city/
+
+#proposed-tags
+haunting

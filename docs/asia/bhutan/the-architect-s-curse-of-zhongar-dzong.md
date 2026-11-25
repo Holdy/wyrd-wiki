@@ -18,3 +18,6 @@ None.
 
 #reference
 https://bestbhutan.com/haunted-bhutan
+
+#proposed-tags
+curse

@@ -14,3 +14,5 @@ Europe/England/Norfolk/King's Lynn
 None.
 #reference
 https://norfolk-tours.co.uk/ghost-stories-of-norfolk/
+#proposed-tags
+witch

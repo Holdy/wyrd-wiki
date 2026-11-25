@@ -18,3 +18,6 @@ Marianne O'Connor, *Haunted Hikes in New Hampshire*.
 
 #reference
 https://www.nhmagazine.com/the-scariest-nh-ghost-story-ever/
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://amyscrypt.com/glamour-and-ghosts-of-the-mackay-mansion/
+
+#proposed-tags
+haunting

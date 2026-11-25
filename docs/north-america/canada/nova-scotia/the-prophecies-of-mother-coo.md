@@ -18,3 +18,6 @@ Aubrey Dorrington’s “History of Stellarton” and Bill Jessome’s “Mariti
 
 #reference
 https://notyourgrandfathersmining.ca/mother-coo
+
+#proposed-tags
+folklore

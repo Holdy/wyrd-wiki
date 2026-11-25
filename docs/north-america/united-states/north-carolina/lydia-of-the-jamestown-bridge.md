@@ -18,3 +18,6 @@ Nancy Roberts, *An Illustrated Guide to Ghosts & Mysterious Occurrences in the O
 
 #reference
 https://www.ncpedia.org/lydia-ghost-jamestown-bridge
+
+#proposed-tags
+haunting

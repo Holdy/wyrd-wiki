@@ -18,3 +18,6 @@ None.
 
 #reference
 https://readtheridge.com/ghost-hunter-maple-ridge/
+
+#proposed-tags
+haunting

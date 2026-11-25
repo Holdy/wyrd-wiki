@@ -18,3 +18,6 @@ Katie Letcher Lyle, *The Man Who Wanted Seven Wives: The Greenbrier Ghost and th
 
 #reference
 https://en.wikipedia.org/wiki/Greenbrier_Ghost
+
+#proposed-tags
+haunting

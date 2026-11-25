@@ -18,3 +18,6 @@ None.
 
 #reference
 https://dnrec.delaware.gov/outdoor-delaware/unveiling-delawares-dark-secrets-exploring-the-haunted-fort-delaware-and-beyond/
+
+#proposed-tags
+haunting

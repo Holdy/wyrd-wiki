@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.historicmysteries.com/archaeology/nan-madol/346/
+
+#proposed-tags
+curse

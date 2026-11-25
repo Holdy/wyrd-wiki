@@ -18,3 +18,6 @@ Heritage Gateway (UID 616367).
 
 #reference
 https://www.hiddenea.com/norfolkw.htm
+
+#proposed-tags
+folklore

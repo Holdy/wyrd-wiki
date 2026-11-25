@@ -18,3 +18,6 @@ Mentioned in historical accounts recorded in *Review of Reviews* and researched 
 
 #reference
 https://dotydocs.theatreinlondon.ca/Archives/ghosts/eldon.htm
+
+#proposed-tags
+haunting

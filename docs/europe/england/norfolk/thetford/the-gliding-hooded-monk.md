@@ -19,3 +19,6 @@ None.
 
 #reference
 https://www.explorenorfolkuk.co.uk/Explore_Norfolk_UK-3-10-2025-newsletter.html
+
+#proposed-tags
+haunting

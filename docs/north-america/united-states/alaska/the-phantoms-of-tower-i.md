@@ -18,3 +18,6 @@ None.
 
 #reference
 https://paranormaltraveler.com/1230/the-captain-cook-hotel-a-haunted-landmark-in-anchorage/
+
+#proposed-tags
+haunting

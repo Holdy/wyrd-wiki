@@ -18,3 +18,6 @@ None.
 
 #reference
 https://wokq.com/tower-hill-ghost-stories-ri/
+
+#proposed-tags
+haunting

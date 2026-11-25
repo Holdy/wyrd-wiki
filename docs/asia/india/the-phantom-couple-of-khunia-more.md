@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.cntraveller.in/story/the-ghosts-you-meet-on-the-road-in-india/
+
+#proposed-tags
+haunting

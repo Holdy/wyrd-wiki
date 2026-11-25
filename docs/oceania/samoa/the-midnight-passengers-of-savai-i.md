@@ -15,3 +15,6 @@ None.
 
 #reference
 https://medium.com/@alirvine_28634/the-spirits-of-samoa-a-collection-of-stories-b6722fcd441f
+
+#proposed-tags
+haunted-road

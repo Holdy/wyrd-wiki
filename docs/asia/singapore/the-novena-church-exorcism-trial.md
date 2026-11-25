@@ -18,3 +18,6 @@ None.
 
 #reference
 https://catholicnews.sg/2009/02/20/court-dismisses-claim-of-exorcism-trauma/
+
+#proposed-tags
+folklore

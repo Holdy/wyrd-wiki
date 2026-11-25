@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.britainexpress.com/counties/norfolk/az/stalham.htm
+
+#proposed-tags
+folklore

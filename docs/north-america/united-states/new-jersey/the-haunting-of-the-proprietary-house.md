@@ -13,3 +13,6 @@ The Proprietary House, located in Perth Amboy, New Jersey.
 None.
 #reference
 https://paranormaltraveler.com/1595/proprietary-house-an-exploration-of-history-and-hauntings/
+
+#proposed-tags
+haunting

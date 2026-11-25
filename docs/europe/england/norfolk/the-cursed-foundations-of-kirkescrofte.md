@@ -18,3 +18,6 @@ Sir William Dugdale: 'Monasticon Anglicanum' (Longman, Hurst, Rees, Orme & Brown
 
 #reference
 https://www.hiddenea.com/norfolkh.htm
+
+#proposed-tags
+curse

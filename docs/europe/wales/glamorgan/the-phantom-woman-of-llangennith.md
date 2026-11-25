@@ -18,3 +18,6 @@ http://news.bbc.co.uk/2/hi/uk_news/wales/1661785.stm
 
 #coordinates
 51.60000474323643, -4.269806014043154
+
+#proposed-tags
+haunting

@@ -20,3 +20,6 @@ Berkeley Castle: its People and Town by Don Mason and the pamphlet "Berkeley Cas
 
 #reference
 https://wvexplorer.com/berkeley-castle-west-virginia-springs/
+
+#proposed-tags
+haunting

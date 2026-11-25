@@ -21,3 +21,6 @@ https://www.hmdb.org/m.asp?m=87008
 
 #coordinates
 44.71478, -75.50380
+
+#proposed-tags
+haunting

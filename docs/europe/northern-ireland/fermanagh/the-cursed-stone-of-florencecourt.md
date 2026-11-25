@@ -18,3 +18,6 @@ https://www.travelextra.ie/haunted-places-in-irelands-county-fermanagh/
 
 #coordinates
 54.23983581862814, -7.73812141557243
+
+#proposed-tags
+curse

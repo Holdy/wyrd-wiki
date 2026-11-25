@@ -14,3 +14,5 @@ Europe/England/Norfolk/Felbrigg
 None.
 #reference
 https://www.mjwayland.com/10-most-haunted-places-in-norfolk/
+#proposed-tags
+haunting

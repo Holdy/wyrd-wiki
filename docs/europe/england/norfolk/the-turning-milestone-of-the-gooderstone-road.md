@@ -18,3 +18,6 @@ Letter in the 'East Anglian Magazine', Vol.8, No.8 (April 1949), p.427.
 
 #reference
 https://www.hiddenea.com/norfolkc.htm
+
+#proposed-tags
+folklore

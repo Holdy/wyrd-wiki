@@ -18,3 +18,6 @@ The submerged island of Teonimenu (now known as Lark Shoal) is located at coordi
 
 #reference
 https://www.abc.net.au/news/2024-05-08/the-long-lost-island-still-visible-from-space/103740538
+
+#proposed-tags
+curse

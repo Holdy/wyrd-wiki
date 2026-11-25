@@ -14,3 +14,5 @@ Europe/England/Norfolk/Wells-next-the-Sea
 None.
 #reference
 https://normaexplores.substack.com/p/three-haunted-places-of-norfolk
+#proposed-tags
+haunting

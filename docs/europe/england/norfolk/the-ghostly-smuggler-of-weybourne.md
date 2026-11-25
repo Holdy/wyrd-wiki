@@ -18,3 +18,6 @@ None.
 
 #reference
 https://historyofnorfolk.com/northnorfolk/john-smythe-ghost/
+
+#proposed-tags
+haunting

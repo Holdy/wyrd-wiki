@@ -12,3 +12,6 @@ Blue Ridge Parkway MP 422.4, Transylvania County
 
 #reference
 https://en.wikipedia.org/wiki/Devil%27s_Courthouse
+
+#proposed-tags
+devil

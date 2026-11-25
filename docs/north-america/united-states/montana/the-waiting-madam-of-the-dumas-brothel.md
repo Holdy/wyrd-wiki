@@ -18,3 +18,6 @@ None.
 
 #reference
 https://southwestmt.com/ghosts/ghost-stories/dumas-brothel-hotel/
+
+#proposed-tags
+haunting

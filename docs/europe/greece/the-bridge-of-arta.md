@@ -15,3 +15,6 @@ None.
 
 #reference
 https://en.wikipedia.org/wiki/Bridge_of_Arta
+
+#proposed-tags
+curse

@@ -18,3 +18,6 @@ https://www.eastlothiancourier.com/news/13563790.on-the-trail-of-ghosts-in-cocke
 
 #coordinates
 55.96956104901749, -2.962006515251814
+
+#proposed-tags
+haunting

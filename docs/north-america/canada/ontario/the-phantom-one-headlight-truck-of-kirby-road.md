@@ -15,3 +15,6 @@ None.
 
 #reference
 https://hauntedkirbyroad.home.blog/
+
+#proposed-tags
+haunting

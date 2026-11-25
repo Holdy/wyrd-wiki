@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.guelphtoday.com/local-news/local-history-al-capone-and-spooky-romance-195833
+
+#proposed-tags
+haunting

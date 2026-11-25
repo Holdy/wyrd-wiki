@@ -18,3 +18,6 @@ https://britishhistories.com/f/238-the-raggedstone-hill-curse
 
 #coordinates
 52.025270435457315, -2.352036729195594
+
+#proposed-tags
+curse

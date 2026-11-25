@@ -15,3 +15,6 @@ None.
 
 #reference
 https://www.exploregeorgina.ca/blog/eerie-encounters-where-find-georginas-spookiest-ghost-stories
+
+#proposed-tags
+haunting

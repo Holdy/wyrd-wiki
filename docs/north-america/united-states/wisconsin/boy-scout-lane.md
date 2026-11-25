@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.wisconsinfrights.com/places/boy-scout-lane/
+
+#proposed-tags
+folklore

@@ -18,3 +18,6 @@ https://revues.mshparisnord.fr/chcp/index.php?id=876&lang=en
 
 #coordinates
 19.892094087568466, 102.13566785180721
+
+#proposed-tags
+curse

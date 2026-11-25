@@ -18,3 +18,6 @@ None.
 
 #reference
 https://en.wikisource.org/wiki/The_Folk-Lore_Journal/Volume_7/Some_Folklore_of_Trees,_Animals,_and_River-fishing_from_the_N.E._of_Scotland
+
+#proposed-tags
+curse

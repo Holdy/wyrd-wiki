@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.norfolkfolkloresociety.co.uk/post/the-glowing-warriors-of-hellington
+
+#proposed-tags
+haunting

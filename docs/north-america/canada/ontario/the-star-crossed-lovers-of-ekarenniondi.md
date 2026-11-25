@@ -15,3 +15,6 @@ Hind, Andrew, and Maria da Silva. "Ontario, Canada’s Haunted Cliff of Ekarenni
 
 #reference
 https://mysteriesofcanada.com/ontario/ghostly-tales-of-the-scenic-caves-nature-preserve/
+
+#proposed-tags
+folklore

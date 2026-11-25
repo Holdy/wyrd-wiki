@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.legendsofamerica.com/nv-goldfieldhotel/
+
+#proposed-tags
+haunting

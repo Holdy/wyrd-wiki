@@ -18,3 +18,6 @@ Lanark County Chronicle: Double-Back to the Third Line by Arlene Stafford-Wilson
 
 #reference
 https://arlenestaffordwilson.wordpress.com/2025/10/25/perths-haunted-hospital/
+
+#proposed-tags
+haunting

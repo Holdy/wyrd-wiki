@@ -18,3 +18,6 @@ None.
 
 #reference
 https://en.wikipedia.org/wiki/Legends_of_Myrtles_Plantation
+
+#proposed-tags
+haunting

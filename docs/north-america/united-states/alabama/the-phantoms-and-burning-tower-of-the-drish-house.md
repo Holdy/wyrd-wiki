@@ -18,3 +18,6 @@ Kathryn Tucker Windham, 13 Alabama Ghosts and Jeffrey.
 
 #reference
 https://visittuscaloosa.com/blog/the-history-and-hauntings-of-tuscaloosas-drish-house/
+
+#proposed-tags
+haunting

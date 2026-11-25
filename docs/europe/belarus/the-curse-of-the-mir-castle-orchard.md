@@ -15,3 +15,6 @@ None.
 
 #reference
 https://reveal.world/ru/story/belarus-istoricheskie-goroda-i-poselki-mir-v2-5117/each-guest-of-the-castle-is-told-legends-about-the-local-ghosts-among-them-is-th
+
+#proposed-tags
+curse

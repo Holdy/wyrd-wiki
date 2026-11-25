@@ -20,3 +20,6 @@ None.
 
 #reference
 https://www.legendsofamerica.com/nm-stjameshotel/
+
+#proposed-tags
+haunting

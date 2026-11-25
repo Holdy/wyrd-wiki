@@ -18,3 +18,6 @@ Originally published anonymously in *The Argosy* (December 1893), and reprinted 
 
 #reference
 https://vaultofevil.proboards.com/thread/8717/simon-stern-valancourt-victorian-ghost
+
+#proposed-tags
+haunting

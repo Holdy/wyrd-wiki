@@ -15,3 +15,6 @@ Ontario Heritage Trust property files and Tourism Oxford historical records.
 
 #reference
 https://www.historicplaces.ca/en/rep-reg/place-lieu.aspx?id=18001
+
+#proposed-tags
+haunting

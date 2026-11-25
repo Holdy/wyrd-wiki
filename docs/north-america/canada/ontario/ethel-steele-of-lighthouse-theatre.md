@@ -18,3 +18,6 @@ Port Dover Maple Leaf (article by Jacob Fehr, published October 30, 2024).
 
 #reference
 https://lighthousetheatre.com/ghastly-ghostly-goings-on-around-town-port-dover-maple-leaf/
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ Collected in regional folklore traditions and discussed by folklorist Daniel Per
 
 #reference
 https://www.cbc.ca/news/canada/newfoundland-labrador/andie-bulman-local-legends-urban-myths-nl-1.5757261
+
+#proposed-tags
+haunted-road

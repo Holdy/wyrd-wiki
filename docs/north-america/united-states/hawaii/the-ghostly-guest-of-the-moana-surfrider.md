@@ -13,3 +13,6 @@ The Moana Surfrider Hotel at 2365 Kalakaua Avenue in Waikiki, Honolulu, Oahu, Ha
 None.
 #reference
 https://honoluluhaunts.com/the-haunted-moana-surfrider/
+
+#proposed-tags
+haunting

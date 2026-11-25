@@ -18,3 +18,6 @@ Alan Brown, *Haunted Places in the American South*.
 
 #reference
 https://encyclopediaofarkansas.net/entries/gurdon-light-1198/
+
+#proposed-tags
+folklore

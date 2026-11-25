@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.norfolkfolkloresociety.co.uk/post/the-norfolk-legend-of-jack-valentine
+
+#proposed-tags
+folklore

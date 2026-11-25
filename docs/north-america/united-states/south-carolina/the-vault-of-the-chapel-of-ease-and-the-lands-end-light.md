@@ -18,3 +18,6 @@ None.
 
 #reference
 https://southcarolinalowcountry.com/lowcountry-ghost-stories/
+
+#proposed-tags
+haunting

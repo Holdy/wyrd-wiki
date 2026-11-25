@@ -18,3 +18,6 @@ None.
 
 #reference
 http://www.visitvenezia.eu/en/venetianity/discover-venice/ca-dario-and-its-mysteries-the-stories-of-a-cursed-building
+
+#proposed-tags
+curse

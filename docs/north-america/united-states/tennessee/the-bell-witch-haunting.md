@@ -18,3 +18,6 @@ An Authenticated History of the Famous Bell Witch by Martin V. Ingram (1894).
 
 #reference
 https://en.wikipedia.org/wiki/Bell_Witch
+
+#proposed-tags
+witch

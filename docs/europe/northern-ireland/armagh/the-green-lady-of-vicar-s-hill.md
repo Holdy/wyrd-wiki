@@ -20,3 +20,6 @@ https://spiritedisle.ie/explore/listing/vicars-hill-armagh/
 
 #coordinates
 54.34786318749012, -6.657006410576469
+
+#proposed-tags
+haunting

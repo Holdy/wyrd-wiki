@@ -21,3 +21,6 @@ https://bydbach.hcommons.org/curses-and-blessings-at-the-holy-wells-of-anglesey/
 
 #tags
 #approx
+
+#proposed-tags
+curse

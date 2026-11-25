@@ -20,3 +20,6 @@ The Eastern Daily Press (January–February 1937 reports, later featured in Weir
 
 #reference
 https://www.edp24.co.uk/news/20792398.weird-norfolk-curious-case-haunted-council-house-tharston/
+
+#proposed-tags
+haunting

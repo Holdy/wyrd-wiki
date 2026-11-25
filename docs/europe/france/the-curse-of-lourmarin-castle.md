@@ -18,3 +18,6 @@ Sophie Bergaglio and research published in the Bulletin archéologique de Proven
 
 #reference
 https://luberon.fr/communes/lourmarin/actu+la-malediction-du-chateau-de-lourmarin+219.html
+
+#proposed-tags
+curse

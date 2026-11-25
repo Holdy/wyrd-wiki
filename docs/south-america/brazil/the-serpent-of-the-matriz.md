@@ -18,3 +18,6 @@ None.
 
 #reference
 http://silnunesprof.blogspot.com/2009/11/lenda-da-serpente.html
+
+#proposed-tags
+curse

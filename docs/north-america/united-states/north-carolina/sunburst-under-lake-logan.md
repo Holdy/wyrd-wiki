@@ -12,3 +12,6 @@ West Fork Pigeon River, NC 215, Haywood County
 
 #reference
 https://www.dncr.nc.gov/blog/2024/01/23/sunburst-p-92
+
+#proposed-tags
+sunken-settlement

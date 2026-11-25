@@ -15,3 +15,6 @@ None.
 
 #reference
 https://dailytrust.com/ikoka-a-benin-community-under-300-year-old-curse/
+
+#proposed-tags
+curse

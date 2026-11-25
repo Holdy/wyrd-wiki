@@ -18,3 +18,6 @@ W.B. Gerish, *Norfolk Folklore Notes* (1892); M. Manning, *Taking the Waters in 
 
 #reference
 https://www.thenorthernantiquarian.org/tag/fincham/
+
+#proposed-tags
+folklore

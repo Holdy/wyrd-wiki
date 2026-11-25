@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.hiddenea.com/norfolke.htm
+
+#proposed-tags
+folklore

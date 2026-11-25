@@ -15,3 +15,6 @@ Héctor Gaitán, Leyendas de Guatemala.
 
 #reference
 https://www.guatemala.com/aprende/cultura-guatemalteca/leyendas/leyenda-de-el-carruaje-de-la-muerte-en-guatemala
+
+#proposed-tags
+curse

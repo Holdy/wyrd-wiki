@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.norfolkfolkloresociety.co.uk/post/the-sheringham-mermaid
+
+#proposed-tags
+merfolk

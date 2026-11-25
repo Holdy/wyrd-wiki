@@ -18,3 +18,6 @@ The coastal community of Cartwright, situated on Sandwich Bay in southeastern La
 
 #reference
 http://www.dalejarvis.ca/2007/01/whistling-ghost.html
+
+#proposed-tags
+haunting

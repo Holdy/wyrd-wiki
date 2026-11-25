@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.edp24.co.uk/things-to-do/20626076.brave-enough-help-hunt-paranormal-former-raf-airbase/
+
+#proposed-tags
+haunting

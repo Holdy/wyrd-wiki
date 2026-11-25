@@ -18,3 +18,6 @@ J. Prott, Die Jungfrau vom Johannisberg. In: Sagenschatz des Luxemburger Landes,
 
 #reference
 https://today.rtl.lu/luxembourg-insider/history/will-you-free-dudelanges-doomed-maiden-from-her-century-old-curse-1382195
+
+#proposed-tags
+curse

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://downhomelife.com/paranormal-encounter-mystery-light-scares-fishermen/
+
+#proposed-tags
+haunting

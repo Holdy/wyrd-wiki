@@ -18,3 +18,6 @@ Town of Renews/Cappahayden Regular Council Meeting documentation and the Heritag
 
 #reference
 https://www.historicplaces.ca/en/rep-reg/place-lieu.aspx?id=4435
+
+#proposed-tags
+devil

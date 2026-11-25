@@ -14,3 +14,5 @@ Europe/England/Norfolk/King's Lynn
 None.
 #reference
 https://www.edp24.co.uk/news/20641922.read-dare-nine-norfolks-spookiest-stories/
+#proposed-tags
+devil

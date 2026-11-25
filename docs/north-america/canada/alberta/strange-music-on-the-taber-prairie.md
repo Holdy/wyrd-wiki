@@ -18,3 +18,6 @@ Maxine Sutherland (Taber folklore collection).
 
 #reference
 http://ghostsofsouthernalberta.blogspot.com/2012/08/strange-music-taber-ghost-story.html
+
+#proposed-tags
+haunting

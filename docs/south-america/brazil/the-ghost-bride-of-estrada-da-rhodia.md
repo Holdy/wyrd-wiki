@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.acidadeon.com/campinas/lazer-e-cultura/o-que-te-assombra/lenda-noiva-fantasma-aterroriza-motoristas-na-estrada-da-rhodia/
+
+#proposed-tags
+haunting

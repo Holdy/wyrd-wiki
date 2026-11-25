@@ -18,3 +18,6 @@ Jan Kubary, "Die Religion der Palauer" (1888); Karl Semper, *The Palau Islands i
 
 #reference
 https://www.friendsoftobi.org/tobithenandnow/ifiridoitch/hezelanddobbins1996.htm
+
+#proposed-tags
+folklore

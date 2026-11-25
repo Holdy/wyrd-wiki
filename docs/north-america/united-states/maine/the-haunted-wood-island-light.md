@@ -18,3 +18,6 @@ None.
 
 #reference
 https://downeast.com/history/maine-ghost-stories/
+
+#proposed-tags
+haunting

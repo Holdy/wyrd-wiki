@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.thegrove.rocks/haunted-af-george-the-ghost-other-local-legends/
+
+#proposed-tags
+haunting

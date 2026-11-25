@@ -20,3 +20,6 @@ None.
 
 #reference
 https://www.atlasobscura.com/articles/kays-cross-utah-legend-truth
+
+#proposed-tags
+folklore

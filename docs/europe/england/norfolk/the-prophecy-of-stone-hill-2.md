@@ -18,3 +18,6 @@ Stone Hill (TG277143 area) in Rackheath, Norfolk.
 
 #reference
 https://www.hiddenea.com/norfolkh.htm
+
+#proposed-tags
+folklore

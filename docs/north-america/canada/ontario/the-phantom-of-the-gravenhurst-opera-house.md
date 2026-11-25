@@ -18,3 +18,6 @@ Andrew Hind, *Muskoka’s Most Haunted*
 
 #reference
 https://barrie360.com/haunted-simcoe-gravenhurst-opera-house/
+
+#proposed-tags
+haunting

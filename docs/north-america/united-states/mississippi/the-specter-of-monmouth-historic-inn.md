@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.atlantamagazine.com/southbound-articles/spotlight-monmouth-historic-inn/
+
+#proposed-tags
+haunting

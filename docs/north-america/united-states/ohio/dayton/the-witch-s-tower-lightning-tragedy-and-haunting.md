@@ -14,3 +14,5 @@ North America/United States/Ohio/Dayton
 None.
 #reference
 https://www.columbusnavigator.com/urban-legends-ohio/
+#proposed-tags
+haunting

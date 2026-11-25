@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.thegryphon.co.uk/2021/09/24/the-mad-trucker-of-route-666-phantom-serial-killer-or-myth/
+
+#proposed-tags
+haunting

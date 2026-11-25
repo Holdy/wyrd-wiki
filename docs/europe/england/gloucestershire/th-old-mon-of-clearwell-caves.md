@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.higgypop.com/hauntings/clearwell-caves/
+
+#proposed-tags
+haunting

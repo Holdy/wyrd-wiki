@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.wmta.org/articles/post/is-felt-mansion-haunted-inside-the-ghost-stories-of-west-michigans-most-storied-estate/
+
+#proposed-tags
+haunting

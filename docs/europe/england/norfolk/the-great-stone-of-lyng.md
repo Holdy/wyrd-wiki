@@ -18,3 +18,6 @@ A March 13, 1939 newspaper article detailing accounts given by Reverend E. C. We
 
 #reference
 https://www.norfolkfolkloresociety.co.uk/post/the-great-stone-of-lyng
+
+#proposed-tags
+haunting

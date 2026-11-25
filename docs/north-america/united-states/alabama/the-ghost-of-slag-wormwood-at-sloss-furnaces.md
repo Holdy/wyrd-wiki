@@ -18,3 +18,6 @@ Kathryn Tucker Windham, "The Ghost in the Sloss Furnaces".
 
 #reference
 https://www.hauntedrooms.com/alabama/birmingham/haunted-places/sloss-furnaces
+
+#proposed-tags
+haunting

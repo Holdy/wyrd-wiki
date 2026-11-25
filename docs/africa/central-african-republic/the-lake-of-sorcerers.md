@@ -18,3 +18,6 @@ Culture and Customs of the Central African Republic by Jacqueline Woodfork (pp. 
 
 #reference
 https://myvirtualworldtrip.com/2022/08/29/a-legend-from-the-central-african-republic-the-lake-of-sorcerers/
+
+#proposed-tags
+witch

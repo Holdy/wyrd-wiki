@@ -18,3 +18,6 @@ None.
 
 #reference
 https://blackhillsvisitor.com/stay-and-eat/ghosts-of-the-hotel-alex-johnson/
+
+#proposed-tags
+haunting

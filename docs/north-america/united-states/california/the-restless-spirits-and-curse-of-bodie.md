@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.legendsofamerica.com/ca-bodie/
+
+#proposed-tags
+curse

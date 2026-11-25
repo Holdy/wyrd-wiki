@@ -18,3 +18,6 @@ Bismarck Tribune; State Historical Society of North Dakota records; Dakota Dateb
 
 #reference
 https://news.prairiepublic.org/podcast/dakota-datebook-archives-month/2022-10-31/stack-monster
+
+#proposed-tags
+haunting

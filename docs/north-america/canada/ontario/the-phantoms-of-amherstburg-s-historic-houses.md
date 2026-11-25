@@ -15,3 +15,6 @@ Tourism Windsor Essex Pelee Island CROSSROADS Historical Guide
 
 #reference
 https://www.visitwindsoressex.com/blog/5-ghost-stories/
+
+#proposed-tags
+haunting

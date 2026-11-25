@@ -18,3 +18,6 @@ John Harden, Tar Heel Ghosts (1954).
 
 #reference
 https://www.ncpedia.org/maco-light
+
+#proposed-tags
+haunting

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://en.wikipedia.org/wiki/Qara_Prison
+
+#proposed-tags
+curse

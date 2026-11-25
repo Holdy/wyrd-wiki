@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.intermountainhistories.org/items/show/366
+
+#proposed-tags
+folklore

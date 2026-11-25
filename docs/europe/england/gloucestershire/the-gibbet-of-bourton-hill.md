@@ -18,3 +18,6 @@ A History of the County of Gloucester: Volume 6, edited by C.R. Elrington.
 
 #reference
 https://www.british-history.ac.uk/vch/glos/vol6/pp197-206
+
+#proposed-tags
+folklore

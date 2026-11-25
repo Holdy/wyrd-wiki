@@ -18,3 +18,6 @@ https://www.lateja.cr/nacional/por-que-nunca-se-terminaron-las-ruinas-de-cartago
 
 #coordinates
 9.864212041119316, -83.91984113692128
+
+#proposed-tags
+curse

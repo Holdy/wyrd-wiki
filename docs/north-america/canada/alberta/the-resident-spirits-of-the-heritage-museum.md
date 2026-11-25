@@ -18,3 +18,6 @@ Wetaskiwin's Lost and Forgotten by Kevin Saucier.
 
 #reference
 https://www.wetaskiwintimes.com/news/local-news/wetaskiwin-a-paranormal-hot-spot
+
+#proposed-tags
+haunting

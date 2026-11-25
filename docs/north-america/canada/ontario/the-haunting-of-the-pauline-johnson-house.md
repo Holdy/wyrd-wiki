@@ -15,3 +15,6 @@ None.
 
 #reference
 https://thesputnik.ca/a-haunting-or-two-in-brantford/
+
+#proposed-tags
+haunting

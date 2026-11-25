@@ -15,3 +15,6 @@ Terry Boyle, Hidden Ontario: Secrets from Ontario’s Past.
 
 #reference
 https://www.theparanormalseekers.ca/station-gallery---whitby-ont.html
+
+#proposed-tags
+haunting

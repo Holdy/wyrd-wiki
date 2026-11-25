@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.staugustinelighthouse.org/2020/03/02/ghost-stories-the-pittee-girls/
+
+#proposed-tags
+haunting

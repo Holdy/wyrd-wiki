@@ -18,3 +18,6 @@ W. B. Gerish, *Norfolk Folklore* (unpublished manuscript, 1892).
 
 #reference
 https://www.hiddenea.com/norfolkm.htm
+
+#proposed-tags
+folklore

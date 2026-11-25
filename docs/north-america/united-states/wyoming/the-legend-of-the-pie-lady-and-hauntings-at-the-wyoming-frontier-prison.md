@@ -18,3 +18,6 @@ None.
 
 #reference
 https://cowboystatedaily.com/2021/10/20/way-back-wednesday-gives-you-a-glimpse-inside-the-history-of-wyomings-historical-frontier-prison/
+
+#proposed-tags
+haunting

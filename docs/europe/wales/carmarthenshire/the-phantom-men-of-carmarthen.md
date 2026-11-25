@@ -21,3 +21,6 @@ https://hauntedhosts.com/haunted-places/wales/location/3093-phantom-men-of-carma
 
 #tags
 #approx
+
+#proposed-tags
+haunting

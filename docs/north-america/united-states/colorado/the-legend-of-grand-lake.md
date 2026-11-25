@@ -18,3 +18,6 @@ Joseph L. Wescott and Fred H. Quincy (pamphlet published January 26, 1926, repri
 
 #reference
 https://grandlakehistory.org/grand-lake-history/historic-events/the-legend-of-grand-lake/
+
+#proposed-tags
+haunting

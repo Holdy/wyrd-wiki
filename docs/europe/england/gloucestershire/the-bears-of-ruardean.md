@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.bbc.co.uk/gloucestershire/weirdwest/2004/11/bear.shtml
+
+#proposed-tags
+folklore

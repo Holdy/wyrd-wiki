@@ -18,3 +18,6 @@ None.
 
 #reference
 https://greshamchurchfriends.org.uk/about-the-village/notable-people-of-gresham/
+
+#proposed-tags
+folklore

@@ -18,3 +18,6 @@ https://www.bbc.co.uk/wiltshire/content/articles/2006/09/22/curse_feature.shtml
 
 #coordinates
 51.03411130266721, -1.785349648713055
+
+#proposed-tags
+curse

@@ -18,3 +18,6 @@ None.
 
 #reference
 https://visitbristol.co.uk/blog/post/most-haunted-places-in-bristol/
+
+#proposed-tags
+haunting

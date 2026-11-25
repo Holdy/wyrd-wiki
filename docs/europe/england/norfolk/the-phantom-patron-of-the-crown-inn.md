@@ -18,3 +18,6 @@ None.
 
 #reference
 https://thecrowninn-pulham.co.uk/history
+
+#proposed-tags
+haunting

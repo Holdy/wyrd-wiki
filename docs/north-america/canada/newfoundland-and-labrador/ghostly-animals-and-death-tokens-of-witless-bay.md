@@ -18,3 +18,6 @@ Witless Bay: Exploring A Cultural Landscape / Memorial University of Newfoundlan
 
 #reference
 https://www.ichblog.ca/2017/04/collective-memories-monday-fairy-lore.html?m=0
+
+#proposed-tags
+haunting

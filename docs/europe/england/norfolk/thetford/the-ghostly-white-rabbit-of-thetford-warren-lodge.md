@@ -14,3 +14,5 @@ Europe/England/Norfolk/Thetford
 None.
 #reference
 https://www.edp24.co.uk/news/20641922.read-dare-nine-norfolks-spookiest-stories/
+#proposed-tags
+haunting

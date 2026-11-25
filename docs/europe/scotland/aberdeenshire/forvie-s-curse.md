@@ -18,3 +18,6 @@ https://www.themodernantiquarian.com/post/77051/folklore/forvie-kerb-cairns
 
 #coordinates
 57.33008527157089, -1.967205548060946
+
+#proposed-tags
+curse

@@ -18,3 +18,6 @@ https://en.wikipedia.org/wiki/Moll_Dyer
 
 #coordinates
 38.28833491006995, -76.63415101592878
+
+#proposed-tags
+curse

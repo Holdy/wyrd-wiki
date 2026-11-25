@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.nationalgeographic.com/culture/article/160128-zanzibar-herbalist-jinni-exorcist
+
+#proposed-tags
+possession

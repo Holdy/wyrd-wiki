@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.brantfordexpositor.ca/news/ghost-hunters-of-the-grand-river-kick-off-season-2/
+
+#proposed-tags
+haunting

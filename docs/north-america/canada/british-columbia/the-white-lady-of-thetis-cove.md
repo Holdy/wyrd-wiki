@@ -18,3 +18,6 @@ Shanon Sinn, *The Haunting of Vancouver Island: Supernatural Encounters with the
 
 #reference
 https://mysteriesofcanada.com/bc/the-lady-in-white-a-canadian-ghost-story/
+
+#proposed-tags
+folklore

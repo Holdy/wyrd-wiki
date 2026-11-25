@@ -18,3 +18,6 @@ Mohamed Gibril Sesay (published in 2011).
 
 #reference
 http://www.sewa.news/2023/05/freetown-loses-its-iconic-landmark.html
+
+#proposed-tags
+curse

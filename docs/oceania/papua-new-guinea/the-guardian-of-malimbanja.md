@@ -15,3 +15,6 @@ None.
 
 #reference
 https://godsandmonsters.info/masalai/
+
+#proposed-tags
+curse

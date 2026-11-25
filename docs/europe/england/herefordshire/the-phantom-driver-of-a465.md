@@ -18,3 +18,6 @@ http://news.bbc.co.uk/2/hi/uk_news/england/2360815.stm
 
 #coordinates
 52.14419033869663, -2.5550937549657595
+
+#proposed-tags
+haunting

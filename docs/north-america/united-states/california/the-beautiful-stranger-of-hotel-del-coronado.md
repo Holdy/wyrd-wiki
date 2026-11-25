@@ -18,3 +18,6 @@ Christine Donovan, *Beautiful Stranger: The Ghost of Kate Morgan and the Hotel d
 
 #reference
 https://www.hoteldel.com/press/haunted-hotel-del-coronado/
+
+#proposed-tags
+haunting

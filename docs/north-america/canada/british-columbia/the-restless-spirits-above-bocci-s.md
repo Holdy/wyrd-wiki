@@ -18,3 +18,6 @@ Researched and recorded by Brennan Storr in the Revelstoke Current.
 
 #reference
 https://legacy.revelstokecurrent.com/2013/10/a-season-for-fear-true-revelstoke-ghost-stories/
+
+#proposed-tags
+haunting

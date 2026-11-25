@@ -18,3 +18,6 @@ McCarthy, Michael. *History of St. Mary's 1597-1949* (Winner of the 1971 Newfoun
 
 #reference
 http://ngb.chebucto.org/Articles/history-st-marys-psm.shtml
+
+#proposed-tags
+haunting

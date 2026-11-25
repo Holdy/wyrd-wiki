@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.legendsofamerica.com/il-rialtotheatreghost/
+
+#proposed-tags
+haunting

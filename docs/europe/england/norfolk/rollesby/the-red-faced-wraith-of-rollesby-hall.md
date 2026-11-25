@@ -19,3 +19,6 @@ Walter Rye, The Recreations of a Norfolk Antiquary
 
 #reference
 https://www.edp24.co.uk/news/20755743.weird-norfolk-red-faced-ghoul-rollesby---victim-murderer/
+
+#proposed-tags
+folklore

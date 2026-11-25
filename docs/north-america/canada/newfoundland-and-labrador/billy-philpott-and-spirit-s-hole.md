@@ -18,3 +18,6 @@ The Treasury of Newfoundland Stories (Maple Leaf Mills Limited, 1961).
 
 #reference
 https://www.ticklecove.ca/folklore
+
+#proposed-tags
+haunting

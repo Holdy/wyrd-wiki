@@ -18,3 +18,6 @@ None.
 
 #reference
 http://www.heritage.norfolk.gov.uk/record-details?MNF12401-Legend-of-a-second-church-in-Dilham&Index=7&RecordCount=63&SessionID=26316ab8-dd54-450a-bc00-324c34fde0af
+
+#proposed-tags
+folklore

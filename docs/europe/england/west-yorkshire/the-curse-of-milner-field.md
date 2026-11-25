@@ -18,3 +18,6 @@ https://www.yorkshirepost.co.uk/whats-on/arts-and-entertainment/the-tragic-tale-
 
 #coordinates
 53.84558599205925, -1.8162252392207492
+
+#proposed-tags
+curse

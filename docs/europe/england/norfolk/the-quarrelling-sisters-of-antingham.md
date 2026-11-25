@@ -18,3 +18,6 @@ Bryant (recorded around 1900); referenced in parish and architectural histories.
 
 #reference
 https://www.achurchnearyou.com/church/7954/page/51637/view/
+
+#proposed-tags
+folklore

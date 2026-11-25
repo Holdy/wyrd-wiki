@@ -18,3 +18,6 @@ None.
 
 #reference
 https://ancestralfindings.com/american-folklore-oklahoma/
+
+#proposed-tags
+folklore

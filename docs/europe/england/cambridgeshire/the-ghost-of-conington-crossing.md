@@ -20,3 +20,6 @@ https://www.cambridge-news.co.uk/news/history/cambridgeshires-crossing-of-death-
 
 #coordinates
 52.46107549565641, -0.23120057395727794
+
+#proposed-tags
+haunting

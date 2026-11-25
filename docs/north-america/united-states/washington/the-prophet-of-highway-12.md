@@ -18,3 +18,6 @@ None.
 
 #reference
 https://davemillersadventures.com/2022/12/20/hitchhiker-ghost-of-mount-st-helens-castle-rock-washington/
+
+#proposed-tags
+haunted-road

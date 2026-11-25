@@ -18,3 +18,6 @@ The 1975 book _The House of Blue Lights_ by Kay J. Miclot.
 
 #reference
 https://historicindianapolis.com/the-house-of-blue-lights/
+
+#proposed-tags
+folklore

@@ -15,3 +15,6 @@ Myths of the Kyrgyz in the Early 20th Century
 
 #reference
 https://open.kg/en/about-kyrgyzstan/culture/myths-and-legends/35158-mify-kyrgyzov-nachala-xx-veka-o-albarsty.html
+
+#proposed-tags
+folklore

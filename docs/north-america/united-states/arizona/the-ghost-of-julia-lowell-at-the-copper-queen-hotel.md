@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.atlasobscura.com/places/copper-queen-hotel-arizona
+
+#proposed-tags
+haunting

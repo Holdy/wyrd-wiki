@@ -18,3 +18,6 @@ None.
 
 #reference
 https://alberta48.ca/haunted-alberta/
+
+#proposed-tags
+haunting

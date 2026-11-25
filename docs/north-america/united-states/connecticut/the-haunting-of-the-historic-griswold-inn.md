@@ -18,3 +18,6 @@ None.
 
 #reference
 https://shoreline-connecticut.com/blog/most-haunted-locations-ghost-stories-legends
+
+#proposed-tags
+haunting

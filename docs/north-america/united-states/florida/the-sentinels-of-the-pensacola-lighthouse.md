@@ -18,3 +18,6 @@ None.
 
 #reference
 https://www.exploresouthernhistory.com/pensacolalighthouse.html
+
+#proposed-tags
+folklore

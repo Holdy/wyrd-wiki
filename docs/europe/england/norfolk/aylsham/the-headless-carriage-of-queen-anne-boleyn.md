@@ -19,3 +19,6 @@ None.
 
 #reference
 https://www.theshoebox.org.uk/the-shoebox-experiences/the-macabre-ghosts-and-legends-of-east-anglia/
+
+#proposed-tags
+haunting

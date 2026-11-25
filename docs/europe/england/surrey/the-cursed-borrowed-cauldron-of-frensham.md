@@ -18,3 +18,6 @@ https://www.davidcastleton.net/cauldron-frensham-church-mother-ludlams-cave/
 
 #coordinates
 51.16597152198063, -0.7972376744417838
+
+#proposed-tags
+curse

@@ -18,3 +18,6 @@ W. G. Clarke: 'In Breckland Wilds' (Robert Scott, 1925); oral tradition and info
 
 #reference
 https://www.hiddenea.com/norfolkm.htm
+
+#proposed-tags
+folklore
