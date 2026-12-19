@@ -324,14 +324,16 @@ function exportLine(title: string, url: string, sections: Record<string, string>
 // a jump to the story's pin on the Untamed Earth map under it. Coordinates are #coordinates, falling
 // back to #proposed-coordinates (where the story is meant to sit, so the map still centres on it even
 // if no pin opens). The source link is #reference (only http/https), named by its domain.
-// rsc/js/site.js reads these back (readPage) when it redraws the page.
+// rsc/js/site.js reads these back (readPage) when it redraws the page, and the source line's
+// wording lives there (SOURCE_BEFORE), so it can be changed in that one file with no regeneration;
+// the wording here is the no-JavaScript fallback, kept in step.
 function storyLinks(sections: Record<string, string>): string {
   const lines: string[] = [];
   const reference = (sections["reference"] ?? "").trim().split(/\s+/)[0];
   if (/^https?:\/\//.test(reference)) {
     let host = "";
     try { host = new URL(reference).hostname.replace(/^www\./, ""); } catch { /* not a usable link */ }
-    if (host) lines.push(`          <p class="hint">Source: This story was sourced from <a href="${htmlEscape(reference)}">${htmlEscape(host)}</a></p>`);
+    if (host) lines.push(`          <p class="hint">Source: Read the full story at <a href="${htmlEscape(reference)}">${htmlEscape(host)}</a></p>`);
   }
   for (const name of ["coordinates", "proposed-coordinates"]) {
     const m = (sections[name] ?? "").trim().match(/^(-?\d+(?:\.\d+)?)\s*,\s*(-?\d+(?:\.\d+)?)$/);

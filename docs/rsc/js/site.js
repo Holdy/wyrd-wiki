@@ -57,7 +57,12 @@
       state.message = title;
     } else if (page === "story") {
       // the map jump and source credit at the foot of the page (storyLinks in tools/import-stories.ts):
-      // each is a paragraph holding one link, with any text before and after it kept as it stands
+      // each is a paragraph holding one link, with any text before and after it kept as it stands,
+      // except the source line: its wording lives here, in this one file, so changing the sentence
+      // is a one-file change that takes effect on every page when it is redrawn, with no
+      // regeneration. (The generated HTML carries the same wording for readers without JavaScript;
+      // the generator is kept in step, but need not be rerun for a wording change.)
+      var SOURCE_BEFORE = "Source: Read the full story at ";
       var footnotes = [].map.call(view.querySelectorAll(".story-links p"), function (p) {
         var a = p.querySelector("a");
         if (!a) return null;
@@ -67,6 +72,7 @@
           else if (seen) after += n.textContent;
           else before += n.textContent;
         });
+        if (/^\s*Source:/.test(before)) before = SOURCE_BEFORE;
         return { before: before, text: a.textContent, href: a.getAttribute("href"), after: after };
       }).filter(Boolean);
       state.story = {
