@@ -270,7 +270,10 @@ function page(o: { title: string; description: string; url: string; crumbs: Link
   <title>${htmlEscape(o.title)}</title>
   <meta name="description" content="${htmlEscape(o.description)}">
 ${o.noindex ? `  <meta name="robots" content="noindex">` : `  <link rel="canonical" href="${htmlEscape(SITE + o.url)}">`}
-${o.script ? `  <script>\n    ${o.script}\n  </script>\n` : ""}  <link rel="stylesheet" href="/rsc/site.css">
+${o.script ? `  <script>\n    ${o.script}\n  </script>\n` : ""}  <link rel="icon" href="/favicon.ico" sizes="48x48">
+  <link rel="icon" href="/favicon.png" type="image/png">
+  <link rel="apple-touch-icon" href="/apple-touch-icon.png">
+  <link rel="stylesheet" href="/rsc/site.css">
 </head>
 <body>
   <script src="/rsc/js/bootstrap.js"></script>
