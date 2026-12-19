@@ -147,6 +147,9 @@ aside ul.realms { margin: 0; }
   font-style: italic;
   color: var(--ink-faded);
 }
+/* the map jump and source credit at the foot of a story */
+.story-links { margin-top: 1.6em; }
+.story-links p { margin: 0.3em 0; }
 
 main { min-width: 0; }
 
