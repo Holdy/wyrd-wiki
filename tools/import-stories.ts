@@ -320,6 +320,29 @@ function exportLine(title: string, url: string, sections: Record<string, string>
   return { tag: tags[0], line: `${m[1]}, ${m[2]} ${title} ${link} ${summary} ${tags.map((t) => `#${t}`).join(" ")}` };
 }
 
+// The foot of a story page, after the story: credit for the source the story was found in first, then
+// a jump to the story's pin on the Untamed Earth map under it. Coordinates are #coordinates, falling
+// back to #proposed-coordinates (where the story is meant to sit, so the map still centres on it even
+// if no pin opens). The source link is #reference (only http/https), named by its domain.
+// rsc/js/site.js reads these back (readPage) when it redraws the page.
+function storyLinks(sections: Record<string, string>): string {
+  const lines: string[] = [];
+  const reference = (sections["reference"] ?? "").trim().split(/\s+/)[0];
+  if (/^https?:\/\//.test(reference)) {
+    let host = "";
+    try { host = new URL(reference).hostname.replace(/^www\./, ""); } catch { /* not a usable link */ }
+    if (host) lines.push(`          <p class="hint">Source: This story was sourced from <a href="${htmlEscape(reference)}">${htmlEscape(host)}</a></p>`);
+  }
+  for (const name of ["coordinates", "proposed-coordinates"]) {
+    const m = (sections[name] ?? "").trim().match(/^(-?\d+(?:\.\d+)?)\s*,\s*(-?\d+(?:\.\d+)?)$/);
+    if (m && Math.abs(+m[1]) <= 90 && Math.abs(+m[2]) <= 180) {
+      lines.push(`          <p class="hint"><a href="https://untamed.earth/?l=${m[1]},${m[2]}&amp;z=14&amp;open">See this story on the Untamed Earth map</a></p>`);
+      break;
+    }
+  }
+  return lines.length ? ["        <div class=\"story-links\">", ...lines, "        </div>"].join("\n") : "";
+}
+
 function storyPage(s: Story, url: string, crumbs: Link[], menu: Link[]): string {
   const sections = storySections(s.text), own = storyParagraphs(s.text);
   if (propose) {
@@ -333,7 +356,7 @@ function storyPage(s: Story, url: string, crumbs: Link[], menu: Link[]): string 
     description: describe(sections["summary"] ?? "") || describe(own.join(" ")) || s.title,
     url, crumbs, menu,
     view: article(`data-page="story" data-tags="${htmlEscape(s.tags.join(", "))}"`, `        <h1>${htmlEscape(s.title)}</h1>`, block("summary", "Summary"), block("details", "Details"),
-      own.length ? ["        <div class=\"paragraphs\">", ...own.map((p) => `          <p>${inline(p)}</p>`), "        </div>"].join("\n") : ""),
+      own.length ? ["        <div class=\"paragraphs\">", ...own.map((p) => `          <p>${inline(p)}</p>`), "        </div>"].join("\n") : "", storyLinks(sections)),
   });
 }
 

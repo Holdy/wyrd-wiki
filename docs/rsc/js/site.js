@@ -56,8 +56,21 @@
     } else if (page === "missing") {
       state.message = title;
     } else if (page === "story") {
+      // the map jump and source credit at the foot of the page (storyLinks in tools/import-stories.ts):
+      // each is a paragraph holding one link, with any text before and after it kept as it stands
+      var footnotes = [].map.call(view.querySelectorAll(".story-links p"), function (p) {
+        var a = p.querySelector("a");
+        if (!a) return null;
+        var before = "", after = "", seen = false;
+        [].forEach.call(p.childNodes, function (n) {
+          if (n === a) seen = true;
+          else if (seen) after += n.textContent;
+          else before += n.textContent;
+        });
+        return { before: before, text: a.textContent, href: a.getAttribute("href"), after: after };
+      }).filter(Boolean);
       state.story = {
-        title: title, paragraphs: texts(".summary p"), details: texts(".details p"), openings: texts(".paragraphs p"),
+        title: title, paragraphs: texts(".summary p"), details: texts(".details p"), openings: texts(".paragraphs p"), footnotes: footnotes,
         tags: (view.dataset.tags || "").split(",").map(function (t) { return t.trim(); }).filter(Boolean)
       };
     }
@@ -1702,6 +1715,18 @@
         }
         // each #paragraph section of the .md: one paragraph, always with an illuminated first letter
         state.story.openings.forEach(function (p) { body.appendChild(paragraph(p, true)); });
+        if (state.story.footnotes && state.story.footnotes.length) {
+          var links = el("div", null, "story-links");
+          state.story.footnotes.forEach(function (f) {
+            var p = el("p", null, "hint"), a = el("a", f.text);
+            a.href = f.href;
+            if (f.before) p.appendChild(document.createTextNode(f.before));
+            p.appendChild(a);
+            if (f.after) p.appendChild(document.createTextNode(f.after));
+            links.appendChild(p);
+          });
+          body.appendChild(links);
+        }
       } else {
         var h1 = el("h1", null, "story-title");
         viewEl.appendChild(h1);
