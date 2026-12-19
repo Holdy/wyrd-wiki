@@ -346,6 +346,12 @@ function placePage(title: string, url: string, crumbs: Link[], menu: Link[], tal
 
 const files = new Map<string, string>();
 const stats = { storiesFiled: 0, visible: 0, hidden: 0, numbered: 0, places: 0 };
+// Addresses for sitemap.xml: the pages worth indexing. Settlement place pages are left out (a heading and
+// a list of tales), and so are numbered copies of a tale already listed from the same folder, which would
+// otherwise compete with it in search results. Tales are gathered first and chosen between afterwards,
+// because the copy to keep is the one with the shortest name, whichever settlement it was filed under.
+const sitemapUrls = new Set<string>();
+const sitemapTales: { dir: string; title: string; name: string; href: string }[] = [];
 // Hidden stories get a .md but no page. They are named last, so they never move a page's address.
 const hiddenStories: { story: Story; dir: string; names: Set<string> }[] = [];
 
@@ -386,6 +392,7 @@ function emit(node: Node, urlParts: string[], crumbs: Link[], used: Set<string>)
   for (const t of tales) if (!t.story.dir) files.set(path.join(node.dir, `${t.name}.md`), t.story.text + "\n");
   for (const s of own.filter(isHidden)) if (!s.dir) hiddenStories.push({ story: s, dir: node.dir, names });
   const taleLinks = tales.map((t) => t.link);
+  for (const t of tales) sitemapTales.push({ dir: t.dir, title: t.story.title.toLowerCase(), name: t.name, href: t.link.href });
   stats.visible += tales.length;
   stats.hidden += own.length - tales.length;
 
@@ -409,6 +416,7 @@ function emit(node: Node, urlParts: string[], crumbs: Link[], used: Set<string>)
   if (!node.name) {
     const view = article(`data-page="home"`, "        <h1>Wyrd Wiki</h1>", `        <p class="subtitle">${htmlEscape(HOME_TAGLINE)}</p>`,
       ["        <div class=\"summary\">", ...HOME_TEXT.map((p) => `          <p>${inline(p)}</p>`), "        </div>"].join("\n"));
+    sitemapUrls.add(url);
     files.set(path.join(siteRoot, "index.html"), page({ title: "Wyrd Wiki", description: HOME_TAGLINE, url, crumbs: [], menu: listed, view, script: OLD_ADDRESS_REDIRECT }));
     files.set(path.join(siteRoot, "404.html"), page({
       title: `${missing.title} — Wyrd Wiki`, description: describe(missing.hints.join(" ")) || missing.title, url: "/", crumbs: inHere, menu: listed, noindex: true,
@@ -416,6 +424,7 @@ function emit(node: Node, urlParts: string[], crumbs: Link[], used: Set<string>)
     }));
   } else if (listed.length || tales.length || CONTINENTS.includes(node.name)) {
     const hint = tales.length ? (listed.length ? "Choose a place from the list, or one of the tales below." : "") : listed.length ? "Choose a place from the list." : "";
+    sitemapUrls.add(url);
     files.set(path.join(node.dir, "index.html"), placePage(placeTitle(node.name), url, crumbs, listed, taleLinks, hint));
     stats.places++;
   }
@@ -495,6 +504,8 @@ else {
   for (const { story, dir, names } of hiddenStories) files.set(path.join(dir, `${storyName(story.title, names, dir)}.md`), story.text + "\n");
   const produced = new Set([...files.keys()].filter((f) => f.endsWith(".md")));
   files.clear();
+  sitemapUrls.clear();
+  sitemapTales.length = 0;
   exportLines.clear();
   hiddenStories.length = 0;
   Object.assign(stats, { storiesFiled: 0, visible: 0, hidden: 0, numbered: 0, places: 0 });
@@ -530,8 +541,26 @@ for (const { file, parts, story } of entries) {
   const folders = parts.slice(0, -1);
   const crumbs = [{ title: "Wyrd Wiki", href: "/" }, ...folders.map((f, i) => ({ title: titleCase(f.replace(/-/g, " ")), href: urlOf(folders.slice(0, i + 1)) + "/" }))];
   const menu = entries.filter((e) => e.file !== file && path.dirname(e.file) === path.dirname(file)).map((e) => ({ title: e.story.title, href: urlOf(e.parts) }));
+  sitemapUrls.add(urlOf(parts));
   files.set(file.replace(/\.md$/, ".html"), storyPage(story, urlOf(parts), crumbs, menu));
 }
+
+// robots.txt and sitemap.xml, generated with the pages so they stay in step with them. A hand-written
+// sitemap would go stale as tales are added, and .xml files in the continent folders that a run didn't
+// make are removed below. Nothing is kept out of robots.txt: the sitemap simply doesn't list the
+// settlement pages and numbered copies, which stay reachable by following links.
+const taleToList = new Map<string, (typeof sitemapTales)[number]>();
+for (const t of sitemapTales) {
+  const key = JSON.stringify([t.dir, t.title]);
+  const kept = taleToList.get(key);
+  if (!kept || t.name.length < kept.name.length) taleToList.set(key, t);
+}
+for (const t of taleToList.values()) sitemapUrls.add(t.href);
+files.set(path.join(siteRoot, "sitemap.xml"),
+  `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n` +
+  [...sitemapUrls].sort().map((u) => `  <url><loc>${htmlEscape(SITE + u)}</loc></url>`).join("\n") +
+  `\n</urlset>\n`);
+files.set(path.join(siteRoot, "robots.txt"), `User-agent: *\nAllow: /\n\nSitemap: ${SITE}/sitemap.xml\n`);
 
 // Report and write.
 // only the continent folders: the rest of docs is not generated
@@ -559,6 +588,7 @@ else {
 }
 console.log(`${stats.visible} story pages, ${stats.hidden} hidden stories with no page, ${stats.numbered} numbered because the name was taken`);
 console.log(`${stats.places} place pages`);
+console.log(`${sitemapUrls.size} addresses in sitemap.xml`);
 console.log(`${files.size} files generated, ${changed} ${dryRun ? "would change" : "written"}`);
 if (orphans.length) console.log(`${orphans.length} old files ${dryRun ? "would be removed" : "removed"}`);
 // Stories that could be proposed: with #proposed-coordinates and #proposed-tags, but no #coordinates or #tags of
