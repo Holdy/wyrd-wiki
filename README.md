@@ -26,6 +26,7 @@ The site is served by GitHub Pages from the `main` branch, from `docs/`, at **ht
 | Path | What it is |
 | --- | --- |
 | `index.html`, `404.html` | The home page and the page for anything missing. **Generated:** edit the template in `tools/import-stories.ts`, not these |
+| `robots.txt`, `sitemap.xml` | For search engines. **Generated** with the pages (see below), so don't edit them by hand |
 | `rsc/site.css` | The styles for every page |
 | `rsc/js/bootstrap.js` | The only script a page names. Runs before the first paint: hides the plain page until it is redrawn, applies saved options, and writes in the fonts, the filter, the paper and dust layers and the other scripts |
 | `rsc/js/site.js` | Draws every page: navigation, titles, circles, spelling corrections and the flyer |
@@ -80,7 +81,7 @@ Clicking updates the page without reloading, and the back button works. Unknown 
 
 Each file holds its own title, text, menu links and meta description as plain HTML, so Google can read it without running JavaScript. It has no styles or scripts of its own beyond the shared files.
 
-`rsc/js/bootstrap.js` hides that plain content, `readPage()` in `rsc/js/site.js` reads it back, and `render()` draws it with the parchment, quill titles and flyer. Following a link fetches the next page's file and reads it in the same way, so the title can change over without a reload. There are no sitemaps: the links in each page are the navigation, and Google finds pages by following them.
+`rsc/js/bootstrap.js` hides that plain content, `readPage()` in `rsc/js/site.js` reads it back, and `render()` draws it with the parchment, quill titles and flyer. Following a link fetches the next page's file and reads it in the same way, so the title can change over without a reload. The links in each page are the navigation. For search engines there is also `sitemap.xml`, generated with the pages and named in `robots.txt`: it lists the home page, the continent, country and region pages, the hand-written pages and one page per tale. Settlement place pages (a heading and a list) and numbered copies of a tale already listed from the same folder are left out of it, so they don't compete with the tale itself in search results; they are still there, and reachable by following links.
 
 ### Story files
 
