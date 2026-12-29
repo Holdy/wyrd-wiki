@@ -270,6 +270,19 @@ function page(o: { title: string; description: string; url: string; crumbs: Link
   <title>${htmlEscape(o.title)}</title>
   <meta name="description" content="${htmlEscape(o.description)}">
 ${o.noindex ? `  <meta name="robots" content="noindex">` : `  <link rel="canonical" href="${htmlEscape(SITE + o.url)}">`}
+  <meta property="og:site_name" content="Wyrd Wiki">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="${htmlEscape(o.title)}">
+  <meta property="og:description" content="${htmlEscape(o.description)}">
+  <meta property="og:url" content="${htmlEscape(SITE + o.url)}">
+  <meta property="og:image" content="${SITE}/rsc/og-card.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Wyrd Wiki — a gazetteer of folklore, filed by place">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="${htmlEscape(o.title)}">
+  <meta name="twitter:description" content="${htmlEscape(o.description)}">
+  <meta name="twitter:image" content="${SITE}/rsc/og-card.jpg">
 ${o.script ? `  <script>\n    ${o.script}\n  </script>\n` : ""}  <link rel="icon" href="/favicon.ico" sizes="48x48">
   <link rel="icon" href="/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
